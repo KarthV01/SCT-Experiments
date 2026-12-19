@@ -1,12 +1,13 @@
 """Round-robin data, offline SCT fitting, and frozen repeated-game evaluation."""
 
+from functools import partial
 from itertools import product
 
 import numpy as np
 import pandas as pd
 import torch
 
-from policies.scripted import IPD_POLICIES, pavlov
+from policies.scripted import C, IPD_POLICIES, cooperation_to_defection, defection_to_cooperation, pavlov
 from policies.sct import SCT, SCTPolicy
 from .experiment import atomic_write, optimize, save_arrays, seed_everything
 
@@ -135,10 +136,10 @@ def train_ipd(run, dataset):
     return model, pd.DataFrame(history, columns=["update", "loss"])
 
 
-def evaluate_ipd(model, held_out, path):
+def _play_matches(model, groups):
     policy = SCTPolicy(model)
     rows = []
-    for group, strategies in (("Familiar", FAMILIAR), ("Held out", held_out)):
+    for group, strategies in groups:
         for name, opponent in strategies.items():
             policy.reset()
             own, other = [], []
@@ -153,6 +154,11 @@ def evaluate_ipd(model, held_out, path):
         "group", "opponent", "round", "sct", "actual", "belief", "payoff", "matches_pavlov",
     ])
     trace["correct"] = trace.belief == trace.actual
+    return trace
+
+
+def evaluate_ipd(model, held_out, path):
+    trace = _play_matches(model, (("Familiar", FAMILIAR), ("Held out", held_out)))
     summary = trace.groupby(["group", "opponent"], sort=False).agg(
         cumulative_payoff=("payoff", "sum"), accuracy=("correct", "mean"),
         wins_stay_losses_shift_agreement=("matches_pavlov", "mean"),
@@ -160,4 +166,35 @@ def evaluate_ipd(model, held_out, path):
     summary["normalized_payoff"] = 100 * summary.cumulative_payoff / (ROUNDS * PAYOFF.max())
     atomic_write(path / "action_trace.csv", lambda file: trace.to_csv(file, index=False))
     atomic_write(path / "scores.csv", lambda file: summary.to_csv(file, index=False))
+    return summary, trace
+
+
+def evaluate_policy_switches(model, path):
+    """Measure the first correct forecast and the onset of five correct forecasts."""
+    strategies = {
+        "C to D": partial(cooperation_to_defection, horizon=ROUNDS),
+        "D to C": partial(defection_to_cooperation, horizon=ROUNDS),
+    }
+    trace = _play_matches(model, (("Midpoint switch", strategies),))
+    rows = []
+    for name, match in trace.groupby("opponent", sort=False):
+        changed = match.actual.ne(match.actual.shift()).iloc[1:]
+        switch_round, = match.loc[changed.index[changed], "round"]
+        before = match.loc[match["round"] < switch_round]
+        after = match.loc[match["round"] >= switch_round]
+        correct_rounds = after.loc[after.correct, "round"]
+        sustained_ends = after.loc[after.correct.rolling(5).sum().eq(5), "round"]
+        rows.append({
+            "opponent": name,
+            "switch_round": switch_round,
+            "first_correct_delay": correct_rounds.iloc[0] - switch_round if len(correct_rounds) else pd.NA,
+            "sustained_delay": sustained_ends.iloc[0] - 4 - switch_round if len(sustained_ends) else pd.NA,
+            "pre_switch_accuracy": before.correct.mean(),
+            "post_switch_accuracy": after.correct.mean(),
+            "cooperation_before": before.sct.eq(C).mean(),
+            "cooperation_after": after.sct.eq(C).mean(),
+        })
+    summary = pd.DataFrame(rows).astype({"first_correct_delay": "Int64", "sustained_delay": "Int64"})
+    atomic_write(path / "policy_switch_summary.csv", lambda file: summary.to_csv(file, index=False))
+    atomic_write(path / "policy_switch_trace.csv", lambda file: trace.to_csv(file, index=False))
     return summary, trace
