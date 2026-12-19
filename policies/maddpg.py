@@ -198,16 +198,22 @@ class MADDPG:
             self.agents[agent].actor.encode([row["actions"][agent] for row in batch], self.device)
             for agent in self.agent_ids
         ]
+        rewards = {
+            agent: torch.as_tensor([row["rewards"][agent] for row in batch], device=self.device,
+                                   dtype=torch.float32).reshape(-1, 1)
+            for agent in self.agent_ids
+        }
+        return self.update_batch(observations, actions, rewards, next_observations, terminated)
+
+    def update_batch(self, observations, actions, rewards, next_observations, terminated):
+        """Update from an already encoded, device-resident replay batch."""
         joint = torch.cat([*observations.values(), *actions], dim=1)
         targets = self._targets(next_observations)
         self.update_count += 1
         update_actors = self.update_count % self.policy_delay == 0
         losses = {}
         for index, (agent, nets) in enumerate(self.agents.items()):
-            rewards = torch.tensor(
-                [row["rewards"][agent] for row in batch], device=self.device, dtype=torch.float32,
-            ).reshape(-1, 1)
-            target = rewards + self.gamma * targets[agent].masked_fill(terminated, 0)
+            target = rewards[agent] + self.gamma * targets[agent].masked_fill(terminated, 0)
             critic_loss = sum(F.mse_loss(critic(joint), target) for critic in nets.critics)
             nets.critic_optimizer.zero_grad(set_to_none=True)
             critic_loss.backward()
@@ -241,7 +247,10 @@ class MADDPG:
 
     def save(self, path):
         """Save actor, critic, optimizer, target, and exploration states."""
-        torch.save({
+        torch.save(self.state_dict(), path)
+
+    def state_dict(self):
+        return {
             "algorithm": type(self).__name__,
             "agent_ids": self.agent_ids,
             "update_count": self.update_count,
@@ -250,11 +259,13 @@ class MADDPG:
                 agent: {key: obj.state_dict() for key, obj in vars(nets).items()}
                 for agent, nets in self.agents.items()
             },
-        }, path)
+        }
 
     def load(self, path):
         """Restore a checkpoint into a matching environment and architecture."""
-        state = torch.load(path, map_location="cpu", weights_only=True)
+        return self.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
+
+    def load_state_dict(self, state):
         if state["algorithm"] != type(self).__name__ or state["agent_ids"] != self.agent_ids:
             raise ValueError("checkpoint algorithm or agents do not match")
         for agent, nets in self.agents.items():
