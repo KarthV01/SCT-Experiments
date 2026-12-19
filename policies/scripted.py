@@ -29,7 +29,7 @@ def tit_for_two_tats(own, opponent):
 
 
 def hard_tft(own, opponent):
-    return D if D in opponent[-3:] else C
+    return D if len(opponent) >= 2 and D in opponent[-2:] else C
 
 
 def slow_tft(own, opponent):
@@ -95,6 +95,24 @@ def prober(own, opponent):
     return tit_for_tat(own, opponent)
 
 
+def mem2(own, opponent):
+    """Select TFT, TF2T, or permanent defection at two-round boundaries."""
+    if len(own) < 2:
+        return tit_for_tat(own, opponent)
+    defections = 0
+    for boundary in range(2, len(own) + 1, 2):
+        if tuple(own[boundary - 2:boundary]) == tuple(opponent[boundary - 2:boundary]) == (C, C):
+            policy = tit_for_tat
+        elif own[boundary - 1] != opponent[boundary - 1]:
+            policy = tit_for_two_tats
+        else:
+            policy = always_defect
+            defections += 1
+            if defections == 2:
+                return D
+    return policy(own, opponent)
+
+
 def memory_based(own, opponent):
     """Play Mathieu and Delahaye's winner12 strategy using memory (1, 2)."""
     if len(own) < 2:
@@ -125,7 +143,7 @@ IPD_POLICIES = {
         always_cooperate, always_defect, tit_for_tat, tit_for_two_tats,
         hard_tft, slow_tft, pavlov, spiteful, soft_majority, hard_majority,
         periodic_cd, periodic_ccd, periodic_ddc, mistrust, gradual, prober,
-        memory_based, cooperation_to_defection, defection_to_cooperation,
+        mem2, memory_based, cooperation_to_defection, defection_to_cooperation,
     )
 }
 
