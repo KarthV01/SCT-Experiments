@@ -95,7 +95,7 @@ def save_arrays(path, **arrays):
     atomic_write(path, write)
 
 
-def optimize(model, *, steps, checkpoint, rng, objective, report=print):
+def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, report=print):
     """Resume a seeded offline optimizer from a consistent update boundary."""
     optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4, weight_decay=1e-4)
     first_step = 0
@@ -120,6 +120,8 @@ def optimize(model, *, steps, checkpoint, rng, objective, report=print):
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
         optimizer.step()
+        if after_step is not None:
+            after_step()
         rolling += loss.detach()
         if step % interval == 0 or step == steps:
             count = step - max(first_step, (step - 1) // interval * interval)

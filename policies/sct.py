@@ -78,13 +78,55 @@ class SCT(nn.Module):
     def forward(self, observations):
         if observations.ndim != 3 or not 1 <= observations.shape[1] <= self.context_length:
             raise ValueError("Expected (batch, time, observation_dim) within context length")
-        tokens = []
+        embedded = self.observation_embedding(observations)
+        actions, beliefs = self._generate_tokens(embedded)
+        # The generated values are fixed targets for the first-order gradient.
+        # Re-encode every position in one causal pass so backward retains one graph.
+        tokens = torch.stack((embedded, self.belief_embedding(beliefs), self.action_embedding(actions)), dim=2)
+        tokens = tokens.flatten(1, 2)
+        positions = torch.arange(tokens.shape[1], device=tokens.device)
+        hidden = self.transformer(tokens + self.positions(positions), mask=positions[None] > positions[:, None])
+        belief = self.belief_head(hidden[:, ::3])
+        action = self.action_head(hidden[:, 1::3])
+        return action if self.discrete else action.tanh(), belief if self.opponent_discrete else belief.tanh()
+
+    @torch.no_grad()
+    def _generate_tokens(self, embedded):
+        """Cache earlier causal keys and values while generating detached tokens."""
+        length = embedded.shape[1]
+        cache = []
+        for layer in self.transformer.layers:
+            heads = layer.self_attn.num_heads
+            shape = (embedded.shape[0], heads, 3 * length, embedded.shape[-1] // heads)
+            cache.append((embedded.new_empty(shape), embedded.new_empty(shape)))
         actions = []
         beliefs = []
-        for observation in self.observation_embedding(observations).unbind(dim=1):
-            action, belief = self._predict(tokens, observation)
-            actions.append(action)
-            beliefs.append(belief)
+        positions = self.positions.weight
+
+        def append(token, position):
+            hidden = token + positions[position]
+            for layer, (keys, values) in zip(self.transformer.layers, cache):
+                attn = layer.self_attn
+                qkv = F.linear(layer.norm1(hidden), attn.in_proj_weight, attn.in_proj_bias)
+                q, k, v = qkv.unflatten(-1, (3, attn.num_heads, -1)).unbind(dim=1)
+                keys[:, :, position] = k
+                values[:, :, position] = v
+                context = F.scaled_dot_product_attention(
+                    q.unsqueeze(-2), keys[:, :, :position + 1], values[:, :, :position + 1],
+                ).flatten(1)
+                hidden = hidden + attn.out_proj(context)
+                hidden = hidden + layer.linear2(layer.activation(layer.linear1(layer.norm2(hidden))))
+            return self.transformer.norm(hidden)
+
+        for time, observation in enumerate(embedded.unbind(1)):
+            position = 3 * time
+            belief = self.belief_head(append(observation, position))
+            beliefs.append(self._token(belief if self.opponent_discrete else belief.tanh(), self.opponent_discrete))
+            action = self.action_head(append(self.belief_embedding(beliefs[-1]), position + 1))
+            actions.append(self._token(action if self.discrete else action.tanh(), self.discrete))
+            if time + 1 < length:
+                append(self.action_embedding(actions[-1]), position + 2)
+
         return torch.stack(actions, dim=1), torch.stack(beliefs, dim=1)
 
     def compute_loss(self, predictions, targets):
