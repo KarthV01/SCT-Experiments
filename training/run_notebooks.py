@@ -1,0 +1,46 @@
+"""Execute the three notebooks in order and save rendered copies with the run."""
+
+import argparse
+import os
+from pathlib import Path
+
+import nbformat
+from nbclient import NotebookClient
+
+from .experiment import PROFILES, atomic_write, make_run
+
+
+class LoggingClient(NotebookClient):
+    def process_message(self, msg, cell, cell_index):
+        if msg["msg_type"] == "stream":
+            print(msg["content"]["text"], end="", flush=True)
+        return super().process_message(msg, cell, cell_index)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--profile", choices=PROFILES, default="debug")
+    parser.add_argument("--seed", type=int, default=2025)
+    parser.add_argument("--device", default="auto")
+    options = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    run = make_run(root, options.profile, options.seed, options.device)
+    os.environ.update(SCT_PROFILE=run.name, SCT_SEED=str(run.seed), SCT_DEVICE=str(run.device))
+    for source in sorted((root / "notebooks").glob("0[1-3]_*.ipynb")):
+        print(f"Executing {source.name}", flush=True)
+        book = nbformat.read(source, as_version=4)
+        for cell in book.cells:
+            if cell.cell_type == "code":
+                cell.outputs.clear()
+                cell.execution_count = None
+        destination = run.path / "notebooks" / source.name
+        client = LoggingClient(book, timeout=None, resources={"metadata": {"path": str(root)}})
+        try:
+            client.execute()
+        finally:
+            atomic_write(destination, lambda path: nbformat.write(book, path))
+        print(f"Saved {destination.name}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
