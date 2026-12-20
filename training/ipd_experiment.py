@@ -96,10 +96,11 @@ def _observation(own, opponent):
     return (0, *(int(joint == outcome) for outcome in range(4)), len(own) / ROUNDS)
 
 
-def round_robin(path):
+def round_robin(path, *, strategies=None):
+    strategies = FAMILIAR if strategies is None else strategies
     if not path.exists():
-        observations, actions, names = [], [], []
-        for (left_name, left), (right_name, right) in product(FAMILIAR.items(), repeat=2):
+        observations, next_observations, actions, names = [], [], [], []
+        for (left_name, left), (right_name, right) in product(strategies.items(), repeat=2):
             own, opponent, episode = [], [], []
             for _ in range(ROUNDS):
                 episode.append(_observation(own, opponent))
@@ -107,10 +108,24 @@ def round_robin(path):
                 own.append(a)
                 opponent.append(b)
             observations.append(episode)
+            next_observations.append([*episode[1:], _observation(own, opponent)])
             actions.append(list(zip(own, opponent)))
             names.append((left_name, right_name))
-        save_arrays(path, observations=np.asarray(observations, dtype=np.float32), actions=actions, names=names)
-    return dict(np.load(path, allow_pickle=False))
+        actions = np.asarray(actions, dtype=np.int64)
+        own, other = actions.transpose(2, 0, 1)
+        terminated = np.zeros(actions.shape[:2], dtype=bool)
+        terminated[:, -1] = True
+        save_arrays(
+            path, observations=np.asarray(observations, dtype=np.float32),
+            next_observations=np.asarray(next_observations, dtype=np.float32), actions=actions,
+            rewards=np.stack((PAYOFF[own, other], PAYOFF[other, own]), axis=-1),
+            terminated=terminated, names=names,
+        )
+    with np.load(path, allow_pickle=False) as arrays:
+        dataset = dict(arrays)
+    if list(map(tuple, dataset["names"])) != list(product(strategies, repeat=2)):
+        raise ValueError(f"Tournament strategy list does not match the saved dataset at {path}.")
+    return dataset
 
 
 def train_ipd(run, dataset):
@@ -159,14 +174,18 @@ def _play_matches(model, groups):
 
 def evaluate_ipd(model, held_out, path):
     trace = _play_matches(model, (("Familiar", FAMILIAR), ("Held out", held_out)))
-    summary = trace.groupby(["group", "opponent"], sort=False).agg(
-        cumulative_payoff=("payoff", "sum"), accuracy=("correct", "mean"),
-        wins_stay_losses_shift_agreement=("matches_pavlov", "mean"),
-    ).reset_index()
+    summary = summarize_ipd(trace)
     summary["normalized_payoff"] = 100 * summary.cumulative_payoff / (ROUNDS * PAYOFF.max())
     atomic_write(path / "action_trace.csv", lambda file: trace.to_csv(file, index=False))
     atomic_write(path / "scores.csv", lambda file: summary.to_csv(file, index=False))
     return summary, trace
+
+
+def summarize_ipd(trace):
+    return trace.groupby(["group", "opponent"], sort=False).agg(
+        cumulative_payoff=("payoff", "sum"), accuracy=("correct", "mean"),
+        wins_stay_losses_shift_agreement=("matches_pavlov", "mean"),
+    ).reset_index()
 
 
 def evaluate_policy_switches(model, path):
@@ -176,6 +195,13 @@ def evaluate_policy_switches(model, path):
         "D to C": partial(defection_to_cooperation, horizon=ROUNDS),
     }
     trace = _play_matches(model, (("Midpoint switch", strategies),))
+    summary = summarize_policy_switches(trace)
+    atomic_write(path / "policy_switch_summary.csv", lambda file: summary.to_csv(file, index=False))
+    atomic_write(path / "policy_switch_trace.csv", lambda file: trace.to_csv(file, index=False))
+    return summary, trace
+
+
+def summarize_policy_switches(trace):
     rows = []
     for name, match in trace.groupby("opponent", sort=False):
         changed = match.actual.ne(match.actual.shift()).iloc[1:]
@@ -194,7 +220,4 @@ def evaluate_policy_switches(model, path):
             "cooperation_before": before.sct.eq(C).mean(),
             "cooperation_after": after.sct.eq(C).mean(),
         })
-    summary = pd.DataFrame(rows).astype({"first_correct_delay": "Int64", "sustained_delay": "Int64"})
-    atomic_write(path / "policy_switch_summary.csv", lambda file: summary.to_csv(file, index=False))
-    atomic_write(path / "policy_switch_trace.csv", lambda file: trace.to_csv(file, index=False))
-    return summary, trace
+    return pd.DataFrame(rows).astype({"first_correct_delay": "Int64", "sustained_delay": "Int64"})
