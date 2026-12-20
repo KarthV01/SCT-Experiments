@@ -162,6 +162,22 @@ class MADDPG:
         return {agent: self.act_agent(agent, obs, explore=explore) for agent, obs in observations.items()}
 
     @torch.no_grad()
+    def act_continuous_batch(self, observations, *, explore=False):
+        """Evaluate bounded continuous actors on a common batch of environments."""
+        agents = tuple(observations)
+        inputs = np.concatenate([observations[agent] for agent in agents], axis=1)
+        inputs = torch.as_tensor(inputs, dtype=torch.float32, device=self.device)
+        widths = [self.observation_sizes[agent] for agent in agents]
+        scale = self.exploration_noise if explore else 0.0
+        actions = []
+        for agent, obs in zip(agents, inputs.split(widths, dim=1)):
+            actor = self.agents[agent].actor
+            if actor.discrete:
+                raise ValueError("act_continuous_batch requires continuous action spaces")
+            actions.append(actor(obs, self._noise((len(obs), actor.size), scale)))
+        return torch.stack(actions, dim=1).cpu().numpy()
+
+    @torch.no_grad()
     def _targets(self, next_observations):
         actions = []
         for agent in self.agent_ids:
@@ -205,7 +221,7 @@ class MADDPG:
         }
         return self.update_batch(observations, actions, rewards, next_observations, terminated)
 
-    def update_batch(self, observations, actions, rewards, next_observations, terminated):
+    def update_batch(self, observations, actions, rewards, next_observations, terminated, *, tensor_losses=False):
         """Update from an already encoded, device-resident replay batch."""
         joint = torch.cat([*observations.values(), *actions], dim=1)
         targets = self._targets(next_observations)
@@ -218,7 +234,7 @@ class MADDPG:
             nets.critic_optimizer.zero_grad(set_to_none=True)
             critic_loss.backward()
             nets.critic_optimizer.step()
-            losses[agent] = {"critic_loss": critic_loss.item()}
+            losses[agent] = {"critic_loss": critic_loss.detach() if tensor_losses else critic_loss.item()}
 
             if update_actors:
                 actor_actions = actions.copy()
@@ -232,7 +248,7 @@ class MADDPG:
                     nets.actor_optimizer.step()
                 finally:
                     nets.critics.requires_grad_(True)
-                losses[agent]["actor_loss"] = actor_loss.item()
+                losses[agent]["actor_loss"] = actor_loss.detach() if tensor_losses else actor_loss.item()
 
         if update_actors:
             self._update_targets()

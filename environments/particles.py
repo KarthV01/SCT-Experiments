@@ -40,10 +40,11 @@ class Particles:
 
     possible_agents = AGENTS
 
-    def __init__(self, scenario):
+    def __init__(self, scenario, *, research=False):
         if scenario not in SCENARIOS:
             raise ValueError(f"Unknown particle scenario {scenario!r}")
         self.world = scenario == "simple_world"
+        self.research = research
         self.obstacle_count = 1 if self.world else 2
         self.food_count = 2 if self.world else 0
         self._sizes = np.array([0.075, 0.075, 0.075, 0.05, *([0.2] * self.obstacle_count)])
@@ -103,10 +104,13 @@ class Particles:
         distances = np.linalg.norm(self.position[:3] - self.position[-1], axis=1)
         collisions = distances < self._sizes[:3] + self._sizes[3]
         predator_rewards = np.where(collisions, 10.0, -distances)
-        edge = np.abs(self.position[-1])
-        penalty = np.where(edge < 0.9, 0, np.where(edge < 1, 10 * (edge - 0.9), np.minimum(np.exp(np.minimum(2 * edge - 2, 5)), 10)))
         food_hits = np.count_nonzero(np.linalg.norm(self.food - self.position[-1], axis=1) < 0.08)
-        prey_reward = -10.0 * collisions.sum() - penalty.sum() + 2.0 * food_hits
+        if self.research:
+            prey_reward = -10.0 * collisions.sum() + 2.0 * food_hits + 0.1 * distances.sum()
+        else:
+            edge = np.abs(self.position[-1])
+            penalty = np.where(edge < 0.9, 0, np.where(edge < 1, 10 * (edge - 0.9), np.minimum(np.exp(np.minimum(2 * edge - 2, 5)), 10)))
+            prey_reward = -10.0 * collisions.sum() - penalty.sum() + 2.0 * food_hits
         rewards = dict(zip(AGENTS, (*predator_rewards, prey_reward)))
         self.elapsed += 1
         return self._observations(), rewards, False, self.elapsed == HORIZON, {}
