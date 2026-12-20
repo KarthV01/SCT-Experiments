@@ -12,15 +12,39 @@ Run the notebooks in order. Notebook 03 uses the per-seed results from notebook 
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+.venv\Scripts\python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
 .venv\Scripts\python -m pip install -r requirements.txt
-.venv\Scripts\python -c "import torch; print(torch.cuda.is_available())"
-.venv\Scripts\python -m training.run_notebooks --profile debug --device cuda --seed 2025
-.venv\Scripts\python -m training.run_notebooks --profile paper --device cuda --seed 2025
+.venv\Scripts\python -c "import torch; assert torch.cuda.is_available(); print(torch.__version__, torch.cuda.get_device_name(0))"
+New-Item -ItemType Directory -Force artifacts/research | Out-Null
+$env:PYTHONUTF8 = '1'
+.venv\Scripts\python -u -m training.run_notebooks --profile research --device cuda --seed 2025 2>&1 | Tee-Object -FilePath artifacts/research/notebooks.log -Append
 ```
 
-You can also select the matching Python kernel and set `PROFILE`, `DEVICE`, and `SEED` in each notebook’s first code cell. The `debug` profile runs the whole grid with 100 online steps per scenario and algorithm, 100 transitions per dataset, and three evaluation seeds. Its outputs validate the pipeline. The `paper` profile starts from one million online steps per scenario and algorithm, collects one million transitions per quality and scenario, and evaluates with 100 seeds per condition. The full run entails four million online steps and six million offline collection steps before all offline training and evaluation finish.
+The research runner executes the IPD sensitivity analysis, the particle benchmark, the paired belief ablation, and the consolidated report. Particle online training uses CPU because the small actor and critic networks ran faster there in the hardware benchmark. IPD and particle offline fitting use the selected device. For the priority run, add `--qualities expert` to the command. Omit that flag or select additional qualities to extend a completed priority run. Add `--notebooks 01`, `--notebooks 02 03`, or `--notebooks 04` to run those stages separately. A rerun with the same seed, profile, device and artifact directory reuses saved progress. Use a fresh artifact directory when changing the algorithm, budget, or split.
 
-The runner writes rendered notebooks, online validation curves, checkpoints, dataset shards, and per-seed scores under `artifacts/<profile>/seed-<seed>/`. Set `SCT_ARTIFACT_ROOT` to store them elsewhere. Rerun the same command to resume from saved progress. The notebooks in GitHub show the profile and device associated with their saved outputs.
+## Profiles and results
 
-The paper omits the online training budget, medium checkpoint cutoff, chosen return-conditioning targets, and treatment of zero prey actions. The notebooks document the settings used here and surface raw scores when the normalization anchors do not define a valid scale. The particle scenarios and offline baselines are local implementations of the cited methods.
+| Setting | Debug | Research | Paper profile |
+| --- | ---: | ---: | ---: |
+| Online steps per algorithm and environment | 100 | 100,000 | 1,000,000 |
+| Transitions per dataset | 100 | 100,000 | 1,000,000 |
+| Transformer context / batch size | 4 / 8 | 20 / 64 | 20 / 64 |
+| Transformer hidden dimension / layers / heads | 32 / 1 / 1 | 128 / 3 / 1 | 128 / 3 / 1 |
+| Steps per offline epoch | 4 | 1,000 | 10,000 |
+| Medium and expert transformer epochs | 1 | 1 | 1 |
+| Random transformer epochs | 2 | 10 | 10 |
+| Behavior cloning epochs | 1 | 15 | 15 |
+| MA-BCQ and OMAR updates per method | 4 | 10,000 | 100,000 |
+| IPD updates per model | 30 | 2,000 | 2,000 |
+| Particle evaluation seeds per configuration | 3 | 100 | 100 |
+
+The three offline transformer architectures use AdamW with learning rate and weight decay both `1e-4`. The research particle online budget is a local compute choice. The original paper specifies dataset sizes and offline hyperparameters, and leaves the online budget and stage cutoff open. [Li et al., Table 1 and Section 5](https://arxiv.org/html/2310.04579v2#S5).
+
+- [Research results notebook](notebooks/04_results.ipynb)
+- [Research findings](docs/research_findings.md)
+- [Implementation audit and deviations](docs/reproduction_audit.md)
+- [Saved debug results](notebooks/04_results_debug.ipynb)
+
+For historical runs use `python -m training.run_notebooks --profile debug --device cpu --seed 2025` or `python -m training.run_notebooks --profile paper --device cuda --seed 2025`. The `paper` profile retains the historical implementation and is provided as a reproduction configuration. The research notebooks and results are separate from the original notebooks.
+
+The runner writes rendered notebooks, checkpoints, dataset shards, training curves, and per-seed scores under `artifacts/<profile>/seed-<seed>/`. The research IPD variants share tournament datasets under `artifacts/research/ipd-datasets/`, with weights and scores under each training seed. Set `SCT_ARTIFACT_ROOT` to an absolute path to choose another output directory. Bulk trajectory and checkpoint files are stored locally. The repository contains the rendered evidence and the code and commands that generated it.
