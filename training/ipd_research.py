@@ -186,6 +186,16 @@ def _benchmark(run):
     print(timing.to_string(index=False), flush=True)
 
 
+def _completed(path, updates):
+    required = ("sct.pt", "split.npz", "training.csv", "action_trace.csv", "scores.csv", "policy_switch_summary.csv")
+    if not all((path / name).is_file() for name in required):
+        return False
+    if pd.read_csv(path / "training.csv")["update"].iat[-1] != updates:
+        return False
+    state = torch.load(path / "sct.pt", map_location="cpu", weights_only=True)
+    return state["step"] == updates
+
+
 def run_research(root, seeds=DEFAULT_SEEDS, device="auto", variants=tuple(TOURNAMENTS)):
     for seed in seeds:
         run = make_run(root, "research", seed, device)
@@ -194,6 +204,9 @@ def run_research(root, seeds=DEFAULT_SEEDS, device="auto", variants=tuple(TOURNA
             strategies = TOURNAMENTS[variant]
             path = run.path / "ipd" / variant
             dataset = round_robin(shared / f"{variant}.npz", strategies=strategies)
+            if _completed(path, run.profile.ipd_updates):
+                print(f"Using completed IPD fit at {path}", flush=True)
+                continue
             train_ids, valid_ids = _matchup_split(dataset["names"])
             print(f"IPD {variant}, training seed {seed}, {run.device}, "
                   f"{len(train_ids)} training and {len(valid_ids)} validation games", flush=True)
