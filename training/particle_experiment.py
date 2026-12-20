@@ -33,7 +33,7 @@ def _checkpoint(run, scenario, quality, method):
 def _model(run, scenario, quality, method):
     p = run.profile
     research = run.name == "research"
-    dims = observation_dims(make_particles(scenario, research=True) if research else make_particles(scenario))[:-1]
+    dims = observation_dims(make_particles(scenario, research=research))[:-1]
     width = sum(dims)
     settings = dict(context_length=p.context, hidden_dim=p.hidden, layers=p.layers, heads=getattr(p, "heads", 1))
     observation_dims_with_return = tuple(dim + 1 for dim in dims) if research else (width + 1,)
@@ -64,7 +64,8 @@ def _model(run, scenario, quality, method):
 
 def _steps(profile, quality, method):
     if method in TRANSFORMERS:
-        return profile.steps_per_epoch * (profile.random_epochs if quality == "random" else getattr(profile, "trained_epochs", 1))
+        epochs = profile.random_epochs if quality == "random" else profile.trained_epochs
+        return profile.steps_per_epoch * epochs
     if method == "BC":
         return profile.steps_per_epoch * profile.bc_epochs
     return profile.baseline_updates
@@ -137,8 +138,8 @@ def fit_particle_dataset(run, scenario, quality, dataset, *, methods=METHODS, re
         curve = pd.DataFrame([{"step": row[0], "training_loss": row[1], **(row[2] if len(row) > 2 else {})}
                               for row in history])
         atomic_write(training_path, lambda file: curve.to_csv(file, index=False))
-        records.append((scenario, quality, method, steps, history[-1][1]))
-    return pd.DataFrame(records, columns=["environment", "dataset", "algorithm", "updates", "final_loss"])
+        records.append((scenario, quality, method, steps, history[-1][1], seed))
+    return pd.DataFrame(records, columns=["environment", "dataset", "algorithm", "updates", "final_loss", "training_seed"])
 
 
 class PredatorPolicy:
@@ -211,7 +212,7 @@ def prediction_hit(belief, action):
 @torch.inference_mode()
 def _rollout(scenario, seeds, opponent, probability, matd3, maddpg=None, predators=None, anchor=None,
              *, research=False):
-    envs = [make_particles(scenario, research=True) if research else make_particles(scenario) for _ in seeds]
+    envs = [make_particles(scenario, research=research) for _ in seeds]
     observations = [env.reset(seed=seed)[0] for env, seed in zip(envs, seeds)]
     prey_rngs = [np.random.default_rng(seed + 50_000) for seed in seeds]
     random_prey = np.array([rng.uniform(-1, 1, (HORIZON, 2)) for rng in prey_rngs], dtype=np.float32)
@@ -276,12 +277,15 @@ def _load_fitted(run, scenario, quality, method):
 
 
 def evaluate_particles(run, scenario, *, qualities=QUALITIES, methods=METHODS, report=print):
+    qualities, methods = tuple(qualities), tuple(methods)
     seeds = list(range(run.seed + 400_000, run.seed + 400_000 + run.profile.evaluation_runs))
     path = run.path / scenario / "evaluation"
     research = run.name == "research"
     matd3, maddpg = (load_online(run, scenario, method) for method in ("MATD3", "MADDPG"))
+    online_paths = [path.parent / "online" / f"{method}-expert.pt" for method in ("MATD3", "MADDPG")]
+    newest_online = max(checkpoint.stat().st_mtime_ns for checkpoint in online_paths)
     anchors_path = path / "normalization.csv"
-    if anchors_path.exists():
+    if anchors_path.exists() and (not research or anchors_path.stat().st_mtime_ns >= online_paths[0].stat().st_mtime_ns):
         anchors = pd.read_csv(anchors_path).iloc[0].to_dict()
     else:
         per_seed = pd.DataFrame({"seed": seeds})
@@ -305,10 +309,11 @@ def evaluate_particles(run, scenario, *, qualities=QUALITIES, methods=METHODS, r
         target_path = path.parent / "offline" / quality / "return_target.csv"
         target = float(pd.read_csv(target_path).return_target.iloc[0])
         model = _load_fitted(run, scenario, quality, method)
+        newest_model = _checkpoint(run, scenario, quality, method).stat().st_mtime_ns
         opponents = {**OPPONENTS, **SWEEP} if method in TRANSFORMERS else OPPONENTS
         for opponent, probability in opponents.items():
             score_path = path / quality / method / f"{opponent}.csv"
-            if score_path.exists():
+            if score_path.exists() and (not research or score_path.stat().st_mtime_ns >= max(newest_online, newest_model)):
                 scores = pd.read_csv(score_path)
                 if scores.seed.tolist() != seeds:
                     raise ValueError(f"Saved evaluation seeds do not match this run in {score_path}.")
