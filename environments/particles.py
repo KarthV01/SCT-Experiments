@@ -105,13 +105,12 @@ class Particles:
         collisions = distances < self._sizes[:3] + self._sizes[3]
         predator_rewards = np.where(collisions, 10.0, -distances)
         food_hits = np.count_nonzero(np.linalg.norm(self.food - self.position[-1], axis=1) < 0.08)
-        prey_reward = -10.0 * collisions.sum() + 2.0 * food_hits
         if self.research:
-            prey_reward += 0.1 * distances.sum()
+            prey_reward = -10.0 * collisions.sum() + 2.0 * food_hits + 0.1 * distances.sum()
         else:
             edge = np.abs(self.position[-1])
             penalty = np.where(edge < 0.9, 0, np.where(edge < 1, 10 * (edge - 0.9), np.minimum(np.exp(np.minimum(2 * edge - 2, 5)), 10)))
-            prey_reward -= penalty.sum()
+            prey_reward = -10.0 * collisions.sum() - penalty.sum() + 2.0 * food_hits
         rewards = dict(zip(AGENTS, (*predator_rewards, prey_reward)))
         self.elapsed += 1
         return self._observations(), rewards, False, self.elapsed == HORIZON, {}
