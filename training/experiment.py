@@ -4,6 +4,7 @@ import os
 import random
 from dataclasses import dataclass
 from pathlib import Path
+from time import perf_counter
 from uuid import uuid4
 
 import numpy as np
@@ -28,6 +29,10 @@ class Profile:
     bc_epochs: int
     ipd_updates: int
     baseline_updates: int
+    heads: int = 1
+    learning_rate: float = 1e-4
+    weight_decay: float = 1e-4
+    trained_epochs: int = 1
 
 
 PROFILES = {
@@ -35,6 +40,24 @@ PROFILES = {
     "paper": Profile(
         1_000_000, 256, 1_000, 4, 100_000, 1_000_000, 100, 20, 64, 128, 3,
         10_000, 10, 15, 2_000, 100_000,
+    ),
+    "research": Profile(
+        online_steps=100_000,
+        online_batch=256,
+        online_warmup=1_000,
+        update_interval=4,
+        replay_size=100_000,
+        transitions=100_000,
+        evaluation_runs=100,
+        context=20,
+        batch=64,
+        hidden=128,
+        layers=3,
+        steps_per_epoch=1_000,
+        random_epochs=10,
+        bc_epochs=15,
+        ipd_updates=2_000,
+        baseline_updates=10_000,
     ),
 }
 
@@ -95,9 +118,12 @@ def save_arrays(path, **arrays):
     atomic_write(path, write)
 
 
-def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, report=print):
+def optimize(
+    model, *, steps, checkpoint, rng, objective, after_step=None, report=print,
+    learning_rate=1e-4, weight_decay=1e-4, validate=None,
+):
     """Resume a seeded offline optimizer from a consistent update boundary."""
-    optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4, weight_decay=1e-4)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate, weight_decay=weight_decay)
     first_step = 0
     diagnostics = []
     if checkpoint.exists():
@@ -106,7 +132,7 @@ def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, repor
         optimizer.load_state_dict(state["optimizer"])
         rng.bit_generator.state = state["sampling_rng"]
         torch.set_rng_state(state["torch_rng"])
-        if state["cuda_rng"] is not None:
+        if state["cuda_rng"] is not None and next(model.parameters()).is_cuda:
             torch.cuda.set_rng_state(state["cuda_rng"], next(model.parameters()).device)
         first_step, diagnostics = state["step"], state["diagnostics"]
         if first_step > steps:
@@ -115,6 +141,7 @@ def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, repor
     model.train()
     interval = min(250, max(1, steps // 5))
     rolling = torch.zeros((), device=next(model.parameters()).device)
+    started = perf_counter()
     for step in range(first_step + 1, steps + 1):
         loss = objective()
         optimizer.zero_grad(set_to_none=True)
@@ -129,7 +156,20 @@ def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, repor
             if not np.isfinite(average):
                 raise FloatingPointError(f"Non-finite loss at step {step} for {checkpoint.name}.")
             rolling.zero_()
-            diagnostics.append((step, average))
+            metrics = {}
+            if validate is not None:
+                model.eval()
+                try:
+                    with torch.inference_mode():
+                        metrics = validate()
+                finally:
+                    model.train()
+                if not isinstance(metrics, dict):
+                    metrics = {"validation": metrics}
+                metrics = {name: float(value) for name, value in metrics.items()}
+                if not all(np.isfinite(value) for value in metrics.values()):
+                    raise FloatingPointError(f"Non-finite validation at step {step} for {checkpoint.name}.")
+            diagnostics.append((step, average) if validate is None else (step, average, metrics))
             atomic_write(checkpoint, lambda path: torch.save({
                 "model": model.state_dict(), "optimizer": optimizer.state_dict(),
                 "step": step, "sampling_rng": rng.bit_generator.state,
@@ -140,6 +180,8 @@ def optimize(model, *, steps, checkpoint, rng, objective, after_step=None, repor
                 ),
                 "diagnostics": diagnostics,
             }, path))
-            report(f"{checkpoint.stem} {step:,}/{steps:,} · loss {average:.5f}")
+            eta = (perf_counter() - started) / (step - first_step) * (steps - step)
+            validation = "".join(f" · {name} {value:.5f}" for name, value in metrics.items())
+            report(f"{checkpoint.stem} {step:,}/{steps:,} · loss {average:.5f}{validation} · ETA {eta / 60:.1f} min")
     model.eval()
     return diagnostics
