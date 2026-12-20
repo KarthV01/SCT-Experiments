@@ -22,6 +22,17 @@ $env:PYTHONUTF8 = '1'
 
 The research runner executes the IPD sensitivity analysis, the particle benchmark, the paired belief ablation, and the consolidated report. Particle online training uses CPU because the small actor and critic networks ran faster there in the hardware benchmark. IPD and particle offline fitting use the selected device. For the priority run, add `--qualities expert` to the command. Omit that flag or select additional qualities to extend a completed priority run. Add `--notebooks 01`, `--notebooks 02 03`, or `--notebooks 04` to run those stages separately. A rerun with the same seed, profile, device and artifact directory reuses saved progress. Use a fresh artifact directory when changing the algorithm, budget, or split.
 
+The recorded run used Python 3.13.3, PyTorch `2.16.0+cpu` for online training and particle collection, and PyTorch `2.11.0+cu128` for the CUDA fits. To reproduce the split configuration, run the collectors with the CPU wheel first. Each scenario uses one CPU thread and can run in a separate PowerShell session against the same artifact directory.
+
+```powershell
+python -m venv .venv-cpu
+.venv-cpu\Scripts\python -m pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+.venv-cpu\Scripts\python -m pip install -r requirements.txt
+.venv-cpu\Scripts\python -u -m training.particle_online_research --scenarios simple_tag simple_world --seed 2025 --device cpu --threads 1
+```
+
+Run the CUDA notebook command after those collectors finish. It loads the existing CPU checkpoints and dataset shards. The recorded IPD uses three consecutive training seeds and runs each seed with and without Pavlov in the training tournament. The notebook seed sets the start of that triplet.
+
 ## Profiles and results
 
 | Setting | Debug | Research | Paper profile |
