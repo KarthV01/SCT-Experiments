@@ -48,6 +48,12 @@ def main():
         if missing:
             parser.error(f"Notebook source missing for {', '.join(sorted(missing))}.")
     for source in sources:
+        if run.name == "research" and source.name.startswith("01_"):
+            from .ipd_research import run_research
+
+            seeds = tuple(range(run.seed, run.seed + 3))
+            os.environ["SCT_IPD_SEEDS"] = ",".join(map(str, seeds))
+            run_research(root, seeds=seeds, device=str(run.device))
         print(f"Executing {source.name}", flush=True)
         book = nbformat.read(source, as_version=4)
         for cell in book.cells:
