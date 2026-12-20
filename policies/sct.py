@@ -13,6 +13,32 @@ from torch import nn
 from torch.nn import functional as F
 
 
+def cached_encoder(transformer, positions, embedded, length):
+    """Append causal tokens with a per-layer attention cache for one rollout."""
+    cache = []
+    for layer in transformer.layers:
+        heads = layer.self_attn.num_heads
+        shape = (embedded.shape[0], heads, 3 * length, embedded.shape[-1] // heads)
+        cache.append((embedded.new_empty(shape), embedded.new_empty(shape)))
+
+    def append(token, position):
+        hidden = token + positions[position]
+        for layer, (keys, values) in zip(transformer.layers, cache):
+            attn = layer.self_attn
+            qkv = F.linear(layer.norm1(hidden), attn.in_proj_weight, attn.in_proj_bias)
+            q, k, v = qkv.unflatten(-1, (3, attn.num_heads, -1)).unbind(dim=1)
+            keys[:, :, position] = k
+            values[:, :, position] = v
+            context = F.scaled_dot_product_attention(
+                q.unsqueeze(-2), keys[:, :, :position + 1], values[:, :, :position + 1],
+            ).flatten(1)
+            hidden = hidden + attn.out_proj(context)
+            hidden = hidden + layer.linear2(layer.activation(layer.linear1(layer.norm2(hidden))))
+        return transformer.norm(hidden)
+
+    return append
+
+
 class SCT(nn.Module):
     """Train on local observations and supervised ego/opponent actions.
 
@@ -94,29 +120,9 @@ class SCT(nn.Module):
     def _generate_tokens(self, embedded):
         """Cache earlier causal keys and values while generating detached tokens."""
         length = embedded.shape[1]
-        cache = []
-        for layer in self.transformer.layers:
-            heads = layer.self_attn.num_heads
-            shape = (embedded.shape[0], heads, 3 * length, embedded.shape[-1] // heads)
-            cache.append((embedded.new_empty(shape), embedded.new_empty(shape)))
+        append = cached_encoder(self.transformer, self.positions.weight, embedded, length)
         actions = []
         beliefs = []
-        positions = self.positions.weight
-
-        def append(token, position):
-            hidden = token + positions[position]
-            for layer, (keys, values) in zip(self.transformer.layers, cache):
-                attn = layer.self_attn
-                qkv = F.linear(layer.norm1(hidden), attn.in_proj_weight, attn.in_proj_bias)
-                q, k, v = qkv.unflatten(-1, (3, attn.num_heads, -1)).unbind(dim=1)
-                keys[:, :, position] = k
-                values[:, :, position] = v
-                context = F.scaled_dot_product_attention(
-                    q.unsqueeze(-2), keys[:, :, :position + 1], values[:, :, :position + 1],
-                ).flatten(1)
-                hidden = hidden + attn.out_proj(context)
-                hidden = hidden + layer.linear2(layer.activation(layer.linear1(layer.norm2(hidden))))
-            return self.transformer.norm(hidden)
 
         for time, observation in enumerate(embedded.unbind(1)):
             position = 3 * time
