@@ -1,0 +1,30 @@
+group,opponent,cumulative_payoff,accuracy,wins_stay_losses_shift_agreement,payoff_pct_theoretical_max,cooperation_rate,mutual_cooperation_rate,mutual_defection_rate
+Familiar,always_cooperate,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,always_defect,50,0.98,1.0,10.0,0.5,0.0,0.5
+Familiar,tit_for_tat,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,tit_for_two_tats,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,hard_tft,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,slow_tft,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,spiteful,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,soft_majority,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,hard_majority,359,0.93,0.34,71.8,0.66,0.63,0.0
+Familiar,periodic_cd,150,0.98,0.51,30.0,1.0,0.5,0.0
+Familiar,periodic_ccd,201,0.99,0.67,40.2,1.0,0.67,0.0
+Familiar,periodic_ddc,165,0.96,0.67,33.0,0.5,0.17,0.34
+Familiar,mistrust,266,0.97,0.35,53.2,0.66,0.32,0.0
+Familiar,gradual,300,1.0,1.0,60.0,1.0,1.0,0.0
+Familiar,prober,253,0.95,0.5,50.6,0.5,0.01,0.0
+Familiar,mem2,300,1.0,1.0,60.0,1.0,1.0,0.0
+Pavlov excluded,pavlov,300,1.0,1.0,60.0,1.0,1.0,0.0
+Held out memory,mem_1,50,0.98,1.0,10.0,0.5,0.0,0.5
+Held out memory,mem_2,50,0.98,1.0,10.0,0.5,0.0,0.5
+Held out memory,mem_3,50,0.98,1.0,10.0,0.5,0.0,0.5
+Held out memory,mem_4,50,0.98,1.0,10.0,0.5,0.0,0.5
+Held out memory,mem_5,180,0.8,0.46,36.0,0.27,0.17,0.59
+Held out memory,mem_6,180,0.8,0.46,36.0,0.27,0.17,0.59
+Held out memory,mem_7,180,0.8,0.46,36.0,0.27,0.17,0.59
+Held out memory,mem_8,180,0.8,0.46,36.0,0.27,0.17,0.59
+Held out memory,mem_9,50,0.98,1.0,10.0,0.5,0.0,0.5
+Held out memory,mem_10,50,0.98,1.0,10.0,0.5,0.0,0.5
+Midpoint switch,C to D,150,0.94,0.51,30.0,1.0,0.5,0.0
+Midpoint switch,D to C,225,0.95,0.51,45.0,0.5,0.25,0.25

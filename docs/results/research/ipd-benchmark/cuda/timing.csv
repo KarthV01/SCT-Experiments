@@ -1,0 +1,2 @@
+torch,device,samples,seconds_per_update,seconds_per_validation_rollout,estimated_minutes_six_fits
+2.11.0+cu128,cuda,30,0.3237381800009947,1.3526383999997051,64.74763600019894

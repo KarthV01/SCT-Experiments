@@ -1,0 +1,7 @@
+environment,dataset,algorithm,updates,final_loss,training_seed
+simple_tag,expert,SCT,1000,0.07563223361968995,1002225
+simple_tag,expert,MADT,1000,0.021383435726165773,1002226
+simple_tag,expert,RMADT,1000,0.04263166427612305,1002227
+simple_tag,expert,BC,15000,0.03112710380554199,1002228
+simple_tag,expert,MA-BCQ,10000,82.2863203125,1002229
+simple_tag,expert,OMAR,10000,82.9861328125,1002230

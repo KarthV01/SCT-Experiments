@@ -22,7 +22,7 @@ $env:PYTHONUTF8 = '1'
 
 The research runner executes the IPD sensitivity analysis, the particle benchmark, the paired belief ablation, and the consolidated report. Particle online training uses CPU because the small actor and critic networks ran faster there in the hardware benchmark. IPD and particle offline fitting use the selected device. For the priority run, add `--qualities expert` to the command. Omit that flag or select additional qualities to extend a completed priority run. Add `--notebooks 01`, `--notebooks 02 03`, or `--notebooks 04` to run those stages separately. A rerun with the same seed, profile, device and artifact directory reuses saved progress. Use a fresh artifact directory when changing the algorithm, budget, or split.
 
-The recorded run used Python 3.13.3, PyTorch `2.16.0+cpu` for online training and particle collection, and PyTorch `2.11.0+cu128` for the CUDA fits. To reproduce the split configuration, run the collectors with the CPU wheel first. Each scenario uses one CPU thread and can run in a separate PowerShell session against the same artifact directory.
+The recorded run used Python 3.13.3, PyTorch `2.16.0+cpu` for online training and particle collection, and PyTorch `2.11.0+cu128` for offline work. To reproduce the split configuration, run the collectors with the CPU wheel first. Each scenario uses one CPU thread and can run in a separate PowerShell session against the same artifact directory.
 
 ```powershell
 python -m venv .venv-cpu
@@ -31,7 +31,14 @@ python -m venv .venv-cpu
 .venv-cpu\Scripts\python -u -m training.particle_online_research --scenarios simple_tag simple_world --seed 2025 --device cpu --threads 1
 ```
 
-Run the CUDA notebook command after those collectors finish. It loads the existing CPU checkpoints and dataset shards. The recorded IPD uses three consecutive training seeds and runs each seed with and without Pavlov in the training tournament. The notebook seed sets the start of that triplet.
+After the collectors finish, run the expert fits and frozen evaluation in the CUDA environment.
+
+```powershell
+.venv\Scripts\python -u -m training.run_particle_offline fit --device cuda --qualities expert
+.venv\Scripts\python -u -m training.run_particle_offline evaluate --device cuda --qualities expert
+```
+
+Run the CUDA notebook command with `--notebooks 01 02 03 --qualities expert` to fit IPD and render the expert results. IPD uses three consecutive training seeds and runs each seed with and without Pavlov in the training tournament. The notebook seed sets the start of that triplet. For the recorded medium and random runs, use the split commands in the [particle offline methodology](docs/particle_offline_methodology.md). Once those finish, run the CUDA notebook command with `--notebooks 02 03 04` and omit `--qualities` to render the full reports from saved results.
 
 ## Profiles and results
 
@@ -54,6 +61,7 @@ The three offline transformer architectures use AdamW with learning rate and wei
 - [Research results notebook](notebooks/04_results.ipynb)
 - [Research findings](docs/research_findings.md)
 - [Implementation audit and deviations](docs/reproduction_audit.md)
+- [Research run evidence and artifact checksums](docs/results/research/README.md)
 - [Saved debug results](notebooks/04_results_debug.ipynb)
 
 For historical runs use `python -m training.run_notebooks --profile debug --device cpu --seed 2025` or `python -m training.run_notebooks --profile paper --device cuda --seed 2025`. The `paper` profile retains the historical implementation and is provided as a reproduction configuration. The research notebooks and results are separate from the original notebooks.

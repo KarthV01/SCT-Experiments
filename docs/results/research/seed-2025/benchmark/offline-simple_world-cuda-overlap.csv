@@ -1,0 +1,4 @@
+environment,device,dataset,algorithm,timed_updates,seconds_per_update,peak_cuda_mib,planned_updates,estimated_optimization_hours
+simple_world,cuda,random,SCT,24,0.27313746250001714,343.27734375,10000,0.7587151736111587
+simple_world,cuda,medium,SCT,24,0.27313746250001714,343.27734375,1000,0.07587151736111587
+simple_world,cuda,expert,SCT,24,0.27313746250001714,343.27734375,1000,0.07587151736111587

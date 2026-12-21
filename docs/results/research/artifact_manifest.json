@@ -1,0 +1,477 @@
+{
+  "artifact_root": "artifacts/research",
+  "profile": {
+    "online_steps": 100000,
+    "online_batch": 256,
+    "online_warmup": 1000,
+    "update_interval": 4,
+    "replay_size": 100000,
+    "transitions": 100000,
+    "evaluation_runs": 100,
+    "context": 20,
+    "batch": 64,
+    "hidden": 128,
+    "layers": 3,
+    "steps_per_epoch": 1000,
+    "random_epochs": 10,
+    "bc_epochs": 15,
+    "ipd_updates": 2000,
+    "baseline_updates": 10000,
+    "heads": 1,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "trained_epochs": 1
+  },
+  "particle_run_seed": 2025,
+  "ipd_training_seeds": [
+    2025,
+    2026,
+    2027
+  ],
+  "python": "3.13.3",
+  "online_torch": "2.16.0+cpu",
+  "cuda_torch": "2.11.0+cu128",
+  "cuda_device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "binary_artifacts": [
+    {
+      "path": "ipd-datasets/paper-list.npz",
+      "bytes": 49590,
+      "sha256": "1d05e8c526c9218f8d9b4b702c4e1df59c000c74652884db8e36ac03ea9eb0f2"
+    },
+    {
+      "path": "ipd-datasets/pavlov-included.npz",
+      "bytes": 58024,
+      "sha256": "a1b121b899a97b45a9b652949d4682a26e2651a85a1fb11ff5155506fb86b0a7"
+    },
+    {
+      "path": "seed-2025/ipd/paper-list/sct.pt",
+      "bytes": 7332223,
+      "sha256": "6ebaeaf44c1bc364f76c9da44ad9865b9767399bc4c48ff0f36cd28a63f0e851"
+    },
+    {
+      "path": "seed-2025/ipd/pavlov-included/sct.pt",
+      "bytes": 7332223,
+      "sha256": "7e75dddfc74f435dac0107b47a2742a06c964208f8f578a9b6857b518d7a75e1"
+    },
+    {
+      "path": "seed-2026/ipd/paper-list/sct.pt",
+      "bytes": 7332223,
+      "sha256": "02eed6e980156a3b62aafcf7acfd8fbc64b09ae545296308253f4dbb6a700197"
+    },
+    {
+      "path": "seed-2026/ipd/pavlov-included/sct.pt",
+      "bytes": 7332223,
+      "sha256": "7cc1bc56af0b0dd75c78cc04df9fef941015bdde25b1d31f703b42220e8915e7"
+    },
+    {
+      "path": "seed-2027/ipd/paper-list/sct.pt",
+      "bytes": 7332223,
+      "sha256": "a607c5c95804563b84ad375937b1f73535450b88cea3c971ea82277545d5c96a"
+    },
+    {
+      "path": "seed-2027/ipd/pavlov-included/sct.pt",
+      "bytes": 7332223,
+      "sha256": "a760318bffca83a779dd56dd30f3f2c5c9843add8b0180d689dde643c2c975a3"
+    },
+    {
+      "path": "seed-2025/ipd/paper-list/split.npz",
+      "bytes": 880,
+      "sha256": "441de1b5db7338574d72fa3e1c5b2b81396c16bc658a764e1a2d84e6a24edbcd"
+    },
+    {
+      "path": "seed-2025/ipd/pavlov-included/split.npz",
+      "bytes": 946,
+      "sha256": "4196cbda7bee44f00e30ad18f76ceaebea1c812d27114d76e6f18dfe4ff3da45"
+    },
+    {
+      "path": "seed-2026/ipd/paper-list/split.npz",
+      "bytes": 880,
+      "sha256": "441de1b5db7338574d72fa3e1c5b2b81396c16bc658a764e1a2d84e6a24edbcd"
+    },
+    {
+      "path": "seed-2026/ipd/pavlov-included/split.npz",
+      "bytes": 946,
+      "sha256": "4196cbda7bee44f00e30ad18f76ceaebea1c812d27114d76e6f18dfe4ff3da45"
+    },
+    {
+      "path": "seed-2027/ipd/paper-list/split.npz",
+      "bytes": 880,
+      "sha256": "441de1b5db7338574d72fa3e1c5b2b81396c16bc658a764e1a2d84e6a24edbcd"
+    },
+    {
+      "path": "seed-2027/ipd/pavlov-included/split.npz",
+      "bytes": 946,
+      "sha256": "4196cbda7bee44f00e30ad18f76ceaebea1c812d27114d76e6f18dfe4ff3da45"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MATD3-random.pt",
+      "bytes": 796707,
+      "sha256": "0c0afeb13c4da6e3438e2a2abfd4006e3276fd6a6ce6af968043aba376b48115"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MATD3-random.pt",
+      "bytes": 833571,
+      "sha256": "7561ab276447031a3cd44d4ff26fb375e7e02441707b56b5fb457279d382b3d3"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MATD3-medium.pt",
+      "bytes": 1595747,
+      "sha256": "84bffa2f8a99e7a31f3a27031ee17df6f5a7b5ddf4c89c417a8ba3bdd021500c"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MATD3-medium.pt",
+      "bytes": 1669475,
+      "sha256": "785223d7567e513731cb355c0fe427b8f384a76899284a0fb3e48a2feeead937"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MADDPG-expert.pt",
+      "bytes": 995818,
+      "sha256": "8ee290f58a4145c1dd101288ee8c25885181aaac18e21ad6f4121010ea794395"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MATD3-expert.pt",
+      "bytes": 1595747,
+      "sha256": "b5014e15d953435a19724a3ad2ab6283ce49832990026a1346a2aeda8d1187e1"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MADDPG-expert.pt",
+      "bytes": 1036778,
+      "sha256": "5a9040f8d08b261be27a631eb578c36ec28c936274fb5508391a2d41178e0f4e"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MATD3-expert.pt",
+      "bytes": 1669475,
+      "sha256": "e62cc15acb1f87e19d00f8b16f3ee3dd4796d5b32445be00192a6bb5206294e6"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MADDPG-final.pt",
+      "bytes": 995555,
+      "sha256": "cea62352eaf6fb038bbcdd5586e5be0ed600dbe4424363dc88f080abecd2488b"
+    },
+    {
+      "path": "seed-2025/simple_tag/online/MATD3-final.pt",
+      "bytes": 1595364,
+      "sha256": "171326b78c68badec40501aa6d8be088075482e83c7ffdeefba45a47529b4fc1"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MADDPG-final.pt",
+      "bytes": 1036515,
+      "sha256": "6d4a25fc9738e66b09f33644448a22b002f640207d63f2db3bc17c86fc2e544a"
+    },
+    {
+      "path": "seed-2025/simple_world/online/MATD3-final.pt",
+      "bytes": 1669092,
+      "sha256": "63d0bc80c964a1d3626af3057d36abe6e5c2c14b0661f2aa5fbff127f28a716b"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/BC.pt",
+      "bytes": 1901565,
+      "sha256": "780511692eaaaa2437d4fd0e6c88cd4b6dedc521195260b74fd1214e8b328bbf"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/MA-BCQ.pt",
+      "bytes": 6099463,
+      "sha256": "9445f4e8edd560e7eb0eff44daf74ee41a39916738131dcd5e0d00c69f03c6c5"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/MADT.pt",
+      "bytes": 7397451,
+      "sha256": "ccfade8c76aaa48f851838093fc41f0ec9479209a352b03131b864c28215e7ee"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/OMAR.pt",
+      "bytes": 2841355,
+      "sha256": "f821051705d9e50a1faed3dc5c43d5424f90508f821b61ea90a85f3eebfe9579"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/RMADT.pt",
+      "bytes": 7409603,
+      "sha256": "39bab675d4bc78199a89f78b48bd93fe3e2df428ef51328dffe3e6daea3215f8"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/expert/SCT.pt",
+      "bytes": 7447051,
+      "sha256": "b98ae5ba183530319491ff7eecb0c043a6276b68aca939c90cb7fd994d4bd48b"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/medium/MADT.pt",
+      "bytes": 7397451,
+      "sha256": "85f5c891520335030d4aa7a93e3e7215a4818b56054c28dfcca1f0c4527efe84"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/medium/SCT.pt",
+      "bytes": 7447051,
+      "sha256": "d46ffb43bd431fabc68d6b0adda8b960e718aa60e622a9ff6f9c302a74947b7e"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/BC.pt",
+      "bytes": 2085885,
+      "sha256": "0cfbe12214e3f3a9dd46d1f5fb6bb1e04e663ad04984a390ce2e925437a4afbf"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/MA-BCQ.pt",
+      "bytes": 6302215,
+      "sha256": "2792c94d81dc4cc837587da5d9fd161268d39e77f2fa7304c4bf745208747fdc"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/MADT.pt",
+      "bytes": 7406667,
+      "sha256": "2175960b462cc906c8188e9e935c974cb3c7eb9785cc00d671ddec5c4da8d131"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/OMAR.pt",
+      "bytes": 2878219,
+      "sha256": "f73292e6063890b5dfe292102dc015609b07d68755f2e84ddd746d5072a6022c"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/RMADT.pt",
+      "bytes": 7418819,
+      "sha256": "07b06e4fa31882f453ddaf90698ff7a58c16ca654e3badbe2f0826db23d98925"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/expert/SCT.pt",
+      "bytes": 7456267,
+      "sha256": "145e4d7063a6b7960b9b3bc0169094280cf23ee7d33fd73d575a09eca64e5447"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-000000.npz",
+      "bytes": 2821898,
+      "sha256": "aa16c0d07c02f217761e01ee1312e85a67076285176c179ba483c66b0458a0b4"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-000500.npz",
+      "bytes": 2819769,
+      "sha256": "ac2d04f19c599e75e7c2079a1a29f43068f91f1c9f5c9094537262ece6a47195"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-001000.npz",
+      "bytes": 2813487,
+      "sha256": "a2b26421dda81c1f512cc0d520547ac64ff87619fb497753636a7c1f52b72011"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-001500.npz",
+      "bytes": 2815563,
+      "sha256": "98cb6ca851d562413f197c35f3e37d6e58380d7b5d7ce02db9800e14dcf7766c"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-002000.npz",
+      "bytes": 2818696,
+      "sha256": "54b02a169e102f20b7c07e736407dbdd4daa07c6229b1a0a0174312c40880ccd"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-002500.npz",
+      "bytes": 2817937,
+      "sha256": "26f1a368824465b39d2d994161e0096ebab3218867a1d86d5083b2a020d4a07a"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-003000.npz",
+      "bytes": 2826889,
+      "sha256": "03c20d2bfa911ad6c881461467896962293c64cf588b11ae95c0bcead30bd20c"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/expert/episodes-003500.npz",
+      "bytes": 2822226,
+      "sha256": "ac3c92e28de71d452a649c62c6ff40aec851ae103f1f6607a0d032ff846c68b7"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-000000.npz",
+      "bytes": 2939880,
+      "sha256": "cdb182b85bc711abcd5c5ad97ab0a99ea630e372fdd3c1082d6236cd62110717"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-000500.npz",
+      "bytes": 2947147,
+      "sha256": "0e84808b001a4919200fb7a3a9620b4fde7425dcc4bae52a0bb99f02adb09fde"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-001000.npz",
+      "bytes": 2947222,
+      "sha256": "ad60053940464f37c571f80212d577d37f86c1dd79149b0162a9a6e590aa8638"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-001500.npz",
+      "bytes": 2941455,
+      "sha256": "82fd43c1f0b15ee81762bd5f3ace594c6b048511018563bf22061933706a8eed"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-002000.npz",
+      "bytes": 2941048,
+      "sha256": "23116582f4b034fa62d55c2b29ad839ec0996e7ec00bc6d5de26bdce6dd85439"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-002500.npz",
+      "bytes": 2943442,
+      "sha256": "d85078e129c3ec94f64c80e7a4b99a0c6210cda7feb2f684d97bd942cc29d3aa"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-003000.npz",
+      "bytes": 2949587,
+      "sha256": "58d4c3029f7316fdcaa6cbb0fa1aa1e397788d515f1142ec944e819695d16092"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/medium/episodes-003500.npz",
+      "bytes": 2946027,
+      "sha256": "449ff57a93b423fb587f0f89aecc3a497f8236ba30dae56ea1ef42f00cbdef93"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-000000.npz",
+      "bytes": 3027260,
+      "sha256": "9372c7d28cdbf76e86cf01748bcf5b76b83993a7f47ed166b6db43884d41a92c"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-000500.npz",
+      "bytes": 3027981,
+      "sha256": "c0b64882898206b50b80108433e94f9a6bd5b2a072e6266b93b5460b9b7275d7"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-001000.npz",
+      "bytes": 3027224,
+      "sha256": "b2ade269ff99f8b810e3ffdbea03bfde8f54b01addb6d4223da04de7e03d399a"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-001500.npz",
+      "bytes": 3027384,
+      "sha256": "1847ee7b57db6d83b23dafacb0a0dedeaea5d2865e944723919e06a3d44437e8"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-002000.npz",
+      "bytes": 3027632,
+      "sha256": "a70928414c6f0f38784eae7b0f75c51781d2fec344fb8bf740c28baa86ab9c0b"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-002500.npz",
+      "bytes": 3026118,
+      "sha256": "c1f871b685363313a7cb7657c526f2a1a6c38b4aba9d8eacae9a7e42ed9ae3e1"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-003000.npz",
+      "bytes": 3027328,
+      "sha256": "efe279d7686c833db38c22a8d222894f54d6afc714dc8ef6f1c4a2880dc8d037"
+    },
+    {
+      "path": "seed-2025/simple_tag/datasets/random/episodes-003500.npz",
+      "bytes": 3027565,
+      "sha256": "b68f51bc440872c2a007d2c2a874cbf91c6ad980ad4b8de16e9c467ef9f5d5b9"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-000000.npz",
+      "bytes": 3206546,
+      "sha256": "9ae98d4e68b4ebc5d026c46684ff0fd4591bfabc3aa42e70e3011189cee04fbf"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-000500.npz",
+      "bytes": 3214110,
+      "sha256": "5456138896a1cbeeb9f25a9ec4f2bf444767889be28fe1ef4c5014f6720b1b3b"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-001000.npz",
+      "bytes": 3202115,
+      "sha256": "25009eca1aaf2b890c41bee9d21f1261adf617a3fbc6a28a3308c33db2f2d1f1"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-001500.npz",
+      "bytes": 3203417,
+      "sha256": "602cf646a6bb6f6a93b42e5ac515b16b08f28a808c04e5082b1142f5aa14a970"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-002000.npz",
+      "bytes": 3202807,
+      "sha256": "705b69329950160bc46ca1f0cb219f74f2fe72311461fe42ddbcb6b5ffd358aa"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-002500.npz",
+      "bytes": 3206526,
+      "sha256": "9e68ac4a61b13902f900ea42e26217c4d8be8160510879ec1d0ef336458c8d2f"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-003000.npz",
+      "bytes": 3209683,
+      "sha256": "23e355cf011219b97ab1566cfae8673b8953f1b610c59ffe2e9fb673e0a3154f"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/expert/episodes-003500.npz",
+      "bytes": 3208077,
+      "sha256": "adbe2e658fdf60635c8e13633f95437b9eb0fc37a42842c570264b80d40a047a"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-000000.npz",
+      "bytes": 3265854,
+      "sha256": "5793f9707cfd03d7b8b35a15eba17804b7ceabfc7e809aac99dc4047d9f1e610"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-000500.npz",
+      "bytes": 3271349,
+      "sha256": "32f5fbe8cc3e489d4b9afec11cb49a8e6722a05ea4c8af64e9bf5730a80b12c5"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-001000.npz",
+      "bytes": 3260204,
+      "sha256": "9ff1447cd2bb09dd7b1dea5d55d811012b0bdf6bd2b0d580c6340f8d3d863c0c"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-001500.npz",
+      "bytes": 3258370,
+      "sha256": "2a62623148902581d883f6c2502cea039e013622e4b266bdb0f03e21366b1dea"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-002000.npz",
+      "bytes": 3256275,
+      "sha256": "f99531aa8591f3f9e0fa21d1cdf258a043fd61da2e57a08b465979ea7c79145c"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-002500.npz",
+      "bytes": 3261448,
+      "sha256": "1032378f2450fe94b805f2717e43cd99af540904ea954c700368c8142e7729ae"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-003000.npz",
+      "bytes": 3263240,
+      "sha256": "4192b8d32d7cea7f3ad18424643201ed32591393502e453759adfb22ded06b10"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/medium/episodes-003500.npz",
+      "bytes": 3263986,
+      "sha256": "07548b420eba7bd4d2686fec8eabe49cab9d15c71ec820ce7aed3b19c96cb59c"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-000000.npz",
+      "bytes": 3435988,
+      "sha256": "560c3fcb8f4170b2334d996153db4d884f637399bed92cdba61ac8f8b6500163"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-000500.npz",
+      "bytes": 3436314,
+      "sha256": "331e1807859d5b76ceec59fc7036bb928a8f2beadeee76a08f8f5cf77d6816b1"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-001000.npz",
+      "bytes": 3435555,
+      "sha256": "98b267056e05abe5f21f9c7733901c0b6ecadbfc1857ae98db016a1e4e5dd2f0"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-001500.npz",
+      "bytes": 3436156,
+      "sha256": "87851ce6ef4ab2f0ecdbe6781be3b4253915d55822993b7f61a409e5a46dc3a1"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-002000.npz",
+      "bytes": 3435805,
+      "sha256": "449e9ec663aa1dc13f0f716c0d6bac3e2f0ccc029753b6385874516ca7381e0f"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-002500.npz",
+      "bytes": 3436420,
+      "sha256": "a038f181eb63383bc9aa690a64a7941ede74e4b660a29d3e7d5a9b4358214d5f"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-003000.npz",
+      "bytes": 3436876,
+      "sha256": "d84cabafc89733cf55453c9031dc5ca842bb9b5338162e66b3d2975de8b77683"
+    },
+    {
+      "path": "seed-2025/simple_world/datasets/random/episodes-003500.npz",
+      "bytes": 3436810,
+      "sha256": "32140719263cde6b89751302aae87655f8d9dad40e33badc736915be5332aae7"
+    }
+  ]
+}

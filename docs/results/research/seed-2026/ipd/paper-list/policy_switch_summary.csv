@@ -1,0 +1,3 @@
+opponent,switch_round,first_correct_delay,sustained_delay,pre_switch_accuracy,post_switch_accuracy,cooperation_before,cooperation_after
+C to D,51,6,6,1.0,0.88,1.0,1.0
+D to C,51,1,5,0.96,0.94,0.5,0.5

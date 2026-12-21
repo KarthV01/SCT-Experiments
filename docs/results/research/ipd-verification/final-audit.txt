@@ -1,0 +1,7 @@
+2.11.0+cu128 on NVIDIA GeForce RTX 4070 Laptop GPU
+Verified seed 2025 pavlov-included: 289 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 0
+Verified seed 2026 pavlov-included: 289 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 4
+Verified seed 2027 pavlov-included: 289 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 1
+Verified seed 2025 paper-list: 256 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 0
+Verified seed 2026 paper-list: 256 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 1
+Verified seed 2027 paper-list: 256 episodes, 2000 updates, 2900 frozen evaluation rounds; normalized rows corrected: 1

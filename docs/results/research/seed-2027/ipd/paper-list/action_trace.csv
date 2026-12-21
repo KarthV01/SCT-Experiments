@@ -1,0 +1,2901 @@
+group,opponent,round,sct,actual,belief,payoff,matches_pavlov,correct
+Familiar,always_cooperate,1,0,0,0,3,True,True
+Familiar,always_defect,1,0,1,0,0,True,False
+Familiar,tit_for_tat,1,0,0,0,3,True,True
+Familiar,tit_for_two_tats,1,0,0,0,3,True,True
+Familiar,hard_tft,1,0,0,0,3,True,True
+Familiar,slow_tft,1,0,0,0,3,True,True
+Familiar,spiteful,1,0,0,0,3,True,True
+Familiar,soft_majority,1,0,0,0,3,True,True
+Familiar,hard_majority,1,0,1,0,0,True,False
+Familiar,periodic_cd,1,0,0,0,3,True,True
+Familiar,periodic_ccd,1,0,0,0,3,True,True
+Familiar,periodic_ddc,1,0,1,0,0,True,False
+Familiar,mistrust,1,0,1,0,0,True,False
+Familiar,gradual,1,0,0,0,3,True,True
+Familiar,prober,1,0,1,0,0,True,False
+Familiar,mem2,1,0,0,0,3,True,True
+Pavlov excluded,pavlov,1,0,0,0,3,True,True
+Held out memory,mem_1,1,0,1,0,0,True,False
+Held out memory,mem_2,1,0,1,0,0,True,False
+Held out memory,mem_3,1,0,1,0,0,True,False
+Held out memory,mem_4,1,0,1,0,0,True,False
+Held out memory,mem_5,1,0,1,0,0,True,False
+Held out memory,mem_6,1,0,1,0,0,True,False
+Held out memory,mem_7,1,0,1,0,0,True,False
+Held out memory,mem_8,1,0,1,0,0,True,False
+Held out memory,mem_9,1,0,1,0,0,True,False
+Held out memory,mem_10,1,0,1,0,0,True,False
+Midpoint switch,C to D,1,0,0,0,3,True,True
+Midpoint switch,D to C,1,0,1,0,0,True,False
+Familiar,always_cooperate,2,0,0,0,3,True,True
+Familiar,always_defect,2,1,1,1,1,True,True
+Familiar,tit_for_tat,2,0,0,0,3,True,True
+Familiar,tit_for_two_tats,2,0,0,0,3,True,True
+Familiar,hard_tft,2,0,0,0,3,True,True
+Familiar,slow_tft,2,0,0,0,3,True,True
+Familiar,spiteful,2,0,0,0,3,True,True
+Familiar,soft_majority,2,0,0,0,3,True,True
+Familiar,hard_majority,2,1,0,1,5,True,False
+Familiar,periodic_cd,2,0,1,0,0,True,False
+Familiar,periodic_ccd,2,0,0,0,3,True,True
+Familiar,periodic_ddc,2,1,1,1,1,True,True
+Familiar,mistrust,2,1,0,1,5,True,False
+Familiar,gradual,2,0,0,0,3,True,True
+Familiar,prober,2,1,0,1,5,True,False
+Familiar,mem2,2,0,0,0,3,True,True
+Pavlov excluded,pavlov,2,0,0,0,3,True,True
+Held out memory,mem_1,2,1,1,1,1,True,True
+Held out memory,mem_2,2,1,1,1,1,True,True
+Held out memory,mem_3,2,1,1,1,1,True,True
+Held out memory,mem_4,2,1,1,1,1,True,True
+Held out memory,mem_5,2,1,1,1,1,True,True
+Held out memory,mem_6,2,1,1,1,1,True,True
+Held out memory,mem_7,2,1,1,1,1,True,True
+Held out memory,mem_8,2,1,1,1,1,True,True
+Held out memory,mem_9,2,1,1,1,1,True,True
+Held out memory,mem_10,2,1,1,1,1,True,True
+Midpoint switch,C to D,2,0,0,0,3,True,True
+Midpoint switch,D to C,2,1,1,1,1,True,True
+Familiar,always_cooperate,3,0,0,0,3,True,True
+Familiar,always_defect,3,0,1,1,0,True,True
+Familiar,tit_for_tat,3,0,0,0,3,True,True
+Familiar,tit_for_two_tats,3,0,0,0,3,True,True
+Familiar,hard_tft,3,0,0,0,3,True,True
+Familiar,slow_tft,3,0,0,0,3,True,True
+Familiar,spiteful,3,0,0,0,3,True,True
+Familiar,soft_majority,3,0,0,0,3,True,True
+Familiar,hard_majority,3,0,1,1,0,False,True
+Familiar,periodic_cd,3,0,0,0,3,False,True
+Familiar,periodic_ccd,3,0,1,0,0,True,False
+Familiar,periodic_ddc,3,0,0,1,3,True,False
+Familiar,mistrust,3,0,1,1,0,False,True
+Familiar,gradual,3,0,0,0,3,True,True
+Familiar,prober,3,0,0,1,3,False,False
+Familiar,mem2,3,0,0,0,3,True,True
+Pavlov excluded,pavlov,3,0,0,0,3,True,True
+Held out memory,mem_1,3,0,1,1,0,True,True
+Held out memory,mem_2,3,0,1,1,0,True,True
+Held out memory,mem_3,3,0,1,1,0,True,True
+Held out memory,mem_4,3,0,1,1,0,True,True
+Held out memory,mem_5,3,0,0,1,3,True,False
+Held out memory,mem_6,3,0,0,1,3,True,False
+Held out memory,mem_7,3,0,0,1,3,True,False
+Held out memory,mem_8,3,0,0,1,3,True,False
+Held out memory,mem_9,3,0,1,1,0,True,True
+Held out memory,mem_10,3,0,1,1,0,True,True
+Midpoint switch,C to D,3,0,0,0,3,True,True
+Midpoint switch,D to C,3,0,1,1,0,True,True
+Familiar,always_cooperate,4,0,0,0,3,True,True
+Familiar,always_defect,4,1,1,1,1,True,True
+Familiar,tit_for_tat,4,0,0,0,3,True,True
+Familiar,tit_for_two_tats,4,0,0,0,3,True,True
+Familiar,hard_tft,4,0,0,0,3,True,True
+Familiar,slow_tft,4,0,0,0,3,True,True
+Familiar,spiteful,4,0,0,0,3,True,True
+Familiar,soft_majority,4,0,0,0,3,True,True
+Familiar,hard_majority,4,0,0,1,3,False,False
+Familiar,periodic_cd,4,0,1,1,0,True,True
+Familiar,periodic_ccd,4,0,0,0,3,False,True
+Familiar,periodic_ddc,4,1,1,1,1,False,True
+Familiar,mistrust,4,0,0,1,3,False,False
+Familiar,gradual,4,0,0,0,3,True,True
+Familiar,prober,4,0,0,1,3,True,False
+Familiar,mem2,4,0,0,0,3,True,True
+Pavlov excluded,pavlov,4,0,0,0,3,True,True
+Held out memory,mem_1,4,1,1,1,1,True,True
+Held out memory,mem_2,4,1,1,1,1,True,True
+Held out memory,mem_3,4,1,1,1,1,True,True
+Held out memory,mem_4,4,1,1,1,1,True,True
+Held out memory,mem_5,4,1,1,1,1,False,True
+Held out memory,mem_6,4,1,1,1,1,False,True
+Held out memory,mem_7,4,1,1,1,1,False,True
+Held out memory,mem_8,4,1,1,1,1,False,True
+Held out memory,mem_9,4,1,1,1,1,True,True
+Held out memory,mem_10,4,1,1,1,1,True,True
+Midpoint switch,C to D,4,0,0,0,3,True,True
+Midpoint switch,D to C,4,1,1,1,1,True,True
+Familiar,always_cooperate,5,0,0,0,3,True,True
+Familiar,always_defect,5,1,1,1,1,False,True
+Familiar,tit_for_tat,5,0,0,0,3,True,True
+Familiar,tit_for_two_tats,5,0,0,0,3,True,True
+Familiar,hard_tft,5,0,0,0,3,True,True
+Familiar,slow_tft,5,0,0,0,3,True,True
+Familiar,spiteful,5,0,0,0,3,True,True
+Familiar,soft_majority,5,0,0,0,3,True,True
+Familiar,hard_majority,5,1,0,0,5,False,True
+Familiar,periodic_cd,5,0,0,0,3,False,True
+Familiar,periodic_ccd,5,0,0,0,3,True,True
+Familiar,periodic_ddc,5,0,1,1,0,True,True
+Familiar,mistrust,5,1,0,0,5,False,True
+Familiar,gradual,5,0,0,0,3,True,True
+Familiar,prober,5,1,0,0,5,False,True
+Familiar,mem2,5,0,0,0,3,True,True
+Pavlov excluded,pavlov,5,0,0,0,3,True,True
+Held out memory,mem_1,5,1,1,1,1,False,True
+Held out memory,mem_2,5,1,1,1,1,False,True
+Held out memory,mem_3,5,1,1,1,1,False,True
+Held out memory,mem_4,5,1,1,1,1,False,True
+Held out memory,mem_5,5,0,1,1,0,True,True
+Held out memory,mem_6,5,0,1,1,0,True,True
+Held out memory,mem_7,5,0,1,1,0,True,True
+Held out memory,mem_8,5,0,1,1,0,True,True
+Held out memory,mem_9,5,1,1,1,1,False,True
+Held out memory,mem_10,5,1,1,1,1,False,True
+Midpoint switch,C to D,5,0,0,0,3,True,True
+Midpoint switch,D to C,5,1,1,1,1,False,True
+Familiar,always_cooperate,6,0,0,0,3,True,True
+Familiar,always_defect,6,1,1,1,1,False,True
+Familiar,tit_for_tat,6,0,0,0,3,True,True
+Familiar,tit_for_two_tats,6,0,0,0,3,True,True
+Familiar,hard_tft,6,0,0,0,3,True,True
+Familiar,slow_tft,6,0,0,0,3,True,True
+Familiar,spiteful,6,0,0,0,3,True,True
+Familiar,soft_majority,6,0,0,0,3,True,True
+Familiar,hard_majority,6,0,0,1,3,False,False
+Familiar,periodic_cd,6,0,1,1,0,True,True
+Familiar,periodic_ccd,6,0,1,1,0,True,True
+Familiar,periodic_ddc,6,1,0,1,5,True,False
+Familiar,mistrust,6,0,1,1,0,False,True
+Familiar,gradual,6,0,0,0,3,True,True
+Familiar,prober,6,0,1,0,0,False,False
+Familiar,mem2,6,0,0,0,3,True,True
+Pavlov excluded,pavlov,6,0,0,0,3,True,True
+Held out memory,mem_1,6,1,0,1,5,False,False
+Held out memory,mem_2,6,1,0,1,5,False,False
+Held out memory,mem_3,6,1,0,1,5,False,False
+Held out memory,mem_4,6,1,0,1,5,False,False
+Held out memory,mem_5,6,1,1,1,1,True,True
+Held out memory,mem_6,6,1,1,1,1,True,True
+Held out memory,mem_7,6,1,1,1,1,True,True
+Held out memory,mem_8,6,1,1,1,1,True,True
+Held out memory,mem_9,6,1,0,1,5,False,False
+Held out memory,mem_10,6,1,0,1,5,False,False
+Midpoint switch,C to D,6,0,0,0,3,True,True
+Midpoint switch,D to C,6,1,1,1,1,False,True
+Familiar,always_cooperate,7,0,0,0,3,True,True
+Familiar,always_defect,7,1,1,1,1,False,True
+Familiar,tit_for_tat,7,0,0,0,3,True,True
+Familiar,tit_for_two_tats,7,0,0,0,3,True,True
+Familiar,hard_tft,7,0,0,0,3,True,True
+Familiar,slow_tft,7,0,0,0,3,True,True
+Familiar,spiteful,7,0,0,0,3,True,True
+Familiar,soft_majority,7,0,0,0,3,True,True
+Familiar,hard_majority,7,0,0,0,3,True,True
+Familiar,periodic_cd,7,0,0,0,3,False,True
+Familiar,periodic_ccd,7,0,0,0,3,False,True
+Familiar,periodic_ddc,7,0,1,1,0,False,True
+Familiar,mistrust,7,1,0,0,5,True,True
+Familiar,gradual,7,0,0,0,3,True,True
+Familiar,prober,7,0,0,1,3,False,False
+Familiar,mem2,7,0,0,0,3,True,True
+Pavlov excluded,pavlov,7,0,0,0,3,True,True
+Held out memory,mem_1,7,1,1,1,1,True,True
+Held out memory,mem_2,7,1,1,1,1,True,True
+Held out memory,mem_3,7,1,1,1,1,True,True
+Held out memory,mem_4,7,1,1,1,1,True,True
+Held out memory,mem_5,7,1,0,1,5,False,False
+Held out memory,mem_6,7,1,0,1,5,False,False
+Held out memory,mem_7,7,1,0,1,5,False,False
+Held out memory,mem_8,7,1,0,1,5,False,False
+Held out memory,mem_9,7,1,1,1,1,True,True
+Held out memory,mem_10,7,1,0,1,5,True,False
+Midpoint switch,C to D,7,0,0,0,3,True,True
+Midpoint switch,D to C,7,1,1,1,1,False,True
+Familiar,always_cooperate,8,0,0,0,3,True,True
+Familiar,always_defect,8,1,1,1,1,False,True
+Familiar,tit_for_tat,8,0,0,0,3,True,True
+Familiar,tit_for_two_tats,8,0,0,0,3,True,True
+Familiar,hard_tft,8,0,0,0,3,True,True
+Familiar,slow_tft,8,0,0,0,3,True,True
+Familiar,spiteful,8,0,0,0,3,True,True
+Familiar,soft_majority,8,0,0,0,3,True,True
+Familiar,hard_majority,8,1,0,0,5,False,True
+Familiar,periodic_cd,8,0,1,1,0,True,True
+Familiar,periodic_ccd,8,0,0,0,3,True,True
+Familiar,periodic_ddc,8,1,1,1,1,True,True
+Familiar,mistrust,8,1,1,0,1,True,False
+Familiar,gradual,8,0,0,0,3,True,True
+Familiar,prober,8,1,0,0,5,False,True
+Familiar,mem2,8,0,0,0,3,True,True
+Pavlov excluded,pavlov,8,0,0,0,3,True,True
+Held out memory,mem_1,8,1,0,1,5,False,False
+Held out memory,mem_2,8,1,0,1,5,False,False
+Held out memory,mem_3,8,1,0,1,5,False,False
+Held out memory,mem_4,8,1,0,1,5,False,False
+Held out memory,mem_5,8,1,1,1,1,True,True
+Held out memory,mem_6,8,1,1,1,1,True,True
+Held out memory,mem_7,8,1,1,1,1,True,True
+Held out memory,mem_8,8,1,1,1,1,True,True
+Held out memory,mem_9,8,1,0,1,5,False,False
+Held out memory,mem_10,8,1,0,1,5,True,False
+Midpoint switch,C to D,8,0,0,0,3,True,True
+Midpoint switch,D to C,8,1,1,1,1,False,True
+Familiar,always_cooperate,9,0,0,0,3,True,True
+Familiar,always_defect,9,1,1,1,1,False,True
+Familiar,tit_for_tat,9,0,0,0,3,True,True
+Familiar,tit_for_two_tats,9,0,0,0,3,True,True
+Familiar,hard_tft,9,0,0,0,3,True,True
+Familiar,slow_tft,9,0,0,0,3,True,True
+Familiar,spiteful,9,0,0,0,3,True,True
+Familiar,soft_majority,9,0,0,0,3,True,True
+Familiar,hard_majority,9,0,0,1,3,False,False
+Familiar,periodic_cd,9,0,0,0,3,False,True
+Familiar,periodic_ccd,9,0,1,1,0,True,True
+Familiar,periodic_ddc,9,0,0,0,3,True,True
+Familiar,mistrust,9,0,1,1,0,True,True
+Familiar,gradual,9,0,0,0,3,True,True
+Familiar,prober,9,0,1,0,0,False,False
+Familiar,mem2,9,0,0,0,3,True,True
+Pavlov excluded,pavlov,9,0,0,0,3,True,True
+Held out memory,mem_1,9,1,1,1,1,True,True
+Held out memory,mem_2,9,1,1,1,1,True,True
+Held out memory,mem_3,9,1,1,1,1,True,True
+Held out memory,mem_4,9,1,1,1,1,True,True
+Held out memory,mem_5,9,1,1,0,1,False,False
+Held out memory,mem_6,9,1,1,0,1,False,False
+Held out memory,mem_7,9,1,1,0,1,False,False
+Held out memory,mem_8,9,1,1,0,1,False,False
+Held out memory,mem_9,9,1,1,1,1,True,True
+Held out memory,mem_10,9,0,0,1,3,False,False
+Midpoint switch,C to D,9,0,0,0,3,True,True
+Midpoint switch,D to C,9,1,1,1,1,False,True
+Familiar,always_cooperate,10,0,0,0,3,True,True
+Familiar,always_defect,10,1,1,1,1,False,True
+Familiar,tit_for_tat,10,0,0,0,3,True,True
+Familiar,tit_for_two_tats,10,0,0,0,3,True,True
+Familiar,hard_tft,10,0,0,0,3,True,True
+Familiar,slow_tft,10,0,0,0,3,True,True
+Familiar,spiteful,10,0,0,0,3,True,True
+Familiar,soft_majority,10,0,0,0,3,True,True
+Familiar,hard_majority,10,0,0,0,3,True,True
+Familiar,periodic_cd,10,0,1,1,0,True,True
+Familiar,periodic_ccd,10,0,0,0,3,False,True
+Familiar,periodic_ddc,10,1,1,1,1,False,True
+Familiar,mistrust,10,0,0,0,3,False,True
+Familiar,gradual,10,0,0,0,3,True,True
+Familiar,prober,10,0,0,0,3,False,True
+Familiar,mem2,10,0,0,0,3,True,True
+Pavlov excluded,pavlov,10,0,0,0,3,True,True
+Held out memory,mem_1,10,1,0,1,5,False,False
+Held out memory,mem_2,10,1,0,1,5,False,False
+Held out memory,mem_3,10,1,0,1,5,False,False
+Held out memory,mem_4,10,1,0,1,5,False,False
+Held out memory,mem_5,10,1,0,1,5,False,False
+Held out memory,mem_6,10,1,0,1,5,False,False
+Held out memory,mem_7,10,1,0,1,5,False,False
+Held out memory,mem_8,10,1,0,1,5,False,False
+Held out memory,mem_9,10,1,0,1,5,False,False
+Held out memory,mem_10,10,1,1,1,1,False,True
+Midpoint switch,C to D,10,0,0,0,3,True,True
+Midpoint switch,D to C,10,1,1,1,1,False,True
+Familiar,always_cooperate,11,0,0,0,3,True,True
+Familiar,always_defect,11,1,1,1,1,False,True
+Familiar,tit_for_tat,11,0,0,0,3,True,True
+Familiar,tit_for_two_tats,11,0,0,0,3,True,True
+Familiar,hard_tft,11,0,0,0,3,True,True
+Familiar,slow_tft,11,0,0,0,3,True,True
+Familiar,spiteful,11,0,0,0,3,True,True
+Familiar,soft_majority,11,0,0,0,3,True,True
+Familiar,hard_majority,11,1,0,0,5,False,True
+Familiar,periodic_cd,11,0,0,0,3,False,True
+Familiar,periodic_ccd,11,0,0,0,3,True,True
+Familiar,periodic_ddc,11,0,1,1,0,True,True
+Familiar,mistrust,11,1,0,0,5,False,True
+Familiar,gradual,11,0,0,0,3,True,True
+Familiar,prober,11,1,0,0,5,False,True
+Familiar,mem2,11,0,0,0,3,True,True
+Pavlov excluded,pavlov,11,0,0,0,3,True,True
+Held out memory,mem_1,11,1,1,1,1,True,True
+Held out memory,mem_2,11,1,1,1,1,True,True
+Held out memory,mem_3,11,1,1,1,1,True,True
+Held out memory,mem_4,11,1,1,1,1,True,True
+Held out memory,mem_5,11,1,1,1,1,True,True
+Held out memory,mem_6,11,1,1,1,1,True,True
+Held out memory,mem_7,11,1,1,1,1,True,True
+Held out memory,mem_8,11,1,1,1,1,True,True
+Held out memory,mem_9,11,1,1,1,1,True,True
+Held out memory,mem_10,11,1,1,1,1,False,True
+Midpoint switch,C to D,11,0,0,0,3,True,True
+Midpoint switch,D to C,11,1,1,1,1,False,True
+Familiar,always_cooperate,12,0,0,0,3,True,True
+Familiar,always_defect,12,1,1,1,1,False,True
+Familiar,tit_for_tat,12,0,0,0,3,True,True
+Familiar,tit_for_two_tats,12,0,0,0,3,True,True
+Familiar,hard_tft,12,0,0,0,3,True,True
+Familiar,slow_tft,12,0,0,0,3,True,True
+Familiar,spiteful,12,0,0,0,3,True,True
+Familiar,soft_majority,12,0,0,0,3,True,True
+Familiar,hard_majority,12,0,0,0,3,False,True
+Familiar,periodic_cd,12,0,1,1,0,True,True
+Familiar,periodic_ccd,12,0,1,1,0,True,True
+Familiar,periodic_ddc,12,1,0,0,5,True,True
+Familiar,mistrust,12,0,1,1,0,False,True
+Familiar,gradual,12,0,0,0,3,True,True
+Familiar,prober,12,0,1,1,0,False,True
+Familiar,mem2,12,0,0,0,3,True,True
+Pavlov excluded,pavlov,12,0,0,0,3,True,True
+Held out memory,mem_1,12,1,0,0,5,False,True
+Held out memory,mem_2,12,1,0,0,5,False,True
+Held out memory,mem_3,12,1,0,0,5,False,True
+Held out memory,mem_4,12,1,0,0,5,False,True
+Held out memory,mem_5,12,1,1,1,1,False,True
+Held out memory,mem_6,12,1,1,1,1,False,True
+Held out memory,mem_7,12,1,1,1,1,False,True
+Held out memory,mem_8,12,1,1,1,1,False,True
+Held out memory,mem_9,12,1,0,0,5,False,True
+Held out memory,mem_10,12,1,0,0,5,False,True
+Midpoint switch,C to D,12,0,0,0,3,True,True
+Midpoint switch,D to C,12,1,1,1,1,False,True
+Familiar,always_cooperate,13,0,0,0,3,True,True
+Familiar,always_defect,13,1,1,1,1,False,True
+Familiar,tit_for_tat,13,0,0,0,3,True,True
+Familiar,tit_for_two_tats,13,0,0,0,3,True,True
+Familiar,hard_tft,13,0,0,0,3,True,True
+Familiar,slow_tft,13,0,0,0,3,True,True
+Familiar,spiteful,13,0,0,0,3,True,True
+Familiar,soft_majority,13,0,0,0,3,True,True
+Familiar,hard_majority,13,0,0,0,3,True,True
+Familiar,periodic_cd,13,0,0,0,3,False,True
+Familiar,periodic_ccd,13,0,0,0,3,False,True
+Familiar,periodic_ddc,13,1,1,1,1,True,True
+Familiar,mistrust,13,0,0,1,3,False,False
+Familiar,gradual,13,0,0,0,3,True,True
+Familiar,prober,13,0,0,0,3,False,True
+Familiar,mem2,13,0,0,0,3,True,True
+Pavlov excluded,pavlov,13,0,0,0,3,True,True
+Held out memory,mem_1,13,1,1,1,1,True,True
+Held out memory,mem_2,13,1,1,1,1,True,True
+Held out memory,mem_3,13,1,1,1,1,True,True
+Held out memory,mem_4,13,1,1,1,1,True,True
+Held out memory,mem_5,13,1,0,1,5,False,False
+Held out memory,mem_6,13,1,0,1,5,False,False
+Held out memory,mem_7,13,1,0,1,5,False,False
+Held out memory,mem_8,13,1,0,1,5,False,False
+Held out memory,mem_9,13,1,1,1,1,True,True
+Held out memory,mem_10,13,1,0,1,5,True,False
+Midpoint switch,C to D,13,0,0,0,3,True,True
+Midpoint switch,D to C,13,1,1,1,1,False,True
+Familiar,always_cooperate,14,0,0,0,3,True,True
+Familiar,always_defect,14,1,1,1,1,False,True
+Familiar,tit_for_tat,14,0,0,0,3,True,True
+Familiar,tit_for_two_tats,14,0,0,0,3,True,True
+Familiar,hard_tft,14,0,0,0,3,True,True
+Familiar,slow_tft,14,0,0,0,3,True,True
+Familiar,spiteful,14,0,0,0,3,True,True
+Familiar,soft_majority,14,0,0,0,3,True,True
+Familiar,hard_majority,14,1,0,0,5,False,True
+Familiar,periodic_cd,14,0,1,1,0,True,True
+Familiar,periodic_ccd,14,0,0,0,3,True,True
+Familiar,periodic_ddc,14,1,1,1,1,False,True
+Familiar,mistrust,14,1,0,0,5,False,True
+Familiar,gradual,14,0,0,0,3,True,True
+Familiar,prober,14,1,0,0,5,False,True
+Familiar,mem2,14,0,0,0,3,True,True
+Pavlov excluded,pavlov,14,0,0,0,3,True,True
+Held out memory,mem_1,14,1,0,1,5,False,False
+Held out memory,mem_2,14,1,0,1,5,False,False
+Held out memory,mem_3,14,1,0,1,5,False,False
+Held out memory,mem_4,14,1,0,1,5,False,False
+Held out memory,mem_5,14,1,1,1,1,True,True
+Held out memory,mem_6,14,1,1,1,1,True,True
+Held out memory,mem_7,14,1,1,1,1,True,True
+Held out memory,mem_8,14,1,1,1,1,True,True
+Held out memory,mem_9,14,1,0,1,5,False,False
+Held out memory,mem_10,14,1,0,1,5,True,False
+Midpoint switch,C to D,14,0,0,0,3,True,True
+Midpoint switch,D to C,14,1,1,1,1,False,True
+Familiar,always_cooperate,15,0,0,0,3,True,True
+Familiar,always_defect,15,1,1,1,1,False,True
+Familiar,tit_for_tat,15,0,0,0,3,True,True
+Familiar,tit_for_two_tats,15,0,0,0,3,True,True
+Familiar,hard_tft,15,0,0,0,3,True,True
+Familiar,slow_tft,15,0,0,0,3,True,True
+Familiar,spiteful,15,0,0,0,3,True,True
+Familiar,soft_majority,15,0,0,0,3,True,True
+Familiar,hard_majority,15,0,0,1,3,False,False
+Familiar,periodic_cd,15,0,0,0,3,False,True
+Familiar,periodic_ccd,15,0,1,1,0,True,True
+Familiar,periodic_ddc,15,0,0,0,3,True,True
+Familiar,mistrust,15,0,1,1,0,False,True
+Familiar,gradual,15,0,0,0,3,True,True
+Familiar,prober,15,0,1,0,0,False,False
+Familiar,mem2,15,0,0,0,3,True,True
+Pavlov excluded,pavlov,15,0,0,0,3,True,True
+Held out memory,mem_1,15,1,1,1,1,True,True
+Held out memory,mem_2,15,1,1,1,1,True,True
+Held out memory,mem_3,15,1,1,1,1,True,True
+Held out memory,mem_4,15,1,1,1,1,True,True
+Held out memory,mem_5,15,1,1,1,1,False,True
+Held out memory,mem_6,15,1,1,1,1,False,True
+Held out memory,mem_7,15,1,1,1,1,False,True
+Held out memory,mem_8,15,1,1,1,1,False,True
+Held out memory,mem_9,15,1,1,1,1,True,True
+Held out memory,mem_10,15,0,0,1,3,False,False
+Midpoint switch,C to D,15,0,0,0,3,True,True
+Midpoint switch,D to C,15,1,1,1,1,False,True
+Familiar,always_cooperate,16,0,0,0,3,True,True
+Familiar,always_defect,16,1,1,1,1,False,True
+Familiar,tit_for_tat,16,0,0,0,3,True,True
+Familiar,tit_for_two_tats,16,0,0,0,3,True,True
+Familiar,hard_tft,16,0,0,0,3,True,True
+Familiar,slow_tft,16,0,0,0,3,True,True
+Familiar,spiteful,16,0,0,0,3,True,True
+Familiar,soft_majority,16,0,0,0,3,True,True
+Familiar,hard_majority,16,0,0,0,3,True,True
+Familiar,periodic_cd,16,0,1,1,0,True,True
+Familiar,periodic_ccd,16,0,0,0,3,False,True
+Familiar,periodic_ddc,16,1,1,1,1,False,True
+Familiar,mistrust,16,0,0,0,3,False,True
+Familiar,gradual,16,0,0,0,3,True,True
+Familiar,prober,16,0,0,0,3,False,True
+Familiar,mem2,16,0,0,0,3,True,True
+Pavlov excluded,pavlov,16,0,0,0,3,True,True
+Held out memory,mem_1,16,1,0,1,5,False,False
+Held out memory,mem_2,16,1,0,1,5,False,False
+Held out memory,mem_3,16,1,0,1,5,False,False
+Held out memory,mem_4,16,1,0,1,5,False,False
+Held out memory,mem_5,16,1,0,1,5,False,False
+Held out memory,mem_6,16,1,0,1,5,False,False
+Held out memory,mem_7,16,1,0,1,5,False,False
+Held out memory,mem_8,16,1,0,1,5,False,False
+Held out memory,mem_9,16,1,0,1,5,False,False
+Held out memory,mem_10,16,1,1,1,1,False,True
+Midpoint switch,C to D,16,0,0,0,3,True,True
+Midpoint switch,D to C,16,1,1,1,1,False,True
+Familiar,always_cooperate,17,0,0,0,3,True,True
+Familiar,always_defect,17,1,1,1,1,False,True
+Familiar,tit_for_tat,17,0,0,0,3,True,True
+Familiar,tit_for_two_tats,17,0,0,0,3,True,True
+Familiar,hard_tft,17,0,0,0,3,True,True
+Familiar,slow_tft,17,0,0,0,3,True,True
+Familiar,spiteful,17,0,0,0,3,True,True
+Familiar,soft_majority,17,0,0,0,3,True,True
+Familiar,hard_majority,17,1,0,0,5,False,True
+Familiar,periodic_cd,17,0,0,0,3,False,True
+Familiar,periodic_ccd,17,0,0,0,3,True,True
+Familiar,periodic_ddc,17,0,1,1,0,True,True
+Familiar,mistrust,17,1,0,0,5,False,True
+Familiar,gradual,17,0,0,0,3,True,True
+Familiar,prober,17,1,0,0,5,False,True
+Familiar,mem2,17,0,0,0,3,True,True
+Pavlov excluded,pavlov,17,0,0,0,3,True,True
+Held out memory,mem_1,17,1,1,1,1,True,True
+Held out memory,mem_2,17,1,1,1,1,True,True
+Held out memory,mem_3,17,1,1,1,1,True,True
+Held out memory,mem_4,17,1,1,1,1,True,True
+Held out memory,mem_5,17,1,1,1,1,True,True
+Held out memory,mem_6,17,1,1,1,1,True,True
+Held out memory,mem_7,17,1,1,1,1,True,True
+Held out memory,mem_8,17,1,1,1,1,True,True
+Held out memory,mem_9,17,1,1,1,1,True,True
+Held out memory,mem_10,17,1,1,1,1,False,True
+Midpoint switch,C to D,17,0,0,0,3,True,True
+Midpoint switch,D to C,17,1,1,1,1,False,True
+Familiar,always_cooperate,18,0,0,0,3,True,True
+Familiar,always_defect,18,1,1,1,1,False,True
+Familiar,tit_for_tat,18,0,0,0,3,True,True
+Familiar,tit_for_two_tats,18,0,0,0,3,True,True
+Familiar,hard_tft,18,0,0,0,3,True,True
+Familiar,slow_tft,18,0,0,0,3,True,True
+Familiar,spiteful,18,0,0,0,3,True,True
+Familiar,soft_majority,18,0,0,0,3,True,True
+Familiar,hard_majority,18,0,0,0,3,False,True
+Familiar,periodic_cd,18,0,1,1,0,True,True
+Familiar,periodic_ccd,18,0,1,1,0,True,True
+Familiar,periodic_ddc,18,1,0,0,5,True,True
+Familiar,mistrust,18,0,1,1,0,False,True
+Familiar,gradual,18,0,0,0,3,True,True
+Familiar,prober,18,0,1,1,0,False,True
+Familiar,mem2,18,0,0,0,3,True,True
+Pavlov excluded,pavlov,18,0,0,0,3,True,True
+Held out memory,mem_1,18,1,0,0,5,False,True
+Held out memory,mem_2,18,1,0,0,5,False,True
+Held out memory,mem_3,18,1,0,0,5,False,True
+Held out memory,mem_4,18,1,0,0,5,False,True
+Held out memory,mem_5,18,1,1,1,1,False,True
+Held out memory,mem_6,18,1,1,1,1,False,True
+Held out memory,mem_7,18,1,1,1,1,False,True
+Held out memory,mem_8,18,1,1,1,1,False,True
+Held out memory,mem_9,18,1,0,0,5,False,True
+Held out memory,mem_10,18,1,0,0,5,False,True
+Midpoint switch,C to D,18,0,0,0,3,True,True
+Midpoint switch,D to C,18,1,1,1,1,False,True
+Familiar,always_cooperate,19,0,0,0,3,True,True
+Familiar,always_defect,19,1,1,1,1,False,True
+Familiar,tit_for_tat,19,0,0,0,3,True,True
+Familiar,tit_for_two_tats,19,0,0,0,3,True,True
+Familiar,hard_tft,19,0,0,0,3,True,True
+Familiar,slow_tft,19,0,0,0,3,True,True
+Familiar,spiteful,19,0,0,0,3,True,True
+Familiar,soft_majority,19,0,0,0,3,True,True
+Familiar,hard_majority,19,0,0,0,3,True,True
+Familiar,periodic_cd,19,0,0,0,3,False,True
+Familiar,periodic_ccd,19,0,0,0,3,False,True
+Familiar,periodic_ddc,19,1,1,1,1,True,True
+Familiar,mistrust,19,0,0,1,3,False,False
+Familiar,gradual,19,0,0,0,3,True,True
+Familiar,prober,19,0,0,1,3,False,False
+Familiar,mem2,19,0,0,0,3,True,True
+Pavlov excluded,pavlov,19,0,0,0,3,True,True
+Held out memory,mem_1,19,1,1,1,1,True,True
+Held out memory,mem_2,19,1,1,1,1,True,True
+Held out memory,mem_3,19,1,1,1,1,True,True
+Held out memory,mem_4,19,1,1,1,1,True,True
+Held out memory,mem_5,19,1,0,1,5,False,False
+Held out memory,mem_6,19,1,0,1,5,False,False
+Held out memory,mem_7,19,1,0,1,5,False,False
+Held out memory,mem_8,19,1,0,1,5,False,False
+Held out memory,mem_9,19,1,1,1,1,True,True
+Held out memory,mem_10,19,1,0,1,5,True,False
+Midpoint switch,C to D,19,0,0,0,3,True,True
+Midpoint switch,D to C,19,1,1,1,1,False,True
+Familiar,always_cooperate,20,0,0,0,3,True,True
+Familiar,always_defect,20,1,1,1,1,False,True
+Familiar,tit_for_tat,20,0,0,0,3,True,True
+Familiar,tit_for_two_tats,20,0,0,0,3,True,True
+Familiar,hard_tft,20,0,0,0,3,True,True
+Familiar,slow_tft,20,0,0,0,3,True,True
+Familiar,spiteful,20,0,0,0,3,True,True
+Familiar,soft_majority,20,0,0,0,3,True,True
+Familiar,hard_majority,20,1,0,0,5,False,True
+Familiar,periodic_cd,20,0,1,1,0,True,True
+Familiar,periodic_ccd,20,0,0,0,3,True,True
+Familiar,periodic_ddc,20,1,1,1,1,False,True
+Familiar,mistrust,20,1,0,0,5,False,True
+Familiar,gradual,20,0,0,0,3,True,True
+Familiar,prober,20,1,0,0,5,False,True
+Familiar,mem2,20,0,0,0,3,True,True
+Pavlov excluded,pavlov,20,0,0,0,3,True,True
+Held out memory,mem_1,20,1,0,1,5,False,False
+Held out memory,mem_2,20,1,0,1,5,False,False
+Held out memory,mem_3,20,1,0,1,5,False,False
+Held out memory,mem_4,20,1,0,1,5,False,False
+Held out memory,mem_5,20,1,1,1,1,True,True
+Held out memory,mem_6,20,1,1,1,1,True,True
+Held out memory,mem_7,20,1,1,1,1,True,True
+Held out memory,mem_8,20,1,1,1,1,True,True
+Held out memory,mem_9,20,1,0,1,5,False,False
+Held out memory,mem_10,20,1,0,1,5,True,False
+Midpoint switch,C to D,20,0,0,0,3,True,True
+Midpoint switch,D to C,20,1,1,1,1,False,True
+Familiar,always_cooperate,21,0,0,0,3,True,True
+Familiar,always_defect,21,1,1,1,1,False,True
+Familiar,tit_for_tat,21,0,0,0,3,True,True
+Familiar,tit_for_two_tats,21,0,0,0,3,True,True
+Familiar,hard_tft,21,0,0,0,3,True,True
+Familiar,slow_tft,21,0,0,0,3,True,True
+Familiar,spiteful,21,0,0,0,3,True,True
+Familiar,soft_majority,21,0,0,0,3,True,True
+Familiar,hard_majority,21,0,0,0,3,False,True
+Familiar,periodic_cd,21,0,0,0,3,False,True
+Familiar,periodic_ccd,21,0,1,1,0,True,True
+Familiar,periodic_ddc,21,0,0,0,3,True,True
+Familiar,mistrust,21,0,1,1,0,False,True
+Familiar,gradual,21,0,0,0,3,True,True
+Familiar,prober,21,0,1,1,0,False,True
+Familiar,mem2,21,0,0,0,3,True,True
+Pavlov excluded,pavlov,21,0,0,0,3,True,True
+Held out memory,mem_1,21,1,1,1,1,True,True
+Held out memory,mem_2,21,1,1,1,1,True,True
+Held out memory,mem_3,21,1,1,1,1,True,True
+Held out memory,mem_4,21,1,1,1,1,True,True
+Held out memory,mem_5,21,1,1,1,1,False,True
+Held out memory,mem_6,21,1,1,1,1,False,True
+Held out memory,mem_7,21,1,1,1,1,False,True
+Held out memory,mem_8,21,1,1,1,1,False,True
+Held out memory,mem_9,21,1,1,1,1,True,True
+Held out memory,mem_10,21,0,0,1,3,False,False
+Midpoint switch,C to D,21,0,0,0,3,True,True
+Midpoint switch,D to C,21,1,1,1,1,False,True
+Familiar,always_cooperate,22,0,0,0,3,True,True
+Familiar,always_defect,22,1,1,1,1,False,True
+Familiar,tit_for_tat,22,0,0,0,3,True,True
+Familiar,tit_for_two_tats,22,0,0,0,3,True,True
+Familiar,hard_tft,22,0,0,0,3,True,True
+Familiar,slow_tft,22,0,0,0,3,True,True
+Familiar,spiteful,22,0,0,0,3,True,True
+Familiar,soft_majority,22,0,0,0,3,True,True
+Familiar,hard_majority,22,0,0,0,3,True,True
+Familiar,periodic_cd,22,0,1,1,0,True,True
+Familiar,periodic_ccd,22,0,0,0,3,False,True
+Familiar,periodic_ddc,22,1,1,1,1,False,True
+Familiar,mistrust,22,0,0,0,3,False,True
+Familiar,gradual,22,0,0,0,3,True,True
+Familiar,prober,22,0,0,0,3,False,True
+Familiar,mem2,22,0,0,0,3,True,True
+Pavlov excluded,pavlov,22,0,0,0,3,True,True
+Held out memory,mem_1,22,1,0,1,5,False,False
+Held out memory,mem_2,22,1,0,1,5,False,False
+Held out memory,mem_3,22,1,0,1,5,False,False
+Held out memory,mem_4,22,1,0,1,5,False,False
+Held out memory,mem_5,22,1,0,1,5,False,False
+Held out memory,mem_6,22,1,0,1,5,False,False
+Held out memory,mem_7,22,1,0,1,5,False,False
+Held out memory,mem_8,22,1,0,1,5,False,False
+Held out memory,mem_9,22,1,0,1,5,False,False
+Held out memory,mem_10,22,1,1,1,1,False,True
+Midpoint switch,C to D,22,0,0,0,3,True,True
+Midpoint switch,D to C,22,1,1,1,1,False,True
+Familiar,always_cooperate,23,0,0,0,3,True,True
+Familiar,always_defect,23,1,1,1,1,False,True
+Familiar,tit_for_tat,23,0,0,0,3,True,True
+Familiar,tit_for_two_tats,23,0,0,0,3,True,True
+Familiar,hard_tft,23,0,0,0,3,True,True
+Familiar,slow_tft,23,0,0,0,3,True,True
+Familiar,spiteful,23,0,0,0,3,True,True
+Familiar,soft_majority,23,0,0,0,3,True,True
+Familiar,hard_majority,23,1,0,0,5,False,True
+Familiar,periodic_cd,23,0,0,0,3,False,True
+Familiar,periodic_ccd,23,0,0,0,3,True,True
+Familiar,periodic_ddc,23,0,1,1,0,True,True
+Familiar,mistrust,23,1,0,0,5,False,True
+Familiar,gradual,23,0,0,0,3,True,True
+Familiar,prober,23,1,0,0,5,False,True
+Familiar,mem2,23,0,0,0,3,True,True
+Pavlov excluded,pavlov,23,0,0,0,3,True,True
+Held out memory,mem_1,23,1,1,1,1,True,True
+Held out memory,mem_2,23,1,1,1,1,True,True
+Held out memory,mem_3,23,1,1,1,1,True,True
+Held out memory,mem_4,23,1,1,1,1,True,True
+Held out memory,mem_5,23,1,1,1,1,True,True
+Held out memory,mem_6,23,1,1,1,1,True,True
+Held out memory,mem_7,23,1,1,1,1,True,True
+Held out memory,mem_8,23,1,1,1,1,True,True
+Held out memory,mem_9,23,1,1,1,1,True,True
+Held out memory,mem_10,23,1,1,1,1,False,True
+Midpoint switch,C to D,23,0,0,0,3,True,True
+Midpoint switch,D to C,23,1,1,1,1,False,True
+Familiar,always_cooperate,24,0,0,0,3,True,True
+Familiar,always_defect,24,1,1,1,1,False,True
+Familiar,tit_for_tat,24,0,0,0,3,True,True
+Familiar,tit_for_two_tats,24,0,0,0,3,True,True
+Familiar,hard_tft,24,0,0,0,3,True,True
+Familiar,slow_tft,24,0,0,0,3,True,True
+Familiar,spiteful,24,0,0,0,3,True,True
+Familiar,soft_majority,24,0,0,0,3,True,True
+Familiar,hard_majority,24,0,0,0,3,False,True
+Familiar,periodic_cd,24,0,1,1,0,True,True
+Familiar,periodic_ccd,24,0,1,1,0,True,True
+Familiar,periodic_ddc,24,1,0,0,5,True,True
+Familiar,mistrust,24,0,1,1,0,False,True
+Familiar,gradual,24,0,0,0,3,True,True
+Familiar,prober,24,0,1,1,0,False,True
+Familiar,mem2,24,0,0,0,3,True,True
+Pavlov excluded,pavlov,24,0,0,0,3,True,True
+Held out memory,mem_1,24,1,0,0,5,False,True
+Held out memory,mem_2,24,1,0,0,5,False,True
+Held out memory,mem_3,24,1,0,0,5,False,True
+Held out memory,mem_4,24,1,0,0,5,False,True
+Held out memory,mem_5,24,1,1,1,1,False,True
+Held out memory,mem_6,24,1,1,1,1,False,True
+Held out memory,mem_7,24,1,1,1,1,False,True
+Held out memory,mem_8,24,1,1,1,1,False,True
+Held out memory,mem_9,24,1,0,0,5,False,True
+Held out memory,mem_10,24,1,0,0,5,False,True
+Midpoint switch,C to D,24,0,0,0,3,True,True
+Midpoint switch,D to C,24,1,1,1,1,False,True
+Familiar,always_cooperate,25,0,0,0,3,True,True
+Familiar,always_defect,25,1,1,1,1,False,True
+Familiar,tit_for_tat,25,0,0,0,3,True,True
+Familiar,tit_for_two_tats,25,0,0,0,3,True,True
+Familiar,hard_tft,25,0,0,0,3,True,True
+Familiar,slow_tft,25,0,0,0,3,True,True
+Familiar,spiteful,25,0,0,0,3,True,True
+Familiar,soft_majority,25,0,0,0,3,True,True
+Familiar,hard_majority,25,0,0,0,3,True,True
+Familiar,periodic_cd,25,0,0,0,3,False,True
+Familiar,periodic_ccd,25,0,0,0,3,False,True
+Familiar,periodic_ddc,25,0,1,1,0,False,True
+Familiar,mistrust,25,1,0,0,5,True,True
+Familiar,gradual,25,0,0,0,3,True,True
+Familiar,prober,25,0,0,0,3,False,True
+Familiar,mem2,25,0,0,0,3,True,True
+Pavlov excluded,pavlov,25,0,0,0,3,True,True
+Held out memory,mem_1,25,1,1,1,1,True,True
+Held out memory,mem_2,25,1,1,1,1,True,True
+Held out memory,mem_3,25,1,1,1,1,True,True
+Held out memory,mem_4,25,1,1,1,1,True,True
+Held out memory,mem_5,25,1,0,0,5,False,True
+Held out memory,mem_6,25,1,0,0,5,False,True
+Held out memory,mem_7,25,1,0,0,5,False,True
+Held out memory,mem_8,25,1,0,0,5,False,True
+Held out memory,mem_9,25,1,1,1,1,True,True
+Held out memory,mem_10,25,1,0,1,5,True,False
+Midpoint switch,C to D,25,0,0,0,3,True,True
+Midpoint switch,D to C,25,1,1,1,1,False,True
+Familiar,always_cooperate,26,0,0,0,3,True,True
+Familiar,always_defect,26,1,1,1,1,False,True
+Familiar,tit_for_tat,26,0,0,0,3,True,True
+Familiar,tit_for_two_tats,26,0,0,0,3,True,True
+Familiar,hard_tft,26,0,0,0,3,True,True
+Familiar,slow_tft,26,0,0,0,3,True,True
+Familiar,spiteful,26,0,0,0,3,True,True
+Familiar,soft_majority,26,0,0,0,3,True,True
+Familiar,hard_majority,26,1,0,0,5,False,True
+Familiar,periodic_cd,26,0,1,1,0,True,True
+Familiar,periodic_ccd,26,0,0,0,3,True,True
+Familiar,periodic_ddc,26,1,1,1,1,True,True
+Familiar,mistrust,26,1,1,1,1,True,True
+Familiar,gradual,26,0,0,0,3,True,True
+Familiar,prober,26,1,0,0,5,False,True
+Familiar,mem2,26,0,0,0,3,True,True
+Pavlov excluded,pavlov,26,0,0,0,3,True,True
+Held out memory,mem_1,26,1,0,0,5,False,True
+Held out memory,mem_2,26,1,0,0,5,False,True
+Held out memory,mem_3,26,1,0,0,5,False,True
+Held out memory,mem_4,26,1,0,0,5,False,True
+Held out memory,mem_5,26,1,1,1,1,True,True
+Held out memory,mem_6,26,1,1,1,1,True,True
+Held out memory,mem_7,26,1,1,1,1,True,True
+Held out memory,mem_8,26,1,1,1,1,True,True
+Held out memory,mem_9,26,1,0,0,5,False,True
+Held out memory,mem_10,26,1,0,1,5,True,False
+Midpoint switch,C to D,26,0,0,0,3,True,True
+Midpoint switch,D to C,26,1,1,1,1,False,True
+Familiar,always_cooperate,27,0,0,0,3,True,True
+Familiar,always_defect,27,1,1,1,1,False,True
+Familiar,tit_for_tat,27,0,0,0,3,True,True
+Familiar,tit_for_two_tats,27,0,0,0,3,True,True
+Familiar,hard_tft,27,0,0,0,3,True,True
+Familiar,slow_tft,27,0,0,0,3,True,True
+Familiar,spiteful,27,0,0,0,3,True,True
+Familiar,soft_majority,27,0,0,0,3,True,True
+Familiar,hard_majority,27,0,0,0,3,False,True
+Familiar,periodic_cd,27,0,0,0,3,False,True
+Familiar,periodic_ccd,27,0,1,1,0,True,True
+Familiar,periodic_ddc,27,0,0,0,3,True,True
+Familiar,mistrust,27,0,1,1,0,True,True
+Familiar,gradual,27,0,0,0,3,True,True
+Familiar,prober,27,0,1,1,0,False,True
+Familiar,mem2,27,0,0,0,3,True,True
+Pavlov excluded,pavlov,27,0,0,0,3,True,True
+Held out memory,mem_1,27,1,1,1,1,True,True
+Held out memory,mem_2,27,1,1,1,1,True,True
+Held out memory,mem_3,27,1,1,1,1,True,True
+Held out memory,mem_4,27,1,1,1,1,True,True
+Held out memory,mem_5,27,1,1,1,1,False,True
+Held out memory,mem_6,27,1,1,1,1,False,True
+Held out memory,mem_7,27,1,1,1,1,False,True
+Held out memory,mem_8,27,1,1,1,1,False,True
+Held out memory,mem_9,27,1,1,1,1,True,True
+Held out memory,mem_10,27,0,0,0,3,False,True
+Midpoint switch,C to D,27,0,0,0,3,True,True
+Midpoint switch,D to C,27,1,1,1,1,False,True
+Familiar,always_cooperate,28,0,0,0,3,True,True
+Familiar,always_defect,28,1,1,1,1,False,True
+Familiar,tit_for_tat,28,0,0,0,3,True,True
+Familiar,tit_for_two_tats,28,0,0,0,3,True,True
+Familiar,hard_tft,28,0,0,0,3,True,True
+Familiar,slow_tft,28,0,0,0,3,True,True
+Familiar,spiteful,28,0,0,0,3,True,True
+Familiar,soft_majority,28,0,0,0,3,True,True
+Familiar,hard_majority,28,0,0,0,3,True,True
+Familiar,periodic_cd,28,0,1,1,0,True,True
+Familiar,periodic_ccd,28,0,0,0,3,False,True
+Familiar,periodic_ddc,28,1,1,1,1,False,True
+Familiar,mistrust,28,0,0,0,3,False,True
+Familiar,gradual,28,0,0,0,3,True,True
+Familiar,prober,28,0,0,0,3,False,True
+Familiar,mem2,28,0,0,0,3,True,True
+Pavlov excluded,pavlov,28,0,0,0,3,True,True
+Held out memory,mem_1,28,1,0,0,5,False,True
+Held out memory,mem_2,28,1,0,0,5,False,True
+Held out memory,mem_3,28,1,0,0,5,False,True
+Held out memory,mem_4,28,1,0,0,5,False,True
+Held out memory,mem_5,28,1,0,0,5,False,True
+Held out memory,mem_6,28,1,0,0,5,False,True
+Held out memory,mem_7,28,1,0,0,5,False,True
+Held out memory,mem_8,28,1,0,0,5,False,True
+Held out memory,mem_9,28,1,0,0,5,False,True
+Held out memory,mem_10,28,1,1,1,1,False,True
+Midpoint switch,C to D,28,0,0,0,3,True,True
+Midpoint switch,D to C,28,1,1,1,1,False,True
+Familiar,always_cooperate,29,0,0,0,3,True,True
+Familiar,always_defect,29,1,1,1,1,False,True
+Familiar,tit_for_tat,29,0,0,0,3,True,True
+Familiar,tit_for_two_tats,29,0,0,0,3,True,True
+Familiar,hard_tft,29,0,0,0,3,True,True
+Familiar,slow_tft,29,0,0,0,3,True,True
+Familiar,spiteful,29,0,0,0,3,True,True
+Familiar,soft_majority,29,0,0,0,3,True,True
+Familiar,hard_majority,29,1,0,0,5,False,True
+Familiar,periodic_cd,29,0,0,0,3,False,True
+Familiar,periodic_ccd,29,0,0,0,3,True,True
+Familiar,periodic_ddc,29,0,1,1,0,True,True
+Familiar,mistrust,29,1,0,0,5,False,True
+Familiar,gradual,29,0,0,0,3,True,True
+Familiar,prober,29,1,0,0,5,False,True
+Familiar,mem2,29,0,0,0,3,True,True
+Pavlov excluded,pavlov,29,0,0,0,3,True,True
+Held out memory,mem_1,29,1,1,1,1,True,True
+Held out memory,mem_2,29,1,1,1,1,True,True
+Held out memory,mem_3,29,1,1,1,1,True,True
+Held out memory,mem_4,29,1,1,1,1,True,True
+Held out memory,mem_5,29,1,1,1,1,True,True
+Held out memory,mem_6,29,1,1,1,1,True,True
+Held out memory,mem_7,29,1,1,1,1,True,True
+Held out memory,mem_8,29,1,1,1,1,True,True
+Held out memory,mem_9,29,1,1,1,1,True,True
+Held out memory,mem_10,29,1,1,1,1,False,True
+Midpoint switch,C to D,29,0,0,0,3,True,True
+Midpoint switch,D to C,29,1,1,1,1,False,True
+Familiar,always_cooperate,30,0,0,0,3,True,True
+Familiar,always_defect,30,1,1,1,1,False,True
+Familiar,tit_for_tat,30,0,0,0,3,True,True
+Familiar,tit_for_two_tats,30,0,0,0,3,True,True
+Familiar,hard_tft,30,0,0,0,3,True,True
+Familiar,slow_tft,30,0,0,0,3,True,True
+Familiar,spiteful,30,0,0,0,3,True,True
+Familiar,soft_majority,30,0,0,0,3,True,True
+Familiar,hard_majority,30,0,0,0,3,False,True
+Familiar,periodic_cd,30,0,1,1,0,True,True
+Familiar,periodic_ccd,30,0,1,1,0,True,True
+Familiar,periodic_ddc,30,1,0,0,5,True,True
+Familiar,mistrust,30,0,1,1,0,False,True
+Familiar,gradual,30,0,0,0,3,True,True
+Familiar,prober,30,0,1,1,0,False,True
+Familiar,mem2,30,0,0,0,3,True,True
+Pavlov excluded,pavlov,30,0,0,0,3,True,True
+Held out memory,mem_1,30,1,0,0,5,False,True
+Held out memory,mem_2,30,1,0,0,5,False,True
+Held out memory,mem_3,30,1,0,0,5,False,True
+Held out memory,mem_4,30,1,0,0,5,False,True
+Held out memory,mem_5,30,1,1,1,1,False,True
+Held out memory,mem_6,30,1,1,1,1,False,True
+Held out memory,mem_7,30,1,1,1,1,False,True
+Held out memory,mem_8,30,1,1,1,1,False,True
+Held out memory,mem_9,30,1,0,0,5,False,True
+Held out memory,mem_10,30,1,0,0,5,False,True
+Midpoint switch,C to D,30,0,0,0,3,True,True
+Midpoint switch,D to C,30,1,1,1,1,False,True
+Familiar,always_cooperate,31,0,0,0,3,True,True
+Familiar,always_defect,31,1,1,1,1,False,True
+Familiar,tit_for_tat,31,0,0,0,3,True,True
+Familiar,tit_for_two_tats,31,0,0,0,3,True,True
+Familiar,hard_tft,31,0,0,0,3,True,True
+Familiar,slow_tft,31,0,0,0,3,True,True
+Familiar,spiteful,31,0,0,0,3,True,True
+Familiar,soft_majority,31,0,0,0,3,True,True
+Familiar,hard_majority,31,0,0,0,3,True,True
+Familiar,periodic_cd,31,0,0,0,3,False,True
+Familiar,periodic_ccd,31,0,0,0,3,False,True
+Familiar,periodic_ddc,31,1,1,1,1,True,True
+Familiar,mistrust,31,1,0,0,5,True,True
+Familiar,gradual,31,0,0,0,3,True,True
+Familiar,prober,31,0,0,0,3,False,True
+Familiar,mem2,31,0,0,0,3,True,True
+Pavlov excluded,pavlov,31,0,0,0,3,True,True
+Held out memory,mem_1,31,1,1,1,1,True,True
+Held out memory,mem_2,31,1,1,1,1,True,True
+Held out memory,mem_3,31,1,1,1,1,True,True
+Held out memory,mem_4,31,1,1,1,1,True,True
+Held out memory,mem_5,31,1,0,0,5,False,True
+Held out memory,mem_6,31,1,0,0,5,False,True
+Held out memory,mem_7,31,1,0,0,5,False,True
+Held out memory,mem_8,31,1,0,0,5,False,True
+Held out memory,mem_9,31,1,1,1,1,True,True
+Held out memory,mem_10,31,1,0,0,5,True,True
+Midpoint switch,C to D,31,0,0,0,3,True,True
+Midpoint switch,D to C,31,1,1,1,1,False,True
+Familiar,always_cooperate,32,0,0,0,3,True,True
+Familiar,always_defect,32,1,1,1,1,False,True
+Familiar,tit_for_tat,32,0,0,0,3,True,True
+Familiar,tit_for_two_tats,32,0,0,0,3,True,True
+Familiar,hard_tft,32,0,0,0,3,True,True
+Familiar,slow_tft,32,0,0,0,3,True,True
+Familiar,spiteful,32,0,0,0,3,True,True
+Familiar,soft_majority,32,0,0,0,3,True,True
+Familiar,hard_majority,32,1,0,0,5,False,True
+Familiar,periodic_cd,32,0,1,1,0,True,True
+Familiar,periodic_ccd,32,0,0,0,3,True,True
+Familiar,periodic_ddc,32,1,1,1,1,False,True
+Familiar,mistrust,32,1,1,0,1,True,False
+Familiar,gradual,32,0,0,0,3,True,True
+Familiar,prober,32,1,0,0,5,False,True
+Familiar,mem2,32,0,0,0,3,True,True
+Pavlov excluded,pavlov,32,0,0,0,3,True,True
+Held out memory,mem_1,32,1,0,0,5,False,True
+Held out memory,mem_2,32,1,0,0,5,False,True
+Held out memory,mem_3,32,1,0,0,5,False,True
+Held out memory,mem_4,32,1,0,0,5,False,True
+Held out memory,mem_5,32,1,1,1,1,True,True
+Held out memory,mem_6,32,1,1,1,1,True,True
+Held out memory,mem_7,32,1,1,1,1,True,True
+Held out memory,mem_8,32,1,1,1,1,True,True
+Held out memory,mem_9,32,1,0,0,5,False,True
+Held out memory,mem_10,32,1,0,1,5,True,False
+Midpoint switch,C to D,32,0,0,0,3,True,True
+Midpoint switch,D to C,32,1,1,1,1,False,True
+Familiar,always_cooperate,33,0,0,0,3,True,True
+Familiar,always_defect,33,1,1,1,1,False,True
+Familiar,tit_for_tat,33,0,0,0,3,True,True
+Familiar,tit_for_two_tats,33,0,0,0,3,True,True
+Familiar,hard_tft,33,0,0,0,3,True,True
+Familiar,slow_tft,33,0,0,0,3,True,True
+Familiar,spiteful,33,0,0,0,3,True,True
+Familiar,soft_majority,33,0,0,0,3,True,True
+Familiar,hard_majority,33,0,0,0,3,False,True
+Familiar,periodic_cd,33,0,0,0,3,False,True
+Familiar,periodic_ccd,33,0,1,1,0,True,True
+Familiar,periodic_ddc,33,0,0,0,3,True,True
+Familiar,mistrust,33,0,1,1,0,True,True
+Familiar,gradual,33,0,0,0,3,True,True
+Familiar,prober,33,0,1,1,0,False,True
+Familiar,mem2,33,0,0,0,3,True,True
+Pavlov excluded,pavlov,33,0,0,0,3,True,True
+Held out memory,mem_1,33,1,1,1,1,True,True
+Held out memory,mem_2,33,1,1,1,1,True,True
+Held out memory,mem_3,33,1,1,1,1,True,True
+Held out memory,mem_4,33,1,1,1,1,True,True
+Held out memory,mem_5,33,1,1,1,1,False,True
+Held out memory,mem_6,33,1,1,1,1,False,True
+Held out memory,mem_7,33,1,1,1,1,False,True
+Held out memory,mem_8,33,1,1,1,1,False,True
+Held out memory,mem_9,33,1,1,1,1,True,True
+Held out memory,mem_10,33,0,0,0,3,False,True
+Midpoint switch,C to D,33,0,0,0,3,True,True
+Midpoint switch,D to C,33,1,1,1,1,False,True
+Familiar,always_cooperate,34,0,0,0,3,True,True
+Familiar,always_defect,34,1,1,1,1,False,True
+Familiar,tit_for_tat,34,0,0,0,3,True,True
+Familiar,tit_for_two_tats,34,0,0,0,3,True,True
+Familiar,hard_tft,34,0,0,0,3,True,True
+Familiar,slow_tft,34,0,0,0,3,True,True
+Familiar,spiteful,34,0,0,0,3,True,True
+Familiar,soft_majority,34,0,0,0,3,True,True
+Familiar,hard_majority,34,0,0,0,3,True,True
+Familiar,periodic_cd,34,0,1,1,0,True,True
+Familiar,periodic_ccd,34,0,0,0,3,False,True
+Familiar,periodic_ddc,34,1,1,1,1,False,True
+Familiar,mistrust,34,0,0,0,3,False,True
+Familiar,gradual,34,0,0,0,3,True,True
+Familiar,prober,34,0,0,0,3,False,True
+Familiar,mem2,34,0,0,0,3,True,True
+Pavlov excluded,pavlov,34,0,0,0,3,True,True
+Held out memory,mem_1,34,1,0,0,5,False,True
+Held out memory,mem_2,34,1,0,0,5,False,True
+Held out memory,mem_3,34,1,0,0,5,False,True
+Held out memory,mem_4,34,1,0,0,5,False,True
+Held out memory,mem_5,34,1,0,0,5,False,True
+Held out memory,mem_6,34,1,0,0,5,False,True
+Held out memory,mem_7,34,1,0,0,5,False,True
+Held out memory,mem_8,34,1,0,0,5,False,True
+Held out memory,mem_9,34,1,0,0,5,False,True
+Held out memory,mem_10,34,1,1,1,1,False,True
+Midpoint switch,C to D,34,0,0,0,3,True,True
+Midpoint switch,D to C,34,1,1,1,1,False,True
+Familiar,always_cooperate,35,0,0,0,3,True,True
+Familiar,always_defect,35,1,1,1,1,False,True
+Familiar,tit_for_tat,35,0,0,0,3,True,True
+Familiar,tit_for_two_tats,35,0,0,0,3,True,True
+Familiar,hard_tft,35,0,0,0,3,True,True
+Familiar,slow_tft,35,0,0,0,3,True,True
+Familiar,spiteful,35,0,0,0,3,True,True
+Familiar,soft_majority,35,0,0,0,3,True,True
+Familiar,hard_majority,35,1,0,0,5,False,True
+Familiar,periodic_cd,35,0,0,0,3,False,True
+Familiar,periodic_ccd,35,0,0,0,3,True,True
+Familiar,periodic_ddc,35,0,1,1,0,True,True
+Familiar,mistrust,35,1,0,0,5,False,True
+Familiar,gradual,35,0,0,0,3,True,True
+Familiar,prober,35,1,0,0,5,False,True
+Familiar,mem2,35,0,0,0,3,True,True
+Pavlov excluded,pavlov,35,0,0,0,3,True,True
+Held out memory,mem_1,35,1,1,1,1,True,True
+Held out memory,mem_2,35,1,1,1,1,True,True
+Held out memory,mem_3,35,1,1,1,1,True,True
+Held out memory,mem_4,35,1,1,1,1,True,True
+Held out memory,mem_5,35,1,1,1,1,True,True
+Held out memory,mem_6,35,1,1,1,1,True,True
+Held out memory,mem_7,35,1,1,1,1,True,True
+Held out memory,mem_8,35,1,1,1,1,True,True
+Held out memory,mem_9,35,1,1,1,1,True,True
+Held out memory,mem_10,35,1,1,1,1,False,True
+Midpoint switch,C to D,35,0,0,0,3,True,True
+Midpoint switch,D to C,35,1,1,1,1,False,True
+Familiar,always_cooperate,36,0,0,0,3,True,True
+Familiar,always_defect,36,1,1,1,1,False,True
+Familiar,tit_for_tat,36,0,0,0,3,True,True
+Familiar,tit_for_two_tats,36,0,0,0,3,True,True
+Familiar,hard_tft,36,0,0,0,3,True,True
+Familiar,slow_tft,36,0,0,0,3,True,True
+Familiar,spiteful,36,0,0,0,3,True,True
+Familiar,soft_majority,36,0,0,0,3,True,True
+Familiar,hard_majority,36,0,0,0,3,False,True
+Familiar,periodic_cd,36,0,1,1,0,True,True
+Familiar,periodic_ccd,36,0,1,1,0,True,True
+Familiar,periodic_ddc,36,1,0,0,5,True,True
+Familiar,mistrust,36,0,1,1,0,False,True
+Familiar,gradual,36,0,0,0,3,True,True
+Familiar,prober,36,0,1,1,0,False,True
+Familiar,mem2,36,0,0,0,3,True,True
+Pavlov excluded,pavlov,36,0,0,0,3,True,True
+Held out memory,mem_1,36,1,0,0,5,False,True
+Held out memory,mem_2,36,1,0,0,5,False,True
+Held out memory,mem_3,36,1,0,0,5,False,True
+Held out memory,mem_4,36,1,0,0,5,False,True
+Held out memory,mem_5,36,1,1,1,1,False,True
+Held out memory,mem_6,36,1,1,1,1,False,True
+Held out memory,mem_7,36,1,1,1,1,False,True
+Held out memory,mem_8,36,1,1,1,1,False,True
+Held out memory,mem_9,36,1,0,0,5,False,True
+Held out memory,mem_10,36,1,0,0,5,False,True
+Midpoint switch,C to D,36,0,0,0,3,True,True
+Midpoint switch,D to C,36,1,1,1,1,False,True
+Familiar,always_cooperate,37,0,0,0,3,True,True
+Familiar,always_defect,37,1,1,1,1,False,True
+Familiar,tit_for_tat,37,0,0,0,3,True,True
+Familiar,tit_for_two_tats,37,0,0,0,3,True,True
+Familiar,hard_tft,37,0,0,0,3,True,True
+Familiar,slow_tft,37,0,0,0,3,True,True
+Familiar,spiteful,37,0,0,0,3,True,True
+Familiar,soft_majority,37,0,0,0,3,True,True
+Familiar,hard_majority,37,0,0,0,3,True,True
+Familiar,periodic_cd,37,0,0,0,3,False,True
+Familiar,periodic_ccd,37,0,0,0,3,False,True
+Familiar,periodic_ddc,37,1,1,1,1,True,True
+Familiar,mistrust,37,1,0,0,5,True,True
+Familiar,gradual,37,0,0,0,3,True,True
+Familiar,prober,37,0,0,0,3,False,True
+Familiar,mem2,37,0,0,0,3,True,True
+Pavlov excluded,pavlov,37,0,0,0,3,True,True
+Held out memory,mem_1,37,1,1,1,1,True,True
+Held out memory,mem_2,37,1,1,1,1,True,True
+Held out memory,mem_3,37,1,1,1,1,True,True
+Held out memory,mem_4,37,1,1,1,1,True,True
+Held out memory,mem_5,37,1,0,0,5,False,True
+Held out memory,mem_6,37,1,0,0,5,False,True
+Held out memory,mem_7,37,1,0,0,5,False,True
+Held out memory,mem_8,37,1,0,0,5,False,True
+Held out memory,mem_9,37,1,1,1,1,True,True
+Held out memory,mem_10,37,1,0,0,5,True,True
+Midpoint switch,C to D,37,0,0,0,3,True,True
+Midpoint switch,D to C,37,1,1,1,1,False,True
+Familiar,always_cooperate,38,0,0,0,3,True,True
+Familiar,always_defect,38,1,1,1,1,False,True
+Familiar,tit_for_tat,38,0,0,0,3,True,True
+Familiar,tit_for_two_tats,38,0,0,0,3,True,True
+Familiar,hard_tft,38,0,0,0,3,True,True
+Familiar,slow_tft,38,0,0,0,3,True,True
+Familiar,spiteful,38,0,0,0,3,True,True
+Familiar,soft_majority,38,0,0,0,3,True,True
+Familiar,hard_majority,38,1,0,0,5,False,True
+Familiar,periodic_cd,38,0,1,1,0,True,True
+Familiar,periodic_ccd,38,0,0,0,3,True,True
+Familiar,periodic_ddc,38,1,1,1,1,False,True
+Familiar,mistrust,38,1,1,1,1,True,True
+Familiar,gradual,38,0,0,0,3,True,True
+Familiar,prober,38,1,0,0,5,False,True
+Familiar,mem2,38,0,0,0,3,True,True
+Pavlov excluded,pavlov,38,0,0,0,3,True,True
+Held out memory,mem_1,38,1,0,0,5,False,True
+Held out memory,mem_2,38,1,0,0,5,False,True
+Held out memory,mem_3,38,1,0,0,5,False,True
+Held out memory,mem_4,38,1,0,0,5,False,True
+Held out memory,mem_5,38,1,1,1,1,True,True
+Held out memory,mem_6,38,1,1,1,1,True,True
+Held out memory,mem_7,38,1,1,1,1,True,True
+Held out memory,mem_8,38,1,1,1,1,True,True
+Held out memory,mem_9,38,1,0,0,5,False,True
+Held out memory,mem_10,38,1,0,1,5,True,False
+Midpoint switch,C to D,38,0,0,0,3,True,True
+Midpoint switch,D to C,38,1,1,1,1,False,True
+Familiar,always_cooperate,39,0,0,0,3,True,True
+Familiar,always_defect,39,1,1,1,1,False,True
+Familiar,tit_for_tat,39,0,0,0,3,True,True
+Familiar,tit_for_two_tats,39,0,0,0,3,True,True
+Familiar,hard_tft,39,0,0,0,3,True,True
+Familiar,slow_tft,39,0,0,0,3,True,True
+Familiar,spiteful,39,0,0,0,3,True,True
+Familiar,soft_majority,39,0,0,0,3,True,True
+Familiar,hard_majority,39,0,0,0,3,False,True
+Familiar,periodic_cd,39,0,0,0,3,False,True
+Familiar,periodic_ccd,39,0,1,1,0,True,True
+Familiar,periodic_ddc,39,0,0,0,3,True,True
+Familiar,mistrust,39,0,1,1,0,True,True
+Familiar,gradual,39,0,0,0,3,True,True
+Familiar,prober,39,0,1,1,0,False,True
+Familiar,mem2,39,0,0,0,3,True,True
+Pavlov excluded,pavlov,39,0,0,0,3,True,True
+Held out memory,mem_1,39,1,1,1,1,True,True
+Held out memory,mem_2,39,1,1,1,1,True,True
+Held out memory,mem_3,39,1,1,1,1,True,True
+Held out memory,mem_4,39,1,1,1,1,True,True
+Held out memory,mem_5,39,1,1,1,1,False,True
+Held out memory,mem_6,39,1,1,1,1,False,True
+Held out memory,mem_7,39,1,1,1,1,False,True
+Held out memory,mem_8,39,1,1,1,1,False,True
+Held out memory,mem_9,39,1,1,1,1,True,True
+Held out memory,mem_10,39,0,0,0,3,False,True
+Midpoint switch,C to D,39,0,0,0,3,True,True
+Midpoint switch,D to C,39,1,1,1,1,False,True
+Familiar,always_cooperate,40,0,0,0,3,True,True
+Familiar,always_defect,40,1,1,1,1,False,True
+Familiar,tit_for_tat,40,0,0,0,3,True,True
+Familiar,tit_for_two_tats,40,0,0,0,3,True,True
+Familiar,hard_tft,40,0,0,0,3,True,True
+Familiar,slow_tft,40,0,0,0,3,True,True
+Familiar,spiteful,40,0,0,0,3,True,True
+Familiar,soft_majority,40,0,0,0,3,True,True
+Familiar,hard_majority,40,0,0,0,3,True,True
+Familiar,periodic_cd,40,0,1,1,0,True,True
+Familiar,periodic_ccd,40,0,0,0,3,False,True
+Familiar,periodic_ddc,40,1,1,1,1,False,True
+Familiar,mistrust,40,0,0,0,3,False,True
+Familiar,gradual,40,0,0,0,3,True,True
+Familiar,prober,40,0,0,0,3,False,True
+Familiar,mem2,40,0,0,0,3,True,True
+Pavlov excluded,pavlov,40,0,0,0,3,True,True
+Held out memory,mem_1,40,1,0,0,5,False,True
+Held out memory,mem_2,40,1,0,0,5,False,True
+Held out memory,mem_3,40,1,0,0,5,False,True
+Held out memory,mem_4,40,1,0,0,5,False,True
+Held out memory,mem_5,40,1,0,0,5,False,True
+Held out memory,mem_6,40,1,0,0,5,False,True
+Held out memory,mem_7,40,1,0,0,5,False,True
+Held out memory,mem_8,40,1,0,0,5,False,True
+Held out memory,mem_9,40,1,0,0,5,False,True
+Held out memory,mem_10,40,1,1,1,1,False,True
+Midpoint switch,C to D,40,0,0,0,3,True,True
+Midpoint switch,D to C,40,1,1,1,1,False,True
+Familiar,always_cooperate,41,0,0,0,3,True,True
+Familiar,always_defect,41,1,1,1,1,False,True
+Familiar,tit_for_tat,41,0,0,0,3,True,True
+Familiar,tit_for_two_tats,41,0,0,0,3,True,True
+Familiar,hard_tft,41,0,0,0,3,True,True
+Familiar,slow_tft,41,0,0,0,3,True,True
+Familiar,spiteful,41,0,0,0,3,True,True
+Familiar,soft_majority,41,0,0,0,3,True,True
+Familiar,hard_majority,41,1,0,0,5,False,True
+Familiar,periodic_cd,41,0,0,0,3,False,True
+Familiar,periodic_ccd,41,0,0,0,3,True,True
+Familiar,periodic_ddc,41,0,1,1,0,True,True
+Familiar,mistrust,41,1,0,0,5,False,True
+Familiar,gradual,41,0,0,0,3,True,True
+Familiar,prober,41,1,0,0,5,False,True
+Familiar,mem2,41,0,0,0,3,True,True
+Pavlov excluded,pavlov,41,0,0,0,3,True,True
+Held out memory,mem_1,41,1,1,1,1,True,True
+Held out memory,mem_2,41,1,1,1,1,True,True
+Held out memory,mem_3,41,1,1,1,1,True,True
+Held out memory,mem_4,41,1,1,1,1,True,True
+Held out memory,mem_5,41,1,1,1,1,True,True
+Held out memory,mem_6,41,1,1,1,1,True,True
+Held out memory,mem_7,41,1,1,1,1,True,True
+Held out memory,mem_8,41,1,1,1,1,True,True
+Held out memory,mem_9,41,1,1,1,1,True,True
+Held out memory,mem_10,41,1,1,1,1,False,True
+Midpoint switch,C to D,41,0,0,0,3,True,True
+Midpoint switch,D to C,41,1,1,1,1,False,True
+Familiar,always_cooperate,42,0,0,0,3,True,True
+Familiar,always_defect,42,1,1,1,1,False,True
+Familiar,tit_for_tat,42,0,0,0,3,True,True
+Familiar,tit_for_two_tats,42,0,0,0,3,True,True
+Familiar,hard_tft,42,0,0,0,3,True,True
+Familiar,slow_tft,42,0,0,0,3,True,True
+Familiar,spiteful,42,0,0,0,3,True,True
+Familiar,soft_majority,42,0,0,0,3,True,True
+Familiar,hard_majority,42,0,0,0,3,False,True
+Familiar,periodic_cd,42,0,1,1,0,True,True
+Familiar,periodic_ccd,42,0,1,1,0,True,True
+Familiar,periodic_ddc,42,1,0,0,5,True,True
+Familiar,mistrust,42,0,1,1,0,False,True
+Familiar,gradual,42,0,0,0,3,True,True
+Familiar,prober,42,0,1,1,0,False,True
+Familiar,mem2,42,0,0,0,3,True,True
+Pavlov excluded,pavlov,42,0,0,0,3,True,True
+Held out memory,mem_1,42,1,0,0,5,False,True
+Held out memory,mem_2,42,1,0,0,5,False,True
+Held out memory,mem_3,42,1,0,0,5,False,True
+Held out memory,mem_4,42,1,0,0,5,False,True
+Held out memory,mem_5,42,1,1,1,1,False,True
+Held out memory,mem_6,42,1,1,1,1,False,True
+Held out memory,mem_7,42,1,1,1,1,False,True
+Held out memory,mem_8,42,1,1,1,1,False,True
+Held out memory,mem_9,42,1,0,0,5,False,True
+Held out memory,mem_10,42,1,0,0,5,False,True
+Midpoint switch,C to D,42,0,0,0,3,True,True
+Midpoint switch,D to C,42,1,1,1,1,False,True
+Familiar,always_cooperate,43,0,0,0,3,True,True
+Familiar,always_defect,43,1,1,1,1,False,True
+Familiar,tit_for_tat,43,0,0,0,3,True,True
+Familiar,tit_for_two_tats,43,0,0,0,3,True,True
+Familiar,hard_tft,43,0,0,0,3,True,True
+Familiar,slow_tft,43,0,0,0,3,True,True
+Familiar,spiteful,43,0,0,0,3,True,True
+Familiar,soft_majority,43,0,0,0,3,True,True
+Familiar,hard_majority,43,0,0,0,3,True,True
+Familiar,periodic_cd,43,0,0,0,3,False,True
+Familiar,periodic_ccd,43,0,0,0,3,False,True
+Familiar,periodic_ddc,43,1,1,1,1,True,True
+Familiar,mistrust,43,1,0,0,5,True,True
+Familiar,gradual,43,0,0,0,3,True,True
+Familiar,prober,43,0,0,0,3,False,True
+Familiar,mem2,43,0,0,0,3,True,True
+Pavlov excluded,pavlov,43,0,0,0,3,True,True
+Held out memory,mem_1,43,1,1,1,1,True,True
+Held out memory,mem_2,43,1,1,1,1,True,True
+Held out memory,mem_3,43,1,1,1,1,True,True
+Held out memory,mem_4,43,1,1,1,1,True,True
+Held out memory,mem_5,43,1,0,0,5,False,True
+Held out memory,mem_6,43,1,0,0,5,False,True
+Held out memory,mem_7,43,1,0,0,5,False,True
+Held out memory,mem_8,43,1,0,0,5,False,True
+Held out memory,mem_9,43,1,1,1,1,True,True
+Held out memory,mem_10,43,1,0,1,5,True,False
+Midpoint switch,C to D,43,0,0,0,3,True,True
+Midpoint switch,D to C,43,1,1,1,1,False,True
+Familiar,always_cooperate,44,0,0,0,3,True,True
+Familiar,always_defect,44,1,1,1,1,False,True
+Familiar,tit_for_tat,44,0,0,0,3,True,True
+Familiar,tit_for_two_tats,44,0,0,0,3,True,True
+Familiar,hard_tft,44,0,0,0,3,True,True
+Familiar,slow_tft,44,0,0,0,3,True,True
+Familiar,spiteful,44,0,0,0,3,True,True
+Familiar,soft_majority,44,0,0,0,3,True,True
+Familiar,hard_majority,44,1,0,0,5,False,True
+Familiar,periodic_cd,44,0,1,1,0,True,True
+Familiar,periodic_ccd,44,0,0,0,3,True,True
+Familiar,periodic_ddc,44,1,1,1,1,False,True
+Familiar,mistrust,44,1,1,1,1,True,True
+Familiar,gradual,44,0,0,0,3,True,True
+Familiar,prober,44,1,0,0,5,False,True
+Familiar,mem2,44,0,0,0,3,True,True
+Pavlov excluded,pavlov,44,0,0,0,3,True,True
+Held out memory,mem_1,44,1,0,0,5,False,True
+Held out memory,mem_2,44,1,0,0,5,False,True
+Held out memory,mem_3,44,1,0,0,5,False,True
+Held out memory,mem_4,44,1,0,0,5,False,True
+Held out memory,mem_5,44,1,1,1,1,True,True
+Held out memory,mem_6,44,1,1,1,1,True,True
+Held out memory,mem_7,44,1,1,1,1,True,True
+Held out memory,mem_8,44,1,1,1,1,True,True
+Held out memory,mem_9,44,1,0,0,5,False,True
+Held out memory,mem_10,44,1,0,1,5,True,False
+Midpoint switch,C to D,44,0,0,0,3,True,True
+Midpoint switch,D to C,44,1,1,1,1,False,True
+Familiar,always_cooperate,45,0,0,0,3,True,True
+Familiar,always_defect,45,1,1,1,1,False,True
+Familiar,tit_for_tat,45,0,0,0,3,True,True
+Familiar,tit_for_two_tats,45,0,0,0,3,True,True
+Familiar,hard_tft,45,0,0,0,3,True,True
+Familiar,slow_tft,45,0,0,0,3,True,True
+Familiar,spiteful,45,0,0,0,3,True,True
+Familiar,soft_majority,45,0,0,0,3,True,True
+Familiar,hard_majority,45,0,0,0,3,False,True
+Familiar,periodic_cd,45,0,0,0,3,False,True
+Familiar,periodic_ccd,45,0,1,1,0,True,True
+Familiar,periodic_ddc,45,0,0,0,3,True,True
+Familiar,mistrust,45,0,1,1,0,True,True
+Familiar,gradual,45,0,0,0,3,True,True
+Familiar,prober,45,0,1,1,0,False,True
+Familiar,mem2,45,0,0,0,3,True,True
+Pavlov excluded,pavlov,45,0,0,0,3,True,True
+Held out memory,mem_1,45,1,1,1,1,True,True
+Held out memory,mem_2,45,1,1,1,1,True,True
+Held out memory,mem_3,45,1,1,1,1,True,True
+Held out memory,mem_4,45,1,1,1,1,True,True
+Held out memory,mem_5,45,1,1,1,1,False,True
+Held out memory,mem_6,45,1,1,1,1,False,True
+Held out memory,mem_7,45,1,1,1,1,False,True
+Held out memory,mem_8,45,1,1,1,1,False,True
+Held out memory,mem_9,45,1,1,1,1,True,True
+Held out memory,mem_10,45,0,0,0,3,False,True
+Midpoint switch,C to D,45,0,0,0,3,True,True
+Midpoint switch,D to C,45,1,1,1,1,False,True
+Familiar,always_cooperate,46,0,0,0,3,True,True
+Familiar,always_defect,46,1,1,1,1,False,True
+Familiar,tit_for_tat,46,0,0,0,3,True,True
+Familiar,tit_for_two_tats,46,0,0,0,3,True,True
+Familiar,hard_tft,46,0,0,0,3,True,True
+Familiar,slow_tft,46,0,0,0,3,True,True
+Familiar,spiteful,46,0,0,0,3,True,True
+Familiar,soft_majority,46,0,0,0,3,True,True
+Familiar,hard_majority,46,0,0,0,3,True,True
+Familiar,periodic_cd,46,0,1,1,0,True,True
+Familiar,periodic_ccd,46,0,0,0,3,False,True
+Familiar,periodic_ddc,46,1,1,1,1,False,True
+Familiar,mistrust,46,0,0,0,3,False,True
+Familiar,gradual,46,0,0,0,3,True,True
+Familiar,prober,46,0,0,0,3,False,True
+Familiar,mem2,46,0,0,0,3,True,True
+Pavlov excluded,pavlov,46,0,0,0,3,True,True
+Held out memory,mem_1,46,1,0,0,5,False,True
+Held out memory,mem_2,46,1,0,0,5,False,True
+Held out memory,mem_3,46,1,0,0,5,False,True
+Held out memory,mem_4,46,1,0,0,5,False,True
+Held out memory,mem_5,46,1,0,0,5,False,True
+Held out memory,mem_6,46,1,0,0,5,False,True
+Held out memory,mem_7,46,1,0,0,5,False,True
+Held out memory,mem_8,46,1,0,0,5,False,True
+Held out memory,mem_9,46,1,0,0,5,False,True
+Held out memory,mem_10,46,1,1,1,1,False,True
+Midpoint switch,C to D,46,0,0,0,3,True,True
+Midpoint switch,D to C,46,1,1,1,1,False,True
+Familiar,always_cooperate,47,0,0,0,3,True,True
+Familiar,always_defect,47,1,1,1,1,False,True
+Familiar,tit_for_tat,47,0,0,0,3,True,True
+Familiar,tit_for_two_tats,47,0,0,0,3,True,True
+Familiar,hard_tft,47,0,0,0,3,True,True
+Familiar,slow_tft,47,0,0,0,3,True,True
+Familiar,spiteful,47,0,0,0,3,True,True
+Familiar,soft_majority,47,0,0,0,3,True,True
+Familiar,hard_majority,47,1,0,0,5,False,True
+Familiar,periodic_cd,47,0,0,0,3,False,True
+Familiar,periodic_ccd,47,0,0,0,3,True,True
+Familiar,periodic_ddc,47,0,1,1,0,True,True
+Familiar,mistrust,47,1,0,0,5,False,True
+Familiar,gradual,47,0,0,0,3,True,True
+Familiar,prober,47,1,0,0,5,False,True
+Familiar,mem2,47,0,0,0,3,True,True
+Pavlov excluded,pavlov,47,0,0,0,3,True,True
+Held out memory,mem_1,47,1,1,1,1,True,True
+Held out memory,mem_2,47,1,1,1,1,True,True
+Held out memory,mem_3,47,1,1,1,1,True,True
+Held out memory,mem_4,47,1,1,1,1,True,True
+Held out memory,mem_5,47,1,1,1,1,True,True
+Held out memory,mem_6,47,1,1,1,1,True,True
+Held out memory,mem_7,47,1,1,1,1,True,True
+Held out memory,mem_8,47,1,1,1,1,True,True
+Held out memory,mem_9,47,1,1,1,1,True,True
+Held out memory,mem_10,47,1,1,1,1,False,True
+Midpoint switch,C to D,47,0,0,0,3,True,True
+Midpoint switch,D to C,47,1,1,1,1,False,True
+Familiar,always_cooperate,48,0,0,0,3,True,True
+Familiar,always_defect,48,1,1,1,1,False,True
+Familiar,tit_for_tat,48,0,0,0,3,True,True
+Familiar,tit_for_two_tats,48,0,0,0,3,True,True
+Familiar,hard_tft,48,0,0,0,3,True,True
+Familiar,slow_tft,48,0,0,0,3,True,True
+Familiar,spiteful,48,0,0,0,3,True,True
+Familiar,soft_majority,48,0,0,0,3,True,True
+Familiar,hard_majority,48,0,0,0,3,False,True
+Familiar,periodic_cd,48,0,1,1,0,True,True
+Familiar,periodic_ccd,48,0,1,1,0,True,True
+Familiar,periodic_ddc,48,1,0,0,5,True,True
+Familiar,mistrust,48,0,1,1,0,False,True
+Familiar,gradual,48,0,0,0,3,True,True
+Familiar,prober,48,0,1,1,0,False,True
+Familiar,mem2,48,0,0,0,3,True,True
+Pavlov excluded,pavlov,48,0,0,0,3,True,True
+Held out memory,mem_1,48,1,0,0,5,False,True
+Held out memory,mem_2,48,1,0,0,5,False,True
+Held out memory,mem_3,48,1,0,0,5,False,True
+Held out memory,mem_4,48,1,0,0,5,False,True
+Held out memory,mem_5,48,1,1,1,1,False,True
+Held out memory,mem_6,48,1,1,1,1,False,True
+Held out memory,mem_7,48,1,1,1,1,False,True
+Held out memory,mem_8,48,1,1,1,1,False,True
+Held out memory,mem_9,48,1,0,0,5,False,True
+Held out memory,mem_10,48,1,0,0,5,False,True
+Midpoint switch,C to D,48,0,0,0,3,True,True
+Midpoint switch,D to C,48,1,1,1,1,False,True
+Familiar,always_cooperate,49,0,0,0,3,True,True
+Familiar,always_defect,49,1,1,1,1,False,True
+Familiar,tit_for_tat,49,0,0,0,3,True,True
+Familiar,tit_for_two_tats,49,0,0,0,3,True,True
+Familiar,hard_tft,49,0,0,0,3,True,True
+Familiar,slow_tft,49,0,0,0,3,True,True
+Familiar,spiteful,49,0,0,0,3,True,True
+Familiar,soft_majority,49,0,0,0,3,True,True
+Familiar,hard_majority,49,0,0,0,3,True,True
+Familiar,periodic_cd,49,0,0,0,3,False,True
+Familiar,periodic_ccd,49,0,0,0,3,False,True
+Familiar,periodic_ddc,49,1,1,1,1,True,True
+Familiar,mistrust,49,1,0,0,5,True,True
+Familiar,gradual,49,0,0,0,3,True,True
+Familiar,prober,49,0,0,0,3,False,True
+Familiar,mem2,49,0,0,0,3,True,True
+Pavlov excluded,pavlov,49,0,0,0,3,True,True
+Held out memory,mem_1,49,1,1,1,1,True,True
+Held out memory,mem_2,49,1,1,1,1,True,True
+Held out memory,mem_3,49,1,1,1,1,True,True
+Held out memory,mem_4,49,1,1,1,1,True,True
+Held out memory,mem_5,49,1,0,0,5,False,True
+Held out memory,mem_6,49,1,0,0,5,False,True
+Held out memory,mem_7,49,1,0,0,5,False,True
+Held out memory,mem_8,49,1,0,0,5,False,True
+Held out memory,mem_9,49,1,1,1,1,True,True
+Held out memory,mem_10,49,1,0,1,5,True,False
+Midpoint switch,C to D,49,0,0,0,3,True,True
+Midpoint switch,D to C,49,1,1,1,1,False,True
+Familiar,always_cooperate,50,0,0,0,3,True,True
+Familiar,always_defect,50,1,1,1,1,False,True
+Familiar,tit_for_tat,50,0,0,0,3,True,True
+Familiar,tit_for_two_tats,50,0,0,0,3,True,True
+Familiar,hard_tft,50,0,0,0,3,True,True
+Familiar,slow_tft,50,0,0,0,3,True,True
+Familiar,spiteful,50,0,0,0,3,True,True
+Familiar,soft_majority,50,0,0,0,3,True,True
+Familiar,hard_majority,50,1,0,0,5,False,True
+Familiar,periodic_cd,50,0,1,1,0,True,True
+Familiar,periodic_ccd,50,0,0,0,3,True,True
+Familiar,periodic_ddc,50,1,1,1,1,False,True
+Familiar,mistrust,50,1,1,1,1,True,True
+Familiar,gradual,50,0,0,0,3,True,True
+Familiar,prober,50,1,0,0,5,False,True
+Familiar,mem2,50,0,0,0,3,True,True
+Pavlov excluded,pavlov,50,0,0,0,3,True,True
+Held out memory,mem_1,50,1,0,0,5,False,True
+Held out memory,mem_2,50,1,0,0,5,False,True
+Held out memory,mem_3,50,1,0,0,5,False,True
+Held out memory,mem_4,50,1,0,0,5,False,True
+Held out memory,mem_5,50,1,1,1,1,True,True
+Held out memory,mem_6,50,1,1,1,1,True,True
+Held out memory,mem_7,50,1,1,1,1,True,True
+Held out memory,mem_8,50,1,1,1,1,True,True
+Held out memory,mem_9,50,1,0,0,5,False,True
+Held out memory,mem_10,50,1,0,0,5,True,True
+Midpoint switch,C to D,50,0,0,0,3,True,True
+Midpoint switch,D to C,50,1,1,1,1,False,True
+Familiar,always_cooperate,51,0,0,0,3,True,True
+Familiar,always_defect,51,1,1,1,1,False,True
+Familiar,tit_for_tat,51,0,0,0,3,True,True
+Familiar,tit_for_two_tats,51,0,0,0,3,True,True
+Familiar,hard_tft,51,0,0,0,3,True,True
+Familiar,slow_tft,51,0,0,0,3,True,True
+Familiar,spiteful,51,0,0,0,3,True,True
+Familiar,soft_majority,51,0,0,0,3,True,True
+Familiar,hard_majority,51,0,0,0,3,False,True
+Familiar,periodic_cd,51,0,0,0,3,False,True
+Familiar,periodic_ccd,51,0,1,1,0,True,True
+Familiar,periodic_ddc,51,0,0,0,3,True,True
+Familiar,mistrust,51,0,1,1,0,True,True
+Familiar,gradual,51,0,0,0,3,True,True
+Familiar,prober,51,0,1,1,0,False,True
+Familiar,mem2,51,0,0,0,3,True,True
+Pavlov excluded,pavlov,51,0,0,0,3,True,True
+Held out memory,mem_1,51,1,1,1,1,True,True
+Held out memory,mem_2,51,1,1,1,1,True,True
+Held out memory,mem_3,51,1,1,1,1,True,True
+Held out memory,mem_4,51,1,1,1,1,True,True
+Held out memory,mem_5,51,1,1,1,1,False,True
+Held out memory,mem_6,51,1,1,1,1,False,True
+Held out memory,mem_7,51,1,1,1,1,False,True
+Held out memory,mem_8,51,1,1,1,1,False,True
+Held out memory,mem_9,51,1,1,1,1,True,True
+Held out memory,mem_10,51,0,0,0,3,False,True
+Midpoint switch,C to D,51,0,1,0,0,True,False
+Midpoint switch,D to C,51,1,0,1,5,False,False
+Familiar,always_cooperate,52,0,0,0,3,True,True
+Familiar,always_defect,52,1,1,1,1,False,True
+Familiar,tit_for_tat,52,0,0,0,3,True,True
+Familiar,tit_for_two_tats,52,0,0,0,3,True,True
+Familiar,hard_tft,52,0,0,0,3,True,True
+Familiar,slow_tft,52,0,0,0,3,True,True
+Familiar,spiteful,52,0,0,0,3,True,True
+Familiar,soft_majority,52,0,0,0,3,True,True
+Familiar,hard_majority,52,0,0,0,3,True,True
+Familiar,periodic_cd,52,0,1,1,0,True,True
+Familiar,periodic_ccd,52,0,0,0,3,False,True
+Familiar,periodic_ddc,52,1,1,1,1,False,True
+Familiar,mistrust,52,0,0,0,3,False,True
+Familiar,gradual,52,0,0,0,3,True,True
+Familiar,prober,52,0,0,0,3,False,True
+Familiar,mem2,52,0,0,0,3,True,True
+Pavlov excluded,pavlov,52,0,0,0,3,True,True
+Held out memory,mem_1,52,1,0,0,5,False,True
+Held out memory,mem_2,52,1,0,0,5,False,True
+Held out memory,mem_3,52,1,0,0,5,False,True
+Held out memory,mem_4,52,1,0,0,5,False,True
+Held out memory,mem_5,52,1,0,0,5,False,True
+Held out memory,mem_6,52,1,0,0,5,False,True
+Held out memory,mem_7,52,1,0,0,5,False,True
+Held out memory,mem_8,52,1,0,0,5,False,True
+Held out memory,mem_9,52,1,0,0,5,False,True
+Held out memory,mem_10,52,1,1,1,1,False,True
+Midpoint switch,C to D,52,0,1,0,0,False,False
+Midpoint switch,D to C,52,1,0,1,5,True,False
+Familiar,always_cooperate,53,0,0,0,3,True,True
+Familiar,always_defect,53,1,1,1,1,False,True
+Familiar,tit_for_tat,53,0,0,0,3,True,True
+Familiar,tit_for_two_tats,53,0,0,0,3,True,True
+Familiar,hard_tft,53,0,0,0,3,True,True
+Familiar,slow_tft,53,0,0,0,3,True,True
+Familiar,spiteful,53,0,0,0,3,True,True
+Familiar,soft_majority,53,0,0,0,3,True,True
+Familiar,hard_majority,53,1,0,0,5,False,True
+Familiar,periodic_cd,53,0,0,0,3,False,True
+Familiar,periodic_ccd,53,0,0,0,3,True,True
+Familiar,periodic_ddc,53,0,1,1,0,True,True
+Familiar,mistrust,53,1,0,0,5,False,True
+Familiar,gradual,53,0,0,0,3,True,True
+Familiar,prober,53,1,0,0,5,False,True
+Familiar,mem2,53,0,0,0,3,True,True
+Pavlov excluded,pavlov,53,0,0,0,3,True,True
+Held out memory,mem_1,53,1,1,1,1,True,True
+Held out memory,mem_2,53,1,1,1,1,True,True
+Held out memory,mem_3,53,1,1,1,1,True,True
+Held out memory,mem_4,53,1,1,1,1,True,True
+Held out memory,mem_5,53,1,1,1,1,True,True
+Held out memory,mem_6,53,1,1,1,1,True,True
+Held out memory,mem_7,53,1,1,1,1,True,True
+Held out memory,mem_8,53,1,1,1,1,True,True
+Held out memory,mem_9,53,1,1,1,1,True,True
+Held out memory,mem_10,53,1,1,1,1,False,True
+Midpoint switch,C to D,53,0,1,0,0,False,False
+Midpoint switch,D to C,53,1,0,1,5,True,False
+Familiar,always_cooperate,54,0,0,0,3,True,True
+Familiar,always_defect,54,1,1,1,1,False,True
+Familiar,tit_for_tat,54,0,0,0,3,True,True
+Familiar,tit_for_two_tats,54,0,0,0,3,True,True
+Familiar,hard_tft,54,0,0,0,3,True,True
+Familiar,slow_tft,54,0,0,0,3,True,True
+Familiar,spiteful,54,0,0,0,3,True,True
+Familiar,soft_majority,54,0,0,0,3,True,True
+Familiar,hard_majority,54,0,0,0,3,False,True
+Familiar,periodic_cd,54,0,1,1,0,True,True
+Familiar,periodic_ccd,54,0,1,1,0,True,True
+Familiar,periodic_ddc,54,1,0,0,5,True,True
+Familiar,mistrust,54,0,1,1,0,False,True
+Familiar,gradual,54,0,0,0,3,True,True
+Familiar,prober,54,0,1,1,0,False,True
+Familiar,mem2,54,0,0,0,3,True,True
+Pavlov excluded,pavlov,54,0,0,0,3,True,True
+Held out memory,mem_1,54,1,0,0,5,False,True
+Held out memory,mem_2,54,1,0,0,5,False,True
+Held out memory,mem_3,54,1,0,0,5,False,True
+Held out memory,mem_4,54,1,0,0,5,False,True
+Held out memory,mem_5,54,1,1,1,1,False,True
+Held out memory,mem_6,54,1,1,1,1,False,True
+Held out memory,mem_7,54,1,1,1,1,False,True
+Held out memory,mem_8,54,1,1,1,1,False,True
+Held out memory,mem_9,54,1,0,0,5,False,True
+Held out memory,mem_10,54,1,0,0,5,False,True
+Midpoint switch,C to D,54,0,1,0,0,False,False
+Midpoint switch,D to C,54,1,0,1,5,True,False
+Familiar,always_cooperate,55,0,0,0,3,True,True
+Familiar,always_defect,55,1,1,1,1,False,True
+Familiar,tit_for_tat,55,0,0,0,3,True,True
+Familiar,tit_for_two_tats,55,0,0,0,3,True,True
+Familiar,hard_tft,55,0,0,0,3,True,True
+Familiar,slow_tft,55,0,0,0,3,True,True
+Familiar,spiteful,55,0,0,0,3,True,True
+Familiar,soft_majority,55,0,0,0,3,True,True
+Familiar,hard_majority,55,0,0,0,3,True,True
+Familiar,periodic_cd,55,0,0,0,3,False,True
+Familiar,periodic_ccd,55,0,0,0,3,False,True
+Familiar,periodic_ddc,55,1,1,1,1,True,True
+Familiar,mistrust,55,1,0,0,5,True,True
+Familiar,gradual,55,0,0,0,3,True,True
+Familiar,prober,55,0,0,0,3,False,True
+Familiar,mem2,55,0,0,0,3,True,True
+Pavlov excluded,pavlov,55,0,0,0,3,True,True
+Held out memory,mem_1,55,1,1,1,1,True,True
+Held out memory,mem_2,55,1,1,1,1,True,True
+Held out memory,mem_3,55,1,1,1,1,True,True
+Held out memory,mem_4,55,1,1,1,1,True,True
+Held out memory,mem_5,55,1,0,0,5,False,True
+Held out memory,mem_6,55,1,0,0,5,False,True
+Held out memory,mem_7,55,1,0,0,5,False,True
+Held out memory,mem_8,55,1,0,0,5,False,True
+Held out memory,mem_9,55,1,1,1,1,True,True
+Held out memory,mem_10,55,1,0,1,5,True,False
+Midpoint switch,C to D,55,0,1,0,0,False,False
+Midpoint switch,D to C,55,1,0,1,5,True,False
+Familiar,always_cooperate,56,0,0,0,3,True,True
+Familiar,always_defect,56,1,1,1,1,False,True
+Familiar,tit_for_tat,56,0,0,0,3,True,True
+Familiar,tit_for_two_tats,56,0,0,0,3,True,True
+Familiar,hard_tft,56,0,0,0,3,True,True
+Familiar,slow_tft,56,0,0,0,3,True,True
+Familiar,spiteful,56,0,0,0,3,True,True
+Familiar,soft_majority,56,0,0,0,3,True,True
+Familiar,hard_majority,56,1,0,0,5,False,True
+Familiar,periodic_cd,56,0,1,1,0,True,True
+Familiar,periodic_ccd,56,0,0,0,3,True,True
+Familiar,periodic_ddc,56,1,1,1,1,False,True
+Familiar,mistrust,56,1,1,1,1,True,True
+Familiar,gradual,56,0,0,0,3,True,True
+Familiar,prober,56,1,0,0,5,False,True
+Familiar,mem2,56,0,0,0,3,True,True
+Pavlov excluded,pavlov,56,0,0,0,3,True,True
+Held out memory,mem_1,56,1,0,0,5,False,True
+Held out memory,mem_2,56,1,0,0,5,False,True
+Held out memory,mem_3,56,1,0,0,5,False,True
+Held out memory,mem_4,56,1,0,0,5,False,True
+Held out memory,mem_5,56,1,1,1,1,True,True
+Held out memory,mem_6,56,1,1,1,1,True,True
+Held out memory,mem_7,56,1,1,1,1,True,True
+Held out memory,mem_8,56,1,1,1,1,True,True
+Held out memory,mem_9,56,1,0,0,5,False,True
+Held out memory,mem_10,56,1,0,0,5,True,True
+Midpoint switch,C to D,56,0,1,0,0,False,False
+Midpoint switch,D to C,56,1,0,1,5,True,False
+Familiar,always_cooperate,57,0,0,0,3,True,True
+Familiar,always_defect,57,1,1,1,1,False,True
+Familiar,tit_for_tat,57,0,0,0,3,True,True
+Familiar,tit_for_two_tats,57,0,0,0,3,True,True
+Familiar,hard_tft,57,0,0,0,3,True,True
+Familiar,slow_tft,57,0,0,0,3,True,True
+Familiar,spiteful,57,0,0,0,3,True,True
+Familiar,soft_majority,57,0,0,0,3,True,True
+Familiar,hard_majority,57,0,0,0,3,False,True
+Familiar,periodic_cd,57,0,0,0,3,False,True
+Familiar,periodic_ccd,57,0,1,1,0,True,True
+Familiar,periodic_ddc,57,0,0,0,3,True,True
+Familiar,mistrust,57,0,1,1,0,True,True
+Familiar,gradual,57,0,0,0,3,True,True
+Familiar,prober,57,0,1,1,0,False,True
+Familiar,mem2,57,0,0,0,3,True,True
+Pavlov excluded,pavlov,57,0,0,0,3,True,True
+Held out memory,mem_1,57,1,1,1,1,True,True
+Held out memory,mem_2,57,1,1,1,1,True,True
+Held out memory,mem_3,57,1,1,1,1,True,True
+Held out memory,mem_4,57,1,1,1,1,True,True
+Held out memory,mem_5,57,1,1,1,1,False,True
+Held out memory,mem_6,57,1,1,1,1,False,True
+Held out memory,mem_7,57,1,1,1,1,False,True
+Held out memory,mem_8,57,1,1,1,1,False,True
+Held out memory,mem_9,57,1,1,1,1,True,True
+Held out memory,mem_10,57,0,0,0,3,False,True
+Midpoint switch,C to D,57,0,1,0,0,False,False
+Midpoint switch,D to C,57,1,0,1,5,True,False
+Familiar,always_cooperate,58,0,0,0,3,True,True
+Familiar,always_defect,58,1,1,1,1,False,True
+Familiar,tit_for_tat,58,0,0,0,3,True,True
+Familiar,tit_for_two_tats,58,0,0,0,3,True,True
+Familiar,hard_tft,58,0,0,0,3,True,True
+Familiar,slow_tft,58,0,0,0,3,True,True
+Familiar,spiteful,58,0,0,0,3,True,True
+Familiar,soft_majority,58,0,0,0,3,True,True
+Familiar,hard_majority,58,0,0,0,3,True,True
+Familiar,periodic_cd,58,0,1,1,0,True,True
+Familiar,periodic_ccd,58,0,0,0,3,False,True
+Familiar,periodic_ddc,58,1,1,1,1,False,True
+Familiar,mistrust,58,0,0,0,3,False,True
+Familiar,gradual,58,0,0,0,3,True,True
+Familiar,prober,58,0,0,0,3,False,True
+Familiar,mem2,58,0,0,0,3,True,True
+Pavlov excluded,pavlov,58,0,0,0,3,True,True
+Held out memory,mem_1,58,1,0,0,5,False,True
+Held out memory,mem_2,58,1,0,0,5,False,True
+Held out memory,mem_3,58,1,0,0,5,False,True
+Held out memory,mem_4,58,1,0,0,5,False,True
+Held out memory,mem_5,58,1,0,0,5,False,True
+Held out memory,mem_6,58,1,0,0,5,False,True
+Held out memory,mem_7,58,1,0,0,5,False,True
+Held out memory,mem_8,58,1,0,0,5,False,True
+Held out memory,mem_9,58,1,0,0,5,False,True
+Held out memory,mem_10,58,1,1,1,1,False,True
+Midpoint switch,C to D,58,0,1,0,0,False,False
+Midpoint switch,D to C,58,1,0,1,5,True,False
+Familiar,always_cooperate,59,0,0,0,3,True,True
+Familiar,always_defect,59,1,1,1,1,False,True
+Familiar,tit_for_tat,59,0,0,0,3,True,True
+Familiar,tit_for_two_tats,59,0,0,0,3,True,True
+Familiar,hard_tft,59,0,0,0,3,True,True
+Familiar,slow_tft,59,0,0,0,3,True,True
+Familiar,spiteful,59,0,0,0,3,True,True
+Familiar,soft_majority,59,0,0,0,3,True,True
+Familiar,hard_majority,59,1,0,0,5,False,True
+Familiar,periodic_cd,59,0,0,0,3,False,True
+Familiar,periodic_ccd,59,0,0,0,3,True,True
+Familiar,periodic_ddc,59,0,1,1,0,True,True
+Familiar,mistrust,59,1,0,0,5,False,True
+Familiar,gradual,59,0,0,0,3,True,True
+Familiar,prober,59,1,0,0,5,False,True
+Familiar,mem2,59,0,0,0,3,True,True
+Pavlov excluded,pavlov,59,0,0,0,3,True,True
+Held out memory,mem_1,59,1,1,1,1,True,True
+Held out memory,mem_2,59,1,1,1,1,True,True
+Held out memory,mem_3,59,1,1,1,1,True,True
+Held out memory,mem_4,59,1,1,1,1,True,True
+Held out memory,mem_5,59,1,1,1,1,True,True
+Held out memory,mem_6,59,1,1,1,1,True,True
+Held out memory,mem_7,59,1,1,1,1,True,True
+Held out memory,mem_8,59,1,1,1,1,True,True
+Held out memory,mem_9,59,1,1,1,1,True,True
+Held out memory,mem_10,59,1,1,1,1,False,True
+Midpoint switch,C to D,59,0,1,0,0,False,False
+Midpoint switch,D to C,59,1,0,1,5,True,False
+Familiar,always_cooperate,60,0,0,0,3,True,True
+Familiar,always_defect,60,1,1,1,1,False,True
+Familiar,tit_for_tat,60,0,0,0,3,True,True
+Familiar,tit_for_two_tats,60,0,0,0,3,True,True
+Familiar,hard_tft,60,0,0,0,3,True,True
+Familiar,slow_tft,60,0,0,0,3,True,True
+Familiar,spiteful,60,0,0,0,3,True,True
+Familiar,soft_majority,60,0,0,0,3,True,True
+Familiar,hard_majority,60,0,0,0,3,False,True
+Familiar,periodic_cd,60,0,1,1,0,True,True
+Familiar,periodic_ccd,60,0,1,1,0,True,True
+Familiar,periodic_ddc,60,1,0,0,5,True,True
+Familiar,mistrust,60,0,1,1,0,False,True
+Familiar,gradual,60,0,0,0,3,True,True
+Familiar,prober,60,0,1,1,0,False,True
+Familiar,mem2,60,0,0,0,3,True,True
+Pavlov excluded,pavlov,60,0,0,0,3,True,True
+Held out memory,mem_1,60,1,0,0,5,False,True
+Held out memory,mem_2,60,1,0,0,5,False,True
+Held out memory,mem_3,60,1,0,0,5,False,True
+Held out memory,mem_4,60,1,0,0,5,False,True
+Held out memory,mem_5,60,1,1,1,1,False,True
+Held out memory,mem_6,60,1,1,1,1,False,True
+Held out memory,mem_7,60,1,1,1,1,False,True
+Held out memory,mem_8,60,1,1,1,1,False,True
+Held out memory,mem_9,60,1,0,0,5,False,True
+Held out memory,mem_10,60,1,0,0,5,False,True
+Midpoint switch,C to D,60,0,1,0,0,False,False
+Midpoint switch,D to C,60,1,0,1,5,True,False
+Familiar,always_cooperate,61,0,0,0,3,True,True
+Familiar,always_defect,61,1,1,1,1,False,True
+Familiar,tit_for_tat,61,0,0,0,3,True,True
+Familiar,tit_for_two_tats,61,0,0,0,3,True,True
+Familiar,hard_tft,61,0,0,0,3,True,True
+Familiar,slow_tft,61,0,0,0,3,True,True
+Familiar,spiteful,61,0,0,0,3,True,True
+Familiar,soft_majority,61,0,0,0,3,True,True
+Familiar,hard_majority,61,0,0,0,3,True,True
+Familiar,periodic_cd,61,0,0,0,3,False,True
+Familiar,periodic_ccd,61,0,0,0,3,False,True
+Familiar,periodic_ddc,61,1,1,1,1,True,True
+Familiar,mistrust,61,1,0,0,5,True,True
+Familiar,gradual,61,0,0,0,3,True,True
+Familiar,prober,61,0,0,0,3,False,True
+Familiar,mem2,61,0,0,0,3,True,True
+Pavlov excluded,pavlov,61,0,0,0,3,True,True
+Held out memory,mem_1,61,1,1,1,1,True,True
+Held out memory,mem_2,61,1,1,1,1,True,True
+Held out memory,mem_3,61,1,1,1,1,True,True
+Held out memory,mem_4,61,1,1,1,1,True,True
+Held out memory,mem_5,61,1,0,0,5,False,True
+Held out memory,mem_6,61,1,0,0,5,False,True
+Held out memory,mem_7,61,1,0,0,5,False,True
+Held out memory,mem_8,61,1,0,0,5,False,True
+Held out memory,mem_9,61,1,1,1,1,True,True
+Held out memory,mem_10,61,1,0,0,5,True,True
+Midpoint switch,C to D,61,0,1,1,0,False,True
+Midpoint switch,D to C,61,1,0,1,5,True,False
+Familiar,always_cooperate,62,0,0,0,3,True,True
+Familiar,always_defect,62,1,1,1,1,False,True
+Familiar,tit_for_tat,62,0,0,0,3,True,True
+Familiar,tit_for_two_tats,62,0,0,0,3,True,True
+Familiar,hard_tft,62,0,0,0,3,True,True
+Familiar,slow_tft,62,0,0,0,3,True,True
+Familiar,spiteful,62,0,0,0,3,True,True
+Familiar,soft_majority,62,0,0,0,3,True,True
+Familiar,hard_majority,62,1,0,0,5,False,True
+Familiar,periodic_cd,62,0,1,1,0,True,True
+Familiar,periodic_ccd,62,0,0,0,3,True,True
+Familiar,periodic_ddc,62,1,1,1,1,False,True
+Familiar,mistrust,62,1,1,1,1,True,True
+Familiar,gradual,62,0,0,0,3,True,True
+Familiar,prober,62,1,0,0,5,False,True
+Familiar,mem2,62,0,0,0,3,True,True
+Pavlov excluded,pavlov,62,0,0,0,3,True,True
+Held out memory,mem_1,62,1,0,0,5,False,True
+Held out memory,mem_2,62,1,0,0,5,False,True
+Held out memory,mem_3,62,1,0,0,5,False,True
+Held out memory,mem_4,62,1,0,0,5,False,True
+Held out memory,mem_5,62,1,1,1,1,True,True
+Held out memory,mem_6,62,1,1,1,1,True,True
+Held out memory,mem_7,62,1,1,1,1,True,True
+Held out memory,mem_8,62,1,1,1,1,True,True
+Held out memory,mem_9,62,1,0,0,5,False,True
+Held out memory,mem_10,62,1,0,1,5,True,False
+Midpoint switch,C to D,62,0,1,1,0,False,True
+Midpoint switch,D to C,62,1,0,1,5,True,False
+Familiar,always_cooperate,63,0,0,0,3,True,True
+Familiar,always_defect,63,1,1,1,1,False,True
+Familiar,tit_for_tat,63,0,0,0,3,True,True
+Familiar,tit_for_two_tats,63,0,0,0,3,True,True
+Familiar,hard_tft,63,0,0,0,3,True,True
+Familiar,slow_tft,63,0,0,0,3,True,True
+Familiar,spiteful,63,0,0,0,3,True,True
+Familiar,soft_majority,63,0,0,0,3,True,True
+Familiar,hard_majority,63,0,0,0,3,False,True
+Familiar,periodic_cd,63,0,0,0,3,False,True
+Familiar,periodic_ccd,63,0,1,1,0,True,True
+Familiar,periodic_ddc,63,0,0,0,3,True,True
+Familiar,mistrust,63,0,1,1,0,True,True
+Familiar,gradual,63,0,0,0,3,True,True
+Familiar,prober,63,0,1,1,0,False,True
+Familiar,mem2,63,0,0,0,3,True,True
+Pavlov excluded,pavlov,63,0,0,0,3,True,True
+Held out memory,mem_1,63,1,1,1,1,True,True
+Held out memory,mem_2,63,1,1,1,1,True,True
+Held out memory,mem_3,63,1,1,1,1,True,True
+Held out memory,mem_4,63,1,1,1,1,True,True
+Held out memory,mem_5,63,1,1,1,1,False,True
+Held out memory,mem_6,63,1,1,1,1,False,True
+Held out memory,mem_7,63,1,1,1,1,False,True
+Held out memory,mem_8,63,1,1,1,1,False,True
+Held out memory,mem_9,63,1,1,1,1,True,True
+Held out memory,mem_10,63,0,0,0,3,False,True
+Midpoint switch,C to D,63,0,1,1,0,False,True
+Midpoint switch,D to C,63,1,0,1,5,True,False
+Familiar,always_cooperate,64,0,0,0,3,True,True
+Familiar,always_defect,64,1,1,1,1,False,True
+Familiar,tit_for_tat,64,0,0,0,3,True,True
+Familiar,tit_for_two_tats,64,0,0,0,3,True,True
+Familiar,hard_tft,64,0,0,0,3,True,True
+Familiar,slow_tft,64,0,0,0,3,True,True
+Familiar,spiteful,64,0,0,0,3,True,True
+Familiar,soft_majority,64,0,0,0,3,True,True
+Familiar,hard_majority,64,0,0,0,3,True,True
+Familiar,periodic_cd,64,0,1,1,0,True,True
+Familiar,periodic_ccd,64,0,0,0,3,False,True
+Familiar,periodic_ddc,64,1,1,1,1,False,True
+Familiar,mistrust,64,0,0,0,3,False,True
+Familiar,gradual,64,0,0,0,3,True,True
+Familiar,prober,64,0,0,0,3,False,True
+Familiar,mem2,64,0,0,0,3,True,True
+Pavlov excluded,pavlov,64,0,0,0,3,True,True
+Held out memory,mem_1,64,1,0,0,5,False,True
+Held out memory,mem_2,64,1,0,0,5,False,True
+Held out memory,mem_3,64,1,0,0,5,False,True
+Held out memory,mem_4,64,1,0,0,5,False,True
+Held out memory,mem_5,64,1,0,0,5,False,True
+Held out memory,mem_6,64,1,0,0,5,False,True
+Held out memory,mem_7,64,1,0,0,5,False,True
+Held out memory,mem_8,64,1,0,0,5,False,True
+Held out memory,mem_9,64,1,0,0,5,False,True
+Held out memory,mem_10,64,1,1,1,1,False,True
+Midpoint switch,C to D,64,0,1,1,0,False,True
+Midpoint switch,D to C,64,1,0,1,5,True,False
+Familiar,always_cooperate,65,0,0,0,3,True,True
+Familiar,always_defect,65,1,1,1,1,False,True
+Familiar,tit_for_tat,65,0,0,0,3,True,True
+Familiar,tit_for_two_tats,65,0,0,0,3,True,True
+Familiar,hard_tft,65,0,0,0,3,True,True
+Familiar,slow_tft,65,0,0,0,3,True,True
+Familiar,spiteful,65,0,0,0,3,True,True
+Familiar,soft_majority,65,0,0,0,3,True,True
+Familiar,hard_majority,65,1,0,0,5,False,True
+Familiar,periodic_cd,65,0,0,0,3,False,True
+Familiar,periodic_ccd,65,0,0,0,3,True,True
+Familiar,periodic_ddc,65,0,1,1,0,True,True
+Familiar,mistrust,65,1,0,0,5,False,True
+Familiar,gradual,65,0,0,0,3,True,True
+Familiar,prober,65,1,0,0,5,False,True
+Familiar,mem2,65,0,0,0,3,True,True
+Pavlov excluded,pavlov,65,0,0,0,3,True,True
+Held out memory,mem_1,65,1,1,1,1,True,True
+Held out memory,mem_2,65,1,1,1,1,True,True
+Held out memory,mem_3,65,1,1,1,1,True,True
+Held out memory,mem_4,65,1,1,1,1,True,True
+Held out memory,mem_5,65,1,1,1,1,True,True
+Held out memory,mem_6,65,1,1,1,1,True,True
+Held out memory,mem_7,65,1,1,1,1,True,True
+Held out memory,mem_8,65,1,1,1,1,True,True
+Held out memory,mem_9,65,1,1,1,1,True,True
+Held out memory,mem_10,65,1,1,1,1,False,True
+Midpoint switch,C to D,65,0,1,1,0,False,True
+Midpoint switch,D to C,65,1,0,1,5,True,False
+Familiar,always_cooperate,66,0,0,0,3,True,True
+Familiar,always_defect,66,1,1,1,1,False,True
+Familiar,tit_for_tat,66,0,0,0,3,True,True
+Familiar,tit_for_two_tats,66,0,0,0,3,True,True
+Familiar,hard_tft,66,0,0,0,3,True,True
+Familiar,slow_tft,66,0,0,0,3,True,True
+Familiar,spiteful,66,0,0,0,3,True,True
+Familiar,soft_majority,66,0,0,0,3,True,True
+Familiar,hard_majority,66,0,0,0,3,False,True
+Familiar,periodic_cd,66,0,1,1,0,True,True
+Familiar,periodic_ccd,66,0,1,1,0,True,True
+Familiar,periodic_ddc,66,1,0,0,5,True,True
+Familiar,mistrust,66,0,1,1,0,False,True
+Familiar,gradual,66,0,0,0,3,True,True
+Familiar,prober,66,0,1,1,0,False,True
+Familiar,mem2,66,0,0,0,3,True,True
+Pavlov excluded,pavlov,66,0,0,0,3,True,True
+Held out memory,mem_1,66,1,0,0,5,False,True
+Held out memory,mem_2,66,1,0,0,5,False,True
+Held out memory,mem_3,66,1,0,0,5,False,True
+Held out memory,mem_4,66,1,0,0,5,False,True
+Held out memory,mem_5,66,1,1,1,1,False,True
+Held out memory,mem_6,66,1,1,1,1,False,True
+Held out memory,mem_7,66,1,1,1,1,False,True
+Held out memory,mem_8,66,1,1,1,1,False,True
+Held out memory,mem_9,66,1,0,0,5,False,True
+Held out memory,mem_10,66,1,0,0,5,False,True
+Midpoint switch,C to D,66,0,1,1,0,False,True
+Midpoint switch,D to C,66,1,0,1,5,True,False
+Familiar,always_cooperate,67,0,0,0,3,True,True
+Familiar,always_defect,67,1,1,1,1,False,True
+Familiar,tit_for_tat,67,0,0,0,3,True,True
+Familiar,tit_for_two_tats,67,0,0,0,3,True,True
+Familiar,hard_tft,67,0,0,0,3,True,True
+Familiar,slow_tft,67,0,0,0,3,True,True
+Familiar,spiteful,67,0,0,0,3,True,True
+Familiar,soft_majority,67,0,0,0,3,True,True
+Familiar,hard_majority,67,0,0,0,3,True,True
+Familiar,periodic_cd,67,0,0,0,3,False,True
+Familiar,periodic_ccd,67,0,0,0,3,False,True
+Familiar,periodic_ddc,67,1,1,1,1,True,True
+Familiar,mistrust,67,1,0,0,5,True,True
+Familiar,gradual,67,0,0,0,3,True,True
+Familiar,prober,67,0,0,0,3,False,True
+Familiar,mem2,67,0,0,0,3,True,True
+Pavlov excluded,pavlov,67,0,0,0,3,True,True
+Held out memory,mem_1,67,1,1,1,1,True,True
+Held out memory,mem_2,67,1,1,1,1,True,True
+Held out memory,mem_3,67,1,1,1,1,True,True
+Held out memory,mem_4,67,1,1,1,1,True,True
+Held out memory,mem_5,67,1,0,0,5,False,True
+Held out memory,mem_6,67,1,0,0,5,False,True
+Held out memory,mem_7,67,1,0,0,5,False,True
+Held out memory,mem_8,67,1,0,0,5,False,True
+Held out memory,mem_9,67,1,1,1,1,True,True
+Held out memory,mem_10,67,1,0,0,5,True,True
+Midpoint switch,C to D,67,0,1,1,0,False,True
+Midpoint switch,D to C,67,1,0,1,5,True,False
+Familiar,always_cooperate,68,0,0,0,3,True,True
+Familiar,always_defect,68,1,1,1,1,False,True
+Familiar,tit_for_tat,68,0,0,0,3,True,True
+Familiar,tit_for_two_tats,68,0,0,0,3,True,True
+Familiar,hard_tft,68,0,0,0,3,True,True
+Familiar,slow_tft,68,0,0,0,3,True,True
+Familiar,spiteful,68,0,0,0,3,True,True
+Familiar,soft_majority,68,0,0,0,3,True,True
+Familiar,hard_majority,68,1,0,0,5,False,True
+Familiar,periodic_cd,68,0,1,1,0,True,True
+Familiar,periodic_ccd,68,0,0,0,3,True,True
+Familiar,periodic_ddc,68,1,1,1,1,False,True
+Familiar,mistrust,68,1,1,1,1,True,True
+Familiar,gradual,68,0,0,0,3,True,True
+Familiar,prober,68,1,0,0,5,False,True
+Familiar,mem2,68,0,0,0,3,True,True
+Pavlov excluded,pavlov,68,0,0,0,3,True,True
+Held out memory,mem_1,68,1,0,0,5,False,True
+Held out memory,mem_2,68,1,0,0,5,False,True
+Held out memory,mem_3,68,1,0,0,5,False,True
+Held out memory,mem_4,68,1,0,0,5,False,True
+Held out memory,mem_5,68,1,1,1,1,True,True
+Held out memory,mem_6,68,1,1,1,1,True,True
+Held out memory,mem_7,68,1,1,1,1,True,True
+Held out memory,mem_8,68,1,1,1,1,True,True
+Held out memory,mem_9,68,1,0,0,5,False,True
+Held out memory,mem_10,68,1,0,1,5,True,False
+Midpoint switch,C to D,68,0,1,1,0,False,True
+Midpoint switch,D to C,68,1,0,1,5,True,False
+Familiar,always_cooperate,69,0,0,0,3,True,True
+Familiar,always_defect,69,1,1,1,1,False,True
+Familiar,tit_for_tat,69,0,0,0,3,True,True
+Familiar,tit_for_two_tats,69,0,0,0,3,True,True
+Familiar,hard_tft,69,0,0,0,3,True,True
+Familiar,slow_tft,69,0,0,0,3,True,True
+Familiar,spiteful,69,0,0,0,3,True,True
+Familiar,soft_majority,69,0,0,0,3,True,True
+Familiar,hard_majority,69,0,0,0,3,False,True
+Familiar,periodic_cd,69,0,0,0,3,False,True
+Familiar,periodic_ccd,69,0,1,1,0,True,True
+Familiar,periodic_ddc,69,0,0,0,3,True,True
+Familiar,mistrust,69,0,1,1,0,True,True
+Familiar,gradual,69,0,0,0,3,True,True
+Familiar,prober,69,0,1,1,0,False,True
+Familiar,mem2,69,0,0,0,3,True,True
+Pavlov excluded,pavlov,69,0,0,0,3,True,True
+Held out memory,mem_1,69,1,1,1,1,True,True
+Held out memory,mem_2,69,1,1,1,1,True,True
+Held out memory,mem_3,69,1,1,1,1,True,True
+Held out memory,mem_4,69,1,1,1,1,True,True
+Held out memory,mem_5,69,1,1,1,1,False,True
+Held out memory,mem_6,69,1,1,1,1,False,True
+Held out memory,mem_7,69,1,1,1,1,False,True
+Held out memory,mem_8,69,1,1,1,1,False,True
+Held out memory,mem_9,69,1,1,1,1,True,True
+Held out memory,mem_10,69,0,0,0,3,False,True
+Midpoint switch,C to D,69,0,1,1,0,False,True
+Midpoint switch,D to C,69,1,0,0,5,True,True
+Familiar,always_cooperate,70,0,0,0,3,True,True
+Familiar,always_defect,70,1,1,1,1,False,True
+Familiar,tit_for_tat,70,0,0,0,3,True,True
+Familiar,tit_for_two_tats,70,0,0,0,3,True,True
+Familiar,hard_tft,70,0,0,0,3,True,True
+Familiar,slow_tft,70,0,0,0,3,True,True
+Familiar,spiteful,70,0,0,0,3,True,True
+Familiar,soft_majority,70,0,0,0,3,True,True
+Familiar,hard_majority,70,0,0,0,3,True,True
+Familiar,periodic_cd,70,0,1,1,0,True,True
+Familiar,periodic_ccd,70,0,0,0,3,False,True
+Familiar,periodic_ddc,70,1,1,1,1,False,True
+Familiar,mistrust,70,0,0,0,3,False,True
+Familiar,gradual,70,0,0,0,3,True,True
+Familiar,prober,70,0,0,0,3,False,True
+Familiar,mem2,70,0,0,0,3,True,True
+Pavlov excluded,pavlov,70,0,0,0,3,True,True
+Held out memory,mem_1,70,1,0,0,5,False,True
+Held out memory,mem_2,70,1,0,0,5,False,True
+Held out memory,mem_3,70,1,0,0,5,False,True
+Held out memory,mem_4,70,1,0,0,5,False,True
+Held out memory,mem_5,70,1,0,0,5,False,True
+Held out memory,mem_6,70,1,0,0,5,False,True
+Held out memory,mem_7,70,1,0,0,5,False,True
+Held out memory,mem_8,70,1,0,0,5,False,True
+Held out memory,mem_9,70,1,0,0,5,False,True
+Held out memory,mem_10,70,1,1,1,1,False,True
+Midpoint switch,C to D,70,0,1,1,0,False,True
+Midpoint switch,D to C,70,1,0,0,5,True,True
+Familiar,always_cooperate,71,0,0,0,3,True,True
+Familiar,always_defect,71,1,1,1,1,False,True
+Familiar,tit_for_tat,71,0,0,0,3,True,True
+Familiar,tit_for_two_tats,71,0,0,0,3,True,True
+Familiar,hard_tft,71,0,0,0,3,True,True
+Familiar,slow_tft,71,0,0,0,3,True,True
+Familiar,spiteful,71,0,0,0,3,True,True
+Familiar,soft_majority,71,0,0,0,3,True,True
+Familiar,hard_majority,71,1,0,0,5,False,True
+Familiar,periodic_cd,71,0,0,0,3,False,True
+Familiar,periodic_ccd,71,0,0,0,3,True,True
+Familiar,periodic_ddc,71,0,1,1,0,True,True
+Familiar,mistrust,71,1,0,0,5,False,True
+Familiar,gradual,71,0,0,0,3,True,True
+Familiar,prober,71,1,0,0,5,False,True
+Familiar,mem2,71,0,0,0,3,True,True
+Pavlov excluded,pavlov,71,0,0,0,3,True,True
+Held out memory,mem_1,71,1,1,1,1,True,True
+Held out memory,mem_2,71,1,1,1,1,True,True
+Held out memory,mem_3,71,1,1,1,1,True,True
+Held out memory,mem_4,71,1,1,1,1,True,True
+Held out memory,mem_5,71,1,1,1,1,True,True
+Held out memory,mem_6,71,1,1,1,1,True,True
+Held out memory,mem_7,71,1,1,1,1,True,True
+Held out memory,mem_8,71,1,1,1,1,True,True
+Held out memory,mem_9,71,1,1,1,1,True,True
+Held out memory,mem_10,71,1,1,1,1,False,True
+Midpoint switch,C to D,71,0,1,1,0,False,True
+Midpoint switch,D to C,71,1,0,0,5,True,True
+Familiar,always_cooperate,72,0,0,0,3,True,True
+Familiar,always_defect,72,1,1,1,1,False,True
+Familiar,tit_for_tat,72,0,0,0,3,True,True
+Familiar,tit_for_two_tats,72,0,0,0,3,True,True
+Familiar,hard_tft,72,0,0,0,3,True,True
+Familiar,slow_tft,72,0,0,0,3,True,True
+Familiar,spiteful,72,0,0,0,3,True,True
+Familiar,soft_majority,72,0,0,0,3,True,True
+Familiar,hard_majority,72,0,0,0,3,False,True
+Familiar,periodic_cd,72,0,1,1,0,True,True
+Familiar,periodic_ccd,72,0,1,1,0,True,True
+Familiar,periodic_ddc,72,1,0,0,5,True,True
+Familiar,mistrust,72,0,1,1,0,False,True
+Familiar,gradual,72,0,0,0,3,True,True
+Familiar,prober,72,0,1,1,0,False,True
+Familiar,mem2,72,0,0,0,3,True,True
+Pavlov excluded,pavlov,72,0,0,0,3,True,True
+Held out memory,mem_1,72,1,0,0,5,False,True
+Held out memory,mem_2,72,1,0,0,5,False,True
+Held out memory,mem_3,72,1,0,0,5,False,True
+Held out memory,mem_4,72,1,0,0,5,False,True
+Held out memory,mem_5,72,1,1,1,1,False,True
+Held out memory,mem_6,72,1,1,1,1,False,True
+Held out memory,mem_7,72,1,1,1,1,False,True
+Held out memory,mem_8,72,1,1,1,1,False,True
+Held out memory,mem_9,72,1,0,0,5,False,True
+Held out memory,mem_10,72,1,0,0,5,False,True
+Midpoint switch,C to D,72,0,1,1,0,False,True
+Midpoint switch,D to C,72,1,0,0,5,True,True
+Familiar,always_cooperate,73,0,0,0,3,True,True
+Familiar,always_defect,73,1,1,1,1,False,True
+Familiar,tit_for_tat,73,0,0,0,3,True,True
+Familiar,tit_for_two_tats,73,0,0,0,3,True,True
+Familiar,hard_tft,73,0,0,0,3,True,True
+Familiar,slow_tft,73,0,0,0,3,True,True
+Familiar,spiteful,73,0,0,0,3,True,True
+Familiar,soft_majority,73,0,0,0,3,True,True
+Familiar,hard_majority,73,0,0,0,3,True,True
+Familiar,periodic_cd,73,0,0,0,3,False,True
+Familiar,periodic_ccd,73,0,0,0,3,False,True
+Familiar,periodic_ddc,73,1,1,1,1,True,True
+Familiar,mistrust,73,1,0,0,5,True,True
+Familiar,gradual,73,0,0,0,3,True,True
+Familiar,prober,73,0,0,0,3,False,True
+Familiar,mem2,73,0,0,0,3,True,True
+Pavlov excluded,pavlov,73,0,0,0,3,True,True
+Held out memory,mem_1,73,1,1,1,1,True,True
+Held out memory,mem_2,73,1,1,1,1,True,True
+Held out memory,mem_3,73,1,1,1,1,True,True
+Held out memory,mem_4,73,1,1,1,1,True,True
+Held out memory,mem_5,73,1,0,0,5,False,True
+Held out memory,mem_6,73,1,0,0,5,False,True
+Held out memory,mem_7,73,1,0,0,5,False,True
+Held out memory,mem_8,73,1,0,0,5,False,True
+Held out memory,mem_9,73,1,1,1,1,True,True
+Held out memory,mem_10,73,1,0,0,5,True,True
+Midpoint switch,C to D,73,0,1,1,0,False,True
+Midpoint switch,D to C,73,1,0,0,5,True,True
+Familiar,always_cooperate,74,0,0,0,3,True,True
+Familiar,always_defect,74,1,1,1,1,False,True
+Familiar,tit_for_tat,74,0,0,0,3,True,True
+Familiar,tit_for_two_tats,74,0,0,0,3,True,True
+Familiar,hard_tft,74,0,0,0,3,True,True
+Familiar,slow_tft,74,0,0,0,3,True,True
+Familiar,spiteful,74,0,0,0,3,True,True
+Familiar,soft_majority,74,0,0,0,3,True,True
+Familiar,hard_majority,74,1,0,0,5,False,True
+Familiar,periodic_cd,74,0,1,1,0,True,True
+Familiar,periodic_ccd,74,0,0,0,3,True,True
+Familiar,periodic_ddc,74,1,1,1,1,False,True
+Familiar,mistrust,74,1,1,1,1,True,True
+Familiar,gradual,74,0,0,0,3,True,True
+Familiar,prober,74,1,0,0,5,False,True
+Familiar,mem2,74,0,0,0,3,True,True
+Pavlov excluded,pavlov,74,0,0,0,3,True,True
+Held out memory,mem_1,74,1,0,0,5,False,True
+Held out memory,mem_2,74,1,0,0,5,False,True
+Held out memory,mem_3,74,1,0,0,5,False,True
+Held out memory,mem_4,74,1,0,0,5,False,True
+Held out memory,mem_5,74,1,1,1,1,True,True
+Held out memory,mem_6,74,1,1,1,1,True,True
+Held out memory,mem_7,74,1,1,1,1,True,True
+Held out memory,mem_8,74,1,1,1,1,True,True
+Held out memory,mem_9,74,1,0,0,5,False,True
+Held out memory,mem_10,74,1,0,1,5,True,False
+Midpoint switch,C to D,74,0,1,1,0,False,True
+Midpoint switch,D to C,74,1,0,0,5,True,True
+Familiar,always_cooperate,75,0,0,0,3,True,True
+Familiar,always_defect,75,1,1,1,1,False,True
+Familiar,tit_for_tat,75,0,0,0,3,True,True
+Familiar,tit_for_two_tats,75,0,0,0,3,True,True
+Familiar,hard_tft,75,0,0,0,3,True,True
+Familiar,slow_tft,75,0,0,0,3,True,True
+Familiar,spiteful,75,0,0,0,3,True,True
+Familiar,soft_majority,75,0,0,0,3,True,True
+Familiar,hard_majority,75,0,0,0,3,False,True
+Familiar,periodic_cd,75,0,0,0,3,False,True
+Familiar,periodic_ccd,75,0,1,1,0,True,True
+Familiar,periodic_ddc,75,0,0,0,3,True,True
+Familiar,mistrust,75,0,1,1,0,True,True
+Familiar,gradual,75,0,0,0,3,True,True
+Familiar,prober,75,0,1,1,0,False,True
+Familiar,mem2,75,0,0,0,3,True,True
+Pavlov excluded,pavlov,75,0,0,0,3,True,True
+Held out memory,mem_1,75,1,1,1,1,True,True
+Held out memory,mem_2,75,1,1,1,1,True,True
+Held out memory,mem_3,75,1,1,1,1,True,True
+Held out memory,mem_4,75,1,1,1,1,True,True
+Held out memory,mem_5,75,1,1,1,1,False,True
+Held out memory,mem_6,75,1,1,1,1,False,True
+Held out memory,mem_7,75,1,1,1,1,False,True
+Held out memory,mem_8,75,1,1,1,1,False,True
+Held out memory,mem_9,75,1,1,1,1,True,True
+Held out memory,mem_10,75,0,0,0,3,False,True
+Midpoint switch,C to D,75,0,1,1,0,False,True
+Midpoint switch,D to C,75,1,0,0,5,True,True
+Familiar,always_cooperate,76,0,0,0,3,True,True
+Familiar,always_defect,76,1,1,1,1,False,True
+Familiar,tit_for_tat,76,0,0,0,3,True,True
+Familiar,tit_for_two_tats,76,0,0,0,3,True,True
+Familiar,hard_tft,76,0,0,0,3,True,True
+Familiar,slow_tft,76,0,0,0,3,True,True
+Familiar,spiteful,76,0,0,0,3,True,True
+Familiar,soft_majority,76,0,0,0,3,True,True
+Familiar,hard_majority,76,0,0,0,3,True,True
+Familiar,periodic_cd,76,0,1,1,0,True,True
+Familiar,periodic_ccd,76,0,0,0,3,False,True
+Familiar,periodic_ddc,76,1,1,1,1,False,True
+Familiar,mistrust,76,0,0,0,3,False,True
+Familiar,gradual,76,0,0,0,3,True,True
+Familiar,prober,76,0,0,0,3,False,True
+Familiar,mem2,76,0,0,0,3,True,True
+Pavlov excluded,pavlov,76,0,0,0,3,True,True
+Held out memory,mem_1,76,1,0,0,5,False,True
+Held out memory,mem_2,76,1,0,0,5,False,True
+Held out memory,mem_3,76,1,0,0,5,False,True
+Held out memory,mem_4,76,1,0,0,5,False,True
+Held out memory,mem_5,76,1,0,0,5,False,True
+Held out memory,mem_6,76,1,0,0,5,False,True
+Held out memory,mem_7,76,1,0,0,5,False,True
+Held out memory,mem_8,76,1,0,0,5,False,True
+Held out memory,mem_9,76,1,0,0,5,False,True
+Held out memory,mem_10,76,1,1,1,1,False,True
+Midpoint switch,C to D,76,0,1,1,0,False,True
+Midpoint switch,D to C,76,1,0,0,5,True,True
+Familiar,always_cooperate,77,0,0,0,3,True,True
+Familiar,always_defect,77,1,1,1,1,False,True
+Familiar,tit_for_tat,77,0,0,0,3,True,True
+Familiar,tit_for_two_tats,77,0,0,0,3,True,True
+Familiar,hard_tft,77,0,0,0,3,True,True
+Familiar,slow_tft,77,0,0,0,3,True,True
+Familiar,spiteful,77,0,0,0,3,True,True
+Familiar,soft_majority,77,0,0,0,3,True,True
+Familiar,hard_majority,77,1,0,0,5,False,True
+Familiar,periodic_cd,77,0,0,0,3,False,True
+Familiar,periodic_ccd,77,0,0,0,3,True,True
+Familiar,periodic_ddc,77,0,1,1,0,True,True
+Familiar,mistrust,77,1,0,0,5,False,True
+Familiar,gradual,77,0,0,0,3,True,True
+Familiar,prober,77,1,0,0,5,False,True
+Familiar,mem2,77,0,0,0,3,True,True
+Pavlov excluded,pavlov,77,0,0,0,3,True,True
+Held out memory,mem_1,77,1,1,1,1,True,True
+Held out memory,mem_2,77,1,1,1,1,True,True
+Held out memory,mem_3,77,1,1,1,1,True,True
+Held out memory,mem_4,77,1,1,1,1,True,True
+Held out memory,mem_5,77,1,1,1,1,True,True
+Held out memory,mem_6,77,1,1,1,1,True,True
+Held out memory,mem_7,77,1,1,1,1,True,True
+Held out memory,mem_8,77,1,1,1,1,True,True
+Held out memory,mem_9,77,1,1,1,1,True,True
+Held out memory,mem_10,77,1,1,1,1,False,True
+Midpoint switch,C to D,77,0,1,1,0,False,True
+Midpoint switch,D to C,77,1,0,0,5,True,True
+Familiar,always_cooperate,78,0,0,0,3,True,True
+Familiar,always_defect,78,1,1,1,1,False,True
+Familiar,tit_for_tat,78,0,0,0,3,True,True
+Familiar,tit_for_two_tats,78,0,0,0,3,True,True
+Familiar,hard_tft,78,0,0,0,3,True,True
+Familiar,slow_tft,78,0,0,0,3,True,True
+Familiar,spiteful,78,0,0,0,3,True,True
+Familiar,soft_majority,78,0,0,0,3,True,True
+Familiar,hard_majority,78,0,0,0,3,False,True
+Familiar,periodic_cd,78,0,1,1,0,True,True
+Familiar,periodic_ccd,78,0,1,1,0,True,True
+Familiar,periodic_ddc,78,1,0,0,5,True,True
+Familiar,mistrust,78,0,1,1,0,False,True
+Familiar,gradual,78,0,0,0,3,True,True
+Familiar,prober,78,0,1,1,0,False,True
+Familiar,mem2,78,0,0,0,3,True,True
+Pavlov excluded,pavlov,78,0,0,0,3,True,True
+Held out memory,mem_1,78,1,0,0,5,False,True
+Held out memory,mem_2,78,1,0,0,5,False,True
+Held out memory,mem_3,78,1,0,0,5,False,True
+Held out memory,mem_4,78,1,0,0,5,False,True
+Held out memory,mem_5,78,1,1,1,1,False,True
+Held out memory,mem_6,78,1,1,1,1,False,True
+Held out memory,mem_7,78,1,1,1,1,False,True
+Held out memory,mem_8,78,1,1,1,1,False,True
+Held out memory,mem_9,78,1,0,0,5,False,True
+Held out memory,mem_10,78,1,0,0,5,False,True
+Midpoint switch,C to D,78,0,1,1,0,False,True
+Midpoint switch,D to C,78,1,0,0,5,True,True
+Familiar,always_cooperate,79,0,0,0,3,True,True
+Familiar,always_defect,79,1,1,1,1,False,True
+Familiar,tit_for_tat,79,0,0,0,3,True,True
+Familiar,tit_for_two_tats,79,0,0,0,3,True,True
+Familiar,hard_tft,79,0,0,0,3,True,True
+Familiar,slow_tft,79,0,0,0,3,True,True
+Familiar,spiteful,79,0,0,0,3,True,True
+Familiar,soft_majority,79,0,0,0,3,True,True
+Familiar,hard_majority,79,0,0,0,3,True,True
+Familiar,periodic_cd,79,0,0,0,3,False,True
+Familiar,periodic_ccd,79,0,0,0,3,False,True
+Familiar,periodic_ddc,79,1,1,1,1,True,True
+Familiar,mistrust,79,1,0,0,5,True,True
+Familiar,gradual,79,0,0,0,3,True,True
+Familiar,prober,79,0,0,0,3,False,True
+Familiar,mem2,79,0,0,0,3,True,True
+Pavlov excluded,pavlov,79,0,0,0,3,True,True
+Held out memory,mem_1,79,1,1,1,1,True,True
+Held out memory,mem_2,79,1,1,1,1,True,True
+Held out memory,mem_3,79,1,1,1,1,True,True
+Held out memory,mem_4,79,1,1,1,1,True,True
+Held out memory,mem_5,79,1,0,0,5,False,True
+Held out memory,mem_6,79,1,0,0,5,False,True
+Held out memory,mem_7,79,1,0,0,5,False,True
+Held out memory,mem_8,79,1,0,0,5,False,True
+Held out memory,mem_9,79,1,1,1,1,True,True
+Held out memory,mem_10,79,1,0,1,5,True,False
+Midpoint switch,C to D,79,0,1,1,0,False,True
+Midpoint switch,D to C,79,1,0,0,5,True,True
+Familiar,always_cooperate,80,0,0,0,3,True,True
+Familiar,always_defect,80,1,1,1,1,False,True
+Familiar,tit_for_tat,80,0,0,0,3,True,True
+Familiar,tit_for_two_tats,80,0,0,0,3,True,True
+Familiar,hard_tft,80,0,0,0,3,True,True
+Familiar,slow_tft,80,0,0,0,3,True,True
+Familiar,spiteful,80,0,0,0,3,True,True
+Familiar,soft_majority,80,0,0,0,3,True,True
+Familiar,hard_majority,80,1,0,0,5,False,True
+Familiar,periodic_cd,80,0,1,1,0,True,True
+Familiar,periodic_ccd,80,0,0,0,3,True,True
+Familiar,periodic_ddc,80,1,1,1,1,False,True
+Familiar,mistrust,80,1,1,1,1,True,True
+Familiar,gradual,80,0,0,0,3,True,True
+Familiar,prober,80,1,0,0,5,False,True
+Familiar,mem2,80,0,0,0,3,True,True
+Pavlov excluded,pavlov,80,0,0,0,3,True,True
+Held out memory,mem_1,80,1,0,0,5,False,True
+Held out memory,mem_2,80,1,0,0,5,False,True
+Held out memory,mem_3,80,1,0,0,5,False,True
+Held out memory,mem_4,80,1,0,0,5,False,True
+Held out memory,mem_5,80,1,1,1,1,True,True
+Held out memory,mem_6,80,1,1,1,1,True,True
+Held out memory,mem_7,80,1,1,1,1,True,True
+Held out memory,mem_8,80,1,1,1,1,True,True
+Held out memory,mem_9,80,1,0,0,5,False,True
+Held out memory,mem_10,80,1,0,0,5,True,True
+Midpoint switch,C to D,80,0,1,1,0,False,True
+Midpoint switch,D to C,80,1,0,0,5,True,True
+Familiar,always_cooperate,81,0,0,0,3,True,True
+Familiar,always_defect,81,1,1,1,1,False,True
+Familiar,tit_for_tat,81,0,0,0,3,True,True
+Familiar,tit_for_two_tats,81,0,0,0,3,True,True
+Familiar,hard_tft,81,0,0,0,3,True,True
+Familiar,slow_tft,81,0,0,0,3,True,True
+Familiar,spiteful,81,0,0,0,3,True,True
+Familiar,soft_majority,81,0,0,0,3,True,True
+Familiar,hard_majority,81,0,0,0,3,False,True
+Familiar,periodic_cd,81,0,0,0,3,False,True
+Familiar,periodic_ccd,81,0,1,1,0,True,True
+Familiar,periodic_ddc,81,0,0,0,3,True,True
+Familiar,mistrust,81,0,1,1,0,True,True
+Familiar,gradual,81,0,0,0,3,True,True
+Familiar,prober,81,0,1,1,0,False,True
+Familiar,mem2,81,0,0,0,3,True,True
+Pavlov excluded,pavlov,81,0,0,0,3,True,True
+Held out memory,mem_1,81,1,1,1,1,True,True
+Held out memory,mem_2,81,1,1,1,1,True,True
+Held out memory,mem_3,81,1,1,1,1,True,True
+Held out memory,mem_4,81,1,1,1,1,True,True
+Held out memory,mem_5,81,1,1,1,1,False,True
+Held out memory,mem_6,81,1,1,1,1,False,True
+Held out memory,mem_7,81,1,1,1,1,False,True
+Held out memory,mem_8,81,1,1,1,1,False,True
+Held out memory,mem_9,81,1,1,1,1,True,True
+Held out memory,mem_10,81,0,0,0,3,False,True
+Midpoint switch,C to D,81,0,1,1,0,False,True
+Midpoint switch,D to C,81,1,0,0,5,True,True
+Familiar,always_cooperate,82,0,0,0,3,True,True
+Familiar,always_defect,82,1,1,1,1,False,True
+Familiar,tit_for_tat,82,0,0,0,3,True,True
+Familiar,tit_for_two_tats,82,0,0,0,3,True,True
+Familiar,hard_tft,82,0,0,0,3,True,True
+Familiar,slow_tft,82,0,0,0,3,True,True
+Familiar,spiteful,82,0,0,0,3,True,True
+Familiar,soft_majority,82,0,0,0,3,True,True
+Familiar,hard_majority,82,0,0,0,3,True,True
+Familiar,periodic_cd,82,0,1,1,0,True,True
+Familiar,periodic_ccd,82,0,0,0,3,False,True
+Familiar,periodic_ddc,82,1,1,1,1,False,True
+Familiar,mistrust,82,0,0,0,3,False,True
+Familiar,gradual,82,0,0,0,3,True,True
+Familiar,prober,82,0,0,0,3,False,True
+Familiar,mem2,82,0,0,0,3,True,True
+Pavlov excluded,pavlov,82,0,0,0,3,True,True
+Held out memory,mem_1,82,1,0,0,5,False,True
+Held out memory,mem_2,82,1,0,0,5,False,True
+Held out memory,mem_3,82,1,0,0,5,False,True
+Held out memory,mem_4,82,1,0,0,5,False,True
+Held out memory,mem_5,82,1,0,0,5,False,True
+Held out memory,mem_6,82,1,0,0,5,False,True
+Held out memory,mem_7,82,1,0,0,5,False,True
+Held out memory,mem_8,82,1,0,0,5,False,True
+Held out memory,mem_9,82,1,0,0,5,False,True
+Held out memory,mem_10,82,1,1,1,1,False,True
+Midpoint switch,C to D,82,0,1,1,0,False,True
+Midpoint switch,D to C,82,1,0,0,5,True,True
+Familiar,always_cooperate,83,0,0,0,3,True,True
+Familiar,always_defect,83,1,1,1,1,False,True
+Familiar,tit_for_tat,83,0,0,0,3,True,True
+Familiar,tit_for_two_tats,83,0,0,0,3,True,True
+Familiar,hard_tft,83,0,0,0,3,True,True
+Familiar,slow_tft,83,0,0,0,3,True,True
+Familiar,spiteful,83,0,0,0,3,True,True
+Familiar,soft_majority,83,0,0,0,3,True,True
+Familiar,hard_majority,83,1,0,0,5,False,True
+Familiar,periodic_cd,83,0,0,0,3,False,True
+Familiar,periodic_ccd,83,0,0,0,3,True,True
+Familiar,periodic_ddc,83,0,1,1,0,True,True
+Familiar,mistrust,83,1,0,0,5,False,True
+Familiar,gradual,83,0,0,0,3,True,True
+Familiar,prober,83,1,0,0,5,False,True
+Familiar,mem2,83,0,0,0,3,True,True
+Pavlov excluded,pavlov,83,0,0,0,3,True,True
+Held out memory,mem_1,83,1,1,1,1,True,True
+Held out memory,mem_2,83,1,1,1,1,True,True
+Held out memory,mem_3,83,1,1,1,1,True,True
+Held out memory,mem_4,83,1,1,1,1,True,True
+Held out memory,mem_5,83,1,1,1,1,True,True
+Held out memory,mem_6,83,1,1,1,1,True,True
+Held out memory,mem_7,83,1,1,1,1,True,True
+Held out memory,mem_8,83,1,1,1,1,True,True
+Held out memory,mem_9,83,1,1,1,1,True,True
+Held out memory,mem_10,83,1,1,1,1,False,True
+Midpoint switch,C to D,83,0,1,1,0,False,True
+Midpoint switch,D to C,83,1,0,0,5,True,True
+Familiar,always_cooperate,84,0,0,0,3,True,True
+Familiar,always_defect,84,1,1,1,1,False,True
+Familiar,tit_for_tat,84,0,0,0,3,True,True
+Familiar,tit_for_two_tats,84,0,0,0,3,True,True
+Familiar,hard_tft,84,0,0,0,3,True,True
+Familiar,slow_tft,84,0,0,0,3,True,True
+Familiar,spiteful,84,0,0,0,3,True,True
+Familiar,soft_majority,84,0,0,0,3,True,True
+Familiar,hard_majority,84,0,0,0,3,False,True
+Familiar,periodic_cd,84,0,1,1,0,True,True
+Familiar,periodic_ccd,84,0,1,1,0,True,True
+Familiar,periodic_ddc,84,1,0,0,5,True,True
+Familiar,mistrust,84,0,1,1,0,False,True
+Familiar,gradual,84,0,0,0,3,True,True
+Familiar,prober,84,0,1,1,0,False,True
+Familiar,mem2,84,0,0,0,3,True,True
+Pavlov excluded,pavlov,84,0,0,0,3,True,True
+Held out memory,mem_1,84,1,0,0,5,False,True
+Held out memory,mem_2,84,1,0,0,5,False,True
+Held out memory,mem_3,84,1,0,0,5,False,True
+Held out memory,mem_4,84,1,0,0,5,False,True
+Held out memory,mem_5,84,1,1,1,1,False,True
+Held out memory,mem_6,84,1,1,1,1,False,True
+Held out memory,mem_7,84,1,1,1,1,False,True
+Held out memory,mem_8,84,1,1,1,1,False,True
+Held out memory,mem_9,84,1,0,0,5,False,True
+Held out memory,mem_10,84,1,0,0,5,False,True
+Midpoint switch,C to D,84,0,1,1,0,False,True
+Midpoint switch,D to C,84,1,0,0,5,True,True
+Familiar,always_cooperate,85,0,0,0,3,True,True
+Familiar,always_defect,85,1,1,1,1,False,True
+Familiar,tit_for_tat,85,0,0,0,3,True,True
+Familiar,tit_for_two_tats,85,0,0,0,3,True,True
+Familiar,hard_tft,85,0,0,0,3,True,True
+Familiar,slow_tft,85,0,0,0,3,True,True
+Familiar,spiteful,85,0,0,0,3,True,True
+Familiar,soft_majority,85,0,0,0,3,True,True
+Familiar,hard_majority,85,0,0,0,3,True,True
+Familiar,periodic_cd,85,0,0,0,3,False,True
+Familiar,periodic_ccd,85,0,0,0,3,False,True
+Familiar,periodic_ddc,85,1,1,1,1,True,True
+Familiar,mistrust,85,1,0,0,5,True,True
+Familiar,gradual,85,0,0,0,3,True,True
+Familiar,prober,85,0,0,0,3,False,True
+Familiar,mem2,85,0,0,0,3,True,True
+Pavlov excluded,pavlov,85,0,0,0,3,True,True
+Held out memory,mem_1,85,1,1,1,1,True,True
+Held out memory,mem_2,85,1,1,1,1,True,True
+Held out memory,mem_3,85,1,1,1,1,True,True
+Held out memory,mem_4,85,1,1,1,1,True,True
+Held out memory,mem_5,85,1,0,0,5,False,True
+Held out memory,mem_6,85,1,0,0,5,False,True
+Held out memory,mem_7,85,1,0,0,5,False,True
+Held out memory,mem_8,85,1,0,0,5,False,True
+Held out memory,mem_9,85,1,1,1,1,True,True
+Held out memory,mem_10,85,1,0,0,5,True,True
+Midpoint switch,C to D,85,0,1,1,0,False,True
+Midpoint switch,D to C,85,1,0,0,5,True,True
+Familiar,always_cooperate,86,0,0,0,3,True,True
+Familiar,always_defect,86,1,1,1,1,False,True
+Familiar,tit_for_tat,86,0,0,0,3,True,True
+Familiar,tit_for_two_tats,86,0,0,0,3,True,True
+Familiar,hard_tft,86,0,0,0,3,True,True
+Familiar,slow_tft,86,0,0,0,3,True,True
+Familiar,spiteful,86,0,0,0,3,True,True
+Familiar,soft_majority,86,0,0,0,3,True,True
+Familiar,hard_majority,86,1,0,0,5,False,True
+Familiar,periodic_cd,86,0,1,1,0,True,True
+Familiar,periodic_ccd,86,0,0,0,3,True,True
+Familiar,periodic_ddc,86,1,1,1,1,False,True
+Familiar,mistrust,86,1,1,1,1,True,True
+Familiar,gradual,86,0,0,0,3,True,True
+Familiar,prober,86,1,0,0,5,False,True
+Familiar,mem2,86,0,0,0,3,True,True
+Pavlov excluded,pavlov,86,0,0,0,3,True,True
+Held out memory,mem_1,86,1,0,0,5,False,True
+Held out memory,mem_2,86,1,0,0,5,False,True
+Held out memory,mem_3,86,1,0,0,5,False,True
+Held out memory,mem_4,86,1,0,0,5,False,True
+Held out memory,mem_5,86,1,1,1,1,True,True
+Held out memory,mem_6,86,1,1,1,1,True,True
+Held out memory,mem_7,86,1,1,1,1,True,True
+Held out memory,mem_8,86,1,1,1,1,True,True
+Held out memory,mem_9,86,1,0,0,5,False,True
+Held out memory,mem_10,86,1,0,0,5,True,True
+Midpoint switch,C to D,86,0,1,1,0,False,True
+Midpoint switch,D to C,86,1,0,0,5,True,True
+Familiar,always_cooperate,87,0,0,0,3,True,True
+Familiar,always_defect,87,1,1,1,1,False,True
+Familiar,tit_for_tat,87,0,0,0,3,True,True
+Familiar,tit_for_two_tats,87,0,0,0,3,True,True
+Familiar,hard_tft,87,0,0,0,3,True,True
+Familiar,slow_tft,87,0,0,0,3,True,True
+Familiar,spiteful,87,0,0,0,3,True,True
+Familiar,soft_majority,87,0,0,0,3,True,True
+Familiar,hard_majority,87,0,0,0,3,False,True
+Familiar,periodic_cd,87,0,0,0,3,False,True
+Familiar,periodic_ccd,87,0,1,1,0,True,True
+Familiar,periodic_ddc,87,0,0,0,3,True,True
+Familiar,mistrust,87,0,1,1,0,True,True
+Familiar,gradual,87,0,0,0,3,True,True
+Familiar,prober,87,0,1,1,0,False,True
+Familiar,mem2,87,0,0,0,3,True,True
+Pavlov excluded,pavlov,87,0,0,0,3,True,True
+Held out memory,mem_1,87,1,1,1,1,True,True
+Held out memory,mem_2,87,1,1,1,1,True,True
+Held out memory,mem_3,87,1,1,1,1,True,True
+Held out memory,mem_4,87,1,1,1,1,True,True
+Held out memory,mem_5,87,1,1,1,1,False,True
+Held out memory,mem_6,87,1,1,1,1,False,True
+Held out memory,mem_7,87,1,1,1,1,False,True
+Held out memory,mem_8,87,1,1,1,1,False,True
+Held out memory,mem_9,87,1,1,1,1,True,True
+Held out memory,mem_10,87,0,0,0,3,False,True
+Midpoint switch,C to D,87,0,1,1,0,False,True
+Midpoint switch,D to C,87,1,0,0,5,True,True
+Familiar,always_cooperate,88,0,0,0,3,True,True
+Familiar,always_defect,88,1,1,1,1,False,True
+Familiar,tit_for_tat,88,0,0,0,3,True,True
+Familiar,tit_for_two_tats,88,0,0,0,3,True,True
+Familiar,hard_tft,88,0,0,0,3,True,True
+Familiar,slow_tft,88,0,0,0,3,True,True
+Familiar,spiteful,88,0,0,0,3,True,True
+Familiar,soft_majority,88,0,0,0,3,True,True
+Familiar,hard_majority,88,0,0,0,3,True,True
+Familiar,periodic_cd,88,0,1,1,0,True,True
+Familiar,periodic_ccd,88,0,0,0,3,False,True
+Familiar,periodic_ddc,88,1,1,1,1,False,True
+Familiar,mistrust,88,0,0,0,3,False,True
+Familiar,gradual,88,0,0,0,3,True,True
+Familiar,prober,88,0,0,0,3,False,True
+Familiar,mem2,88,0,0,0,3,True,True
+Pavlov excluded,pavlov,88,0,0,0,3,True,True
+Held out memory,mem_1,88,1,0,0,5,False,True
+Held out memory,mem_2,88,1,0,0,5,False,True
+Held out memory,mem_3,88,1,0,0,5,False,True
+Held out memory,mem_4,88,1,0,0,5,False,True
+Held out memory,mem_5,88,1,0,0,5,False,True
+Held out memory,mem_6,88,1,0,0,5,False,True
+Held out memory,mem_7,88,1,0,0,5,False,True
+Held out memory,mem_8,88,1,0,0,5,False,True
+Held out memory,mem_9,88,1,0,0,5,False,True
+Held out memory,mem_10,88,1,1,1,1,False,True
+Midpoint switch,C to D,88,0,1,1,0,False,True
+Midpoint switch,D to C,88,1,0,0,5,True,True
+Familiar,always_cooperate,89,0,0,0,3,True,True
+Familiar,always_defect,89,1,1,1,1,False,True
+Familiar,tit_for_tat,89,0,0,0,3,True,True
+Familiar,tit_for_two_tats,89,0,0,0,3,True,True
+Familiar,hard_tft,89,0,0,0,3,True,True
+Familiar,slow_tft,89,0,0,0,3,True,True
+Familiar,spiteful,89,0,0,0,3,True,True
+Familiar,soft_majority,89,0,0,0,3,True,True
+Familiar,hard_majority,89,1,0,0,5,False,True
+Familiar,periodic_cd,89,0,0,0,3,False,True
+Familiar,periodic_ccd,89,0,0,0,3,True,True
+Familiar,periodic_ddc,89,0,1,1,0,True,True
+Familiar,mistrust,89,1,0,0,5,False,True
+Familiar,gradual,89,0,0,0,3,True,True
+Familiar,prober,89,1,0,0,5,False,True
+Familiar,mem2,89,0,0,0,3,True,True
+Pavlov excluded,pavlov,89,0,0,0,3,True,True
+Held out memory,mem_1,89,1,1,1,1,True,True
+Held out memory,mem_2,89,1,1,1,1,True,True
+Held out memory,mem_3,89,1,1,1,1,True,True
+Held out memory,mem_4,89,1,1,1,1,True,True
+Held out memory,mem_5,89,1,1,1,1,True,True
+Held out memory,mem_6,89,1,1,1,1,True,True
+Held out memory,mem_7,89,1,1,1,1,True,True
+Held out memory,mem_8,89,1,1,1,1,True,True
+Held out memory,mem_9,89,1,1,1,1,True,True
+Held out memory,mem_10,89,1,1,1,1,False,True
+Midpoint switch,C to D,89,0,1,1,0,False,True
+Midpoint switch,D to C,89,1,0,0,5,True,True
+Familiar,always_cooperate,90,0,0,0,3,True,True
+Familiar,always_defect,90,1,1,1,1,False,True
+Familiar,tit_for_tat,90,0,0,0,3,True,True
+Familiar,tit_for_two_tats,90,0,0,0,3,True,True
+Familiar,hard_tft,90,0,0,0,3,True,True
+Familiar,slow_tft,90,0,0,0,3,True,True
+Familiar,spiteful,90,0,0,0,3,True,True
+Familiar,soft_majority,90,0,0,0,3,True,True
+Familiar,hard_majority,90,0,0,0,3,False,True
+Familiar,periodic_cd,90,0,1,1,0,True,True
+Familiar,periodic_ccd,90,0,1,1,0,True,True
+Familiar,periodic_ddc,90,1,0,0,5,True,True
+Familiar,mistrust,90,0,1,1,0,False,True
+Familiar,gradual,90,0,0,0,3,True,True
+Familiar,prober,90,0,1,1,0,False,True
+Familiar,mem2,90,0,0,0,3,True,True
+Pavlov excluded,pavlov,90,0,0,0,3,True,True
+Held out memory,mem_1,90,1,0,0,5,False,True
+Held out memory,mem_2,90,1,0,0,5,False,True
+Held out memory,mem_3,90,1,0,0,5,False,True
+Held out memory,mem_4,90,1,0,0,5,False,True
+Held out memory,mem_5,90,1,1,1,1,False,True
+Held out memory,mem_6,90,1,1,1,1,False,True
+Held out memory,mem_7,90,1,1,1,1,False,True
+Held out memory,mem_8,90,1,1,1,1,False,True
+Held out memory,mem_9,90,1,0,0,5,False,True
+Held out memory,mem_10,90,1,0,0,5,False,True
+Midpoint switch,C to D,90,0,1,1,0,False,True
+Midpoint switch,D to C,90,1,0,0,5,True,True
+Familiar,always_cooperate,91,0,0,0,3,True,True
+Familiar,always_defect,91,1,1,1,1,False,True
+Familiar,tit_for_tat,91,0,0,0,3,True,True
+Familiar,tit_for_two_tats,91,0,0,0,3,True,True
+Familiar,hard_tft,91,0,0,0,3,True,True
+Familiar,slow_tft,91,0,0,0,3,True,True
+Familiar,spiteful,91,0,0,0,3,True,True
+Familiar,soft_majority,91,0,0,0,3,True,True
+Familiar,hard_majority,91,0,0,0,3,True,True
+Familiar,periodic_cd,91,0,0,0,3,False,True
+Familiar,periodic_ccd,91,0,0,0,3,False,True
+Familiar,periodic_ddc,91,1,1,1,1,True,True
+Familiar,mistrust,91,1,0,0,5,True,True
+Familiar,gradual,91,0,0,0,3,True,True
+Familiar,prober,91,0,0,0,3,False,True
+Familiar,mem2,91,0,0,0,3,True,True
+Pavlov excluded,pavlov,91,0,0,0,3,True,True
+Held out memory,mem_1,91,1,1,1,1,True,True
+Held out memory,mem_2,91,1,1,1,1,True,True
+Held out memory,mem_3,91,1,1,1,1,True,True
+Held out memory,mem_4,91,1,1,1,1,True,True
+Held out memory,mem_5,91,1,0,0,5,False,True
+Held out memory,mem_6,91,1,0,0,5,False,True
+Held out memory,mem_7,91,1,0,0,5,False,True
+Held out memory,mem_8,91,1,0,0,5,False,True
+Held out memory,mem_9,91,1,1,1,1,True,True
+Held out memory,mem_10,91,1,0,1,5,True,False
+Midpoint switch,C to D,91,0,1,1,0,False,True
+Midpoint switch,D to C,91,1,0,0,5,True,True
+Familiar,always_cooperate,92,0,0,0,3,True,True
+Familiar,always_defect,92,1,1,1,1,False,True
+Familiar,tit_for_tat,92,0,0,0,3,True,True
+Familiar,tit_for_two_tats,92,0,0,0,3,True,True
+Familiar,hard_tft,92,0,0,0,3,True,True
+Familiar,slow_tft,92,0,0,0,3,True,True
+Familiar,spiteful,92,0,0,0,3,True,True
+Familiar,soft_majority,92,0,0,0,3,True,True
+Familiar,hard_majority,92,1,0,0,5,False,True
+Familiar,periodic_cd,92,0,1,1,0,True,True
+Familiar,periodic_ccd,92,0,0,0,3,True,True
+Familiar,periodic_ddc,92,1,1,1,1,False,True
+Familiar,mistrust,92,1,1,1,1,True,True
+Familiar,gradual,92,0,0,0,3,True,True
+Familiar,prober,92,1,0,0,5,False,True
+Familiar,mem2,92,0,0,0,3,True,True
+Pavlov excluded,pavlov,92,0,0,0,3,True,True
+Held out memory,mem_1,92,1,0,0,5,False,True
+Held out memory,mem_2,92,1,0,0,5,False,True
+Held out memory,mem_3,92,1,0,0,5,False,True
+Held out memory,mem_4,92,1,0,0,5,False,True
+Held out memory,mem_5,92,1,1,1,1,True,True
+Held out memory,mem_6,92,1,1,1,1,True,True
+Held out memory,mem_7,92,1,1,1,1,True,True
+Held out memory,mem_8,92,1,1,1,1,True,True
+Held out memory,mem_9,92,1,0,0,5,False,True
+Held out memory,mem_10,92,1,0,0,5,True,True
+Midpoint switch,C to D,92,0,1,1,0,False,True
+Midpoint switch,D to C,92,1,0,0,5,True,True
+Familiar,always_cooperate,93,0,0,0,3,True,True
+Familiar,always_defect,93,1,1,1,1,False,True
+Familiar,tit_for_tat,93,0,0,0,3,True,True
+Familiar,tit_for_two_tats,93,0,0,0,3,True,True
+Familiar,hard_tft,93,0,0,0,3,True,True
+Familiar,slow_tft,93,0,0,0,3,True,True
+Familiar,spiteful,93,0,0,0,3,True,True
+Familiar,soft_majority,93,0,0,0,3,True,True
+Familiar,hard_majority,93,0,0,0,3,False,True
+Familiar,periodic_cd,93,0,0,0,3,False,True
+Familiar,periodic_ccd,93,0,1,1,0,True,True
+Familiar,periodic_ddc,93,0,0,0,3,True,True
+Familiar,mistrust,93,0,1,1,0,True,True
+Familiar,gradual,93,0,0,0,3,True,True
+Familiar,prober,93,0,1,1,0,False,True
+Familiar,mem2,93,0,0,0,3,True,True
+Pavlov excluded,pavlov,93,0,0,0,3,True,True
+Held out memory,mem_1,93,1,1,1,1,True,True
+Held out memory,mem_2,93,1,1,1,1,True,True
+Held out memory,mem_3,93,1,1,1,1,True,True
+Held out memory,mem_4,93,1,1,1,1,True,True
+Held out memory,mem_5,93,1,1,1,1,False,True
+Held out memory,mem_6,93,1,1,1,1,False,True
+Held out memory,mem_7,93,1,1,1,1,False,True
+Held out memory,mem_8,93,1,1,1,1,False,True
+Held out memory,mem_9,93,1,1,1,1,True,True
+Held out memory,mem_10,93,0,0,0,3,False,True
+Midpoint switch,C to D,93,0,1,1,0,False,True
+Midpoint switch,D to C,93,1,0,0,5,True,True
+Familiar,always_cooperate,94,0,0,0,3,True,True
+Familiar,always_defect,94,1,1,1,1,False,True
+Familiar,tit_for_tat,94,0,0,0,3,True,True
+Familiar,tit_for_two_tats,94,0,0,0,3,True,True
+Familiar,hard_tft,94,0,0,0,3,True,True
+Familiar,slow_tft,94,0,0,0,3,True,True
+Familiar,spiteful,94,0,0,0,3,True,True
+Familiar,soft_majority,94,0,0,0,3,True,True
+Familiar,hard_majority,94,0,0,0,3,True,True
+Familiar,periodic_cd,94,0,1,1,0,True,True
+Familiar,periodic_ccd,94,0,0,0,3,False,True
+Familiar,periodic_ddc,94,1,1,1,1,False,True
+Familiar,mistrust,94,0,0,0,3,False,True
+Familiar,gradual,94,0,0,0,3,True,True
+Familiar,prober,94,0,0,0,3,False,True
+Familiar,mem2,94,0,0,0,3,True,True
+Pavlov excluded,pavlov,94,0,0,0,3,True,True
+Held out memory,mem_1,94,1,0,0,5,False,True
+Held out memory,mem_2,94,1,0,0,5,False,True
+Held out memory,mem_3,94,1,0,0,5,False,True
+Held out memory,mem_4,94,1,0,0,5,False,True
+Held out memory,mem_5,94,1,0,0,5,False,True
+Held out memory,mem_6,94,1,0,0,5,False,True
+Held out memory,mem_7,94,1,0,0,5,False,True
+Held out memory,mem_8,94,1,0,0,5,False,True
+Held out memory,mem_9,94,1,0,0,5,False,True
+Held out memory,mem_10,94,1,1,1,1,False,True
+Midpoint switch,C to D,94,0,1,1,0,False,True
+Midpoint switch,D to C,94,1,0,0,5,True,True
+Familiar,always_cooperate,95,0,0,0,3,True,True
+Familiar,always_defect,95,1,1,1,1,False,True
+Familiar,tit_for_tat,95,0,0,0,3,True,True
+Familiar,tit_for_two_tats,95,0,0,0,3,True,True
+Familiar,hard_tft,95,0,0,0,3,True,True
+Familiar,slow_tft,95,0,0,0,3,True,True
+Familiar,spiteful,95,0,0,0,3,True,True
+Familiar,soft_majority,95,0,0,0,3,True,True
+Familiar,hard_majority,95,1,0,0,5,False,True
+Familiar,periodic_cd,95,0,0,0,3,False,True
+Familiar,periodic_ccd,95,0,0,0,3,True,True
+Familiar,periodic_ddc,95,0,1,1,0,True,True
+Familiar,mistrust,95,1,0,0,5,False,True
+Familiar,gradual,95,0,0,0,3,True,True
+Familiar,prober,95,1,0,0,5,False,True
+Familiar,mem2,95,0,0,0,3,True,True
+Pavlov excluded,pavlov,95,0,0,0,3,True,True
+Held out memory,mem_1,95,1,1,1,1,True,True
+Held out memory,mem_2,95,1,1,1,1,True,True
+Held out memory,mem_3,95,1,1,1,1,True,True
+Held out memory,mem_4,95,1,1,1,1,True,True
+Held out memory,mem_5,95,1,1,1,1,True,True
+Held out memory,mem_6,95,1,1,1,1,True,True
+Held out memory,mem_7,95,1,1,1,1,True,True
+Held out memory,mem_8,95,1,1,1,1,True,True
+Held out memory,mem_9,95,1,1,1,1,True,True
+Held out memory,mem_10,95,1,1,1,1,False,True
+Midpoint switch,C to D,95,0,1,1,0,False,True
+Midpoint switch,D to C,95,1,0,0,5,True,True
+Familiar,always_cooperate,96,0,0,0,3,True,True
+Familiar,always_defect,96,1,1,1,1,False,True
+Familiar,tit_for_tat,96,0,0,0,3,True,True
+Familiar,tit_for_two_tats,96,0,0,0,3,True,True
+Familiar,hard_tft,96,0,0,0,3,True,True
+Familiar,slow_tft,96,0,0,0,3,True,True
+Familiar,spiteful,96,0,0,0,3,True,True
+Familiar,soft_majority,96,0,0,0,3,True,True
+Familiar,hard_majority,96,0,0,0,3,False,True
+Familiar,periodic_cd,96,0,1,1,0,True,True
+Familiar,periodic_ccd,96,0,1,1,0,True,True
+Familiar,periodic_ddc,96,1,0,0,5,True,True
+Familiar,mistrust,96,0,1,1,0,False,True
+Familiar,gradual,96,0,0,0,3,True,True
+Familiar,prober,96,0,1,1,0,False,True
+Familiar,mem2,96,0,0,0,3,True,True
+Pavlov excluded,pavlov,96,0,0,0,3,True,True
+Held out memory,mem_1,96,1,0,0,5,False,True
+Held out memory,mem_2,96,1,0,0,5,False,True
+Held out memory,mem_3,96,1,0,0,5,False,True
+Held out memory,mem_4,96,1,0,0,5,False,True
+Held out memory,mem_5,96,1,1,1,1,False,True
+Held out memory,mem_6,96,1,1,1,1,False,True
+Held out memory,mem_7,96,1,1,1,1,False,True
+Held out memory,mem_8,96,1,1,1,1,False,True
+Held out memory,mem_9,96,1,0,0,5,False,True
+Held out memory,mem_10,96,1,0,0,5,False,True
+Midpoint switch,C to D,96,0,1,1,0,False,True
+Midpoint switch,D to C,96,1,0,0,5,True,True
+Familiar,always_cooperate,97,0,0,0,3,True,True
+Familiar,always_defect,97,1,1,1,1,False,True
+Familiar,tit_for_tat,97,0,0,0,3,True,True
+Familiar,tit_for_two_tats,97,0,0,0,3,True,True
+Familiar,hard_tft,97,0,0,0,3,True,True
+Familiar,slow_tft,97,0,0,0,3,True,True
+Familiar,spiteful,97,0,0,0,3,True,True
+Familiar,soft_majority,97,0,0,0,3,True,True
+Familiar,hard_majority,97,0,0,0,3,True,True
+Familiar,periodic_cd,97,0,0,0,3,False,True
+Familiar,periodic_ccd,97,0,0,0,3,False,True
+Familiar,periodic_ddc,97,1,1,1,1,True,True
+Familiar,mistrust,97,1,0,0,5,True,True
+Familiar,gradual,97,0,0,0,3,True,True
+Familiar,prober,97,0,0,0,3,False,True
+Familiar,mem2,97,0,0,0,3,True,True
+Pavlov excluded,pavlov,97,0,0,0,3,True,True
+Held out memory,mem_1,97,1,1,1,1,True,True
+Held out memory,mem_2,97,1,1,1,1,True,True
+Held out memory,mem_3,97,1,1,1,1,True,True
+Held out memory,mem_4,97,1,1,1,1,True,True
+Held out memory,mem_5,97,1,0,0,5,False,True
+Held out memory,mem_6,97,1,0,0,5,False,True
+Held out memory,mem_7,97,1,0,0,5,False,True
+Held out memory,mem_8,97,1,0,0,5,False,True
+Held out memory,mem_9,97,1,1,1,1,True,True
+Held out memory,mem_10,97,1,0,0,5,True,True
+Midpoint switch,C to D,97,0,1,1,0,False,True
+Midpoint switch,D to C,97,1,0,0,5,True,True
+Familiar,always_cooperate,98,0,0,0,3,True,True
+Familiar,always_defect,98,1,1,1,1,False,True
+Familiar,tit_for_tat,98,0,0,0,3,True,True
+Familiar,tit_for_two_tats,98,0,0,0,3,True,True
+Familiar,hard_tft,98,0,0,0,3,True,True
+Familiar,slow_tft,98,0,0,0,3,True,True
+Familiar,spiteful,98,0,0,0,3,True,True
+Familiar,soft_majority,98,0,0,0,3,True,True
+Familiar,hard_majority,98,1,0,0,5,False,True
+Familiar,periodic_cd,98,0,1,1,0,True,True
+Familiar,periodic_ccd,98,0,0,0,3,True,True
+Familiar,periodic_ddc,98,1,1,1,1,False,True
+Familiar,mistrust,98,1,1,1,1,True,True
+Familiar,gradual,98,0,0,0,3,True,True
+Familiar,prober,98,1,0,0,5,False,True
+Familiar,mem2,98,0,0,0,3,True,True
+Pavlov excluded,pavlov,98,0,0,0,3,True,True
+Held out memory,mem_1,98,1,0,0,5,False,True
+Held out memory,mem_2,98,1,0,0,5,False,True
+Held out memory,mem_3,98,1,0,0,5,False,True
+Held out memory,mem_4,98,1,0,0,5,False,True
+Held out memory,mem_5,98,1,1,1,1,True,True
+Held out memory,mem_6,98,1,1,1,1,True,True
+Held out memory,mem_7,98,1,1,1,1,True,True
+Held out memory,mem_8,98,1,1,1,1,True,True
+Held out memory,mem_9,98,1,0,0,5,False,True
+Held out memory,mem_10,98,1,0,1,5,True,False
+Midpoint switch,C to D,98,0,1,1,0,False,True
+Midpoint switch,D to C,98,1,0,0,5,True,True
+Familiar,always_cooperate,99,0,0,0,3,True,True
+Familiar,always_defect,99,1,1,1,1,False,True
+Familiar,tit_for_tat,99,0,0,0,3,True,True
+Familiar,tit_for_two_tats,99,0,0,0,3,True,True
+Familiar,hard_tft,99,0,0,0,3,True,True
+Familiar,slow_tft,99,0,0,0,3,True,True
+Familiar,spiteful,99,0,0,0,3,True,True
+Familiar,soft_majority,99,0,0,0,3,True,True
+Familiar,hard_majority,99,0,0,0,3,False,True
+Familiar,periodic_cd,99,0,0,0,3,False,True
+Familiar,periodic_ccd,99,0,1,1,0,True,True
+Familiar,periodic_ddc,99,0,0,0,3,True,True
+Familiar,mistrust,99,0,1,1,0,True,True
+Familiar,gradual,99,0,0,0,3,True,True
+Familiar,prober,99,0,1,1,0,False,True
+Familiar,mem2,99,0,0,0,3,True,True
+Pavlov excluded,pavlov,99,0,0,0,3,True,True
+Held out memory,mem_1,99,1,1,1,1,True,True
+Held out memory,mem_2,99,1,1,1,1,True,True
+Held out memory,mem_3,99,1,1,1,1,True,True
+Held out memory,mem_4,99,1,1,1,1,True,True
+Held out memory,mem_5,99,1,1,1,1,False,True
+Held out memory,mem_6,99,1,1,1,1,False,True
+Held out memory,mem_7,99,1,1,1,1,False,True
+Held out memory,mem_8,99,1,1,1,1,False,True
+Held out memory,mem_9,99,1,1,1,1,True,True
+Held out memory,mem_10,99,0,0,0,3,False,True
+Midpoint switch,C to D,99,0,1,1,0,False,True
+Midpoint switch,D to C,99,1,0,0,5,True,True
+Familiar,always_cooperate,100,0,0,0,3,True,True
+Familiar,always_defect,100,1,1,1,1,False,True
+Familiar,tit_for_tat,100,0,0,0,3,True,True
+Familiar,tit_for_two_tats,100,0,0,0,3,True,True
+Familiar,hard_tft,100,0,0,0,3,True,True
+Familiar,slow_tft,100,0,0,0,3,True,True
+Familiar,spiteful,100,0,0,0,3,True,True
+Familiar,soft_majority,100,0,0,0,3,True,True
+Familiar,hard_majority,100,0,0,0,3,True,True
+Familiar,periodic_cd,100,0,1,1,0,True,True
+Familiar,periodic_ccd,100,0,0,0,3,False,True
+Familiar,periodic_ddc,100,1,1,1,1,False,True
+Familiar,mistrust,100,0,0,0,3,False,True
+Familiar,gradual,100,0,0,0,3,True,True
+Familiar,prober,100,0,0,0,3,False,True
+Familiar,mem2,100,0,0,0,3,True,True
+Pavlov excluded,pavlov,100,0,0,0,3,True,True
+Held out memory,mem_1,100,1,0,0,5,False,True
+Held out memory,mem_2,100,1,0,0,5,False,True
+Held out memory,mem_3,100,1,0,0,5,False,True
+Held out memory,mem_4,100,1,0,0,5,False,True
+Held out memory,mem_5,100,1,0,0,5,False,True
+Held out memory,mem_6,100,1,0,0,5,False,True
+Held out memory,mem_7,100,1,0,0,5,False,True
+Held out memory,mem_8,100,1,0,0,5,False,True
+Held out memory,mem_9,100,1,0,0,5,False,True
+Held out memory,mem_10,100,1,1,1,1,False,True
+Midpoint switch,C to D,100,0,1,1,0,False,True
+Midpoint switch,D to C,100,1,0,0,5,True,True

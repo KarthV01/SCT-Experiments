@@ -1,0 +1,5 @@
+device,cpu_threads,scenario,method,env_plus_replay_ms,exploratory_inference_ms,update_ms,estimated_minutes
+cpu,1,simple_tag,MATD3,0.2838,1.0328,26.7996,13.23
+cpu,1,simple_tag,MADDPG,0.2646,0.7955,27.8995,13.26
+cpu,1,simple_world,MATD3,0.2492,0.8866,28.9741,13.83
+cpu,1,simple_world,MADDPG,0.2713,0.8701,27.8,13.36
