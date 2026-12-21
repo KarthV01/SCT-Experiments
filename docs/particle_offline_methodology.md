@@ -17,6 +17,8 @@ python -m training.run_particle_offline fit --device cpu --threads 1 --qualities
 python -m training.run_particle_offline evaluate --device cuda --qualities medium random --wait-hours 6
 ```
 
+The recorded CUDA fits continued with separate Tag and World workers after the Tag medium SCT checkpoint. To run the same scenario split, add `--scenarios simple_tag` to one CUDA fit and `--scenarios simple_world` to a second. A timed spot check during another fit measured 0.273 seconds per World SCT update across 24 updates. The scenario split leaves the data, model initialization and optimizer budgets unchanged.
+
 Fit workers write each model's optimizer checkpoint, learning curve, and training summary in `research/seed-2025/<scenario>/offline/<quality>`. The evaluator records raw and normalized returns by seed, and its `--wait-hours` option lets it start before the fit workers finish. Restart the same fit command on the same device to use the periodic optimizer checkpoint.
 
 The research profile trains a fresh model and optimizer for each environment, dataset quality, and algorithm. Models only sample the respective frozen MATD3 trajectories. Predator observations are inputs. Logged prey actions supervise the two belief heads. MADDPG, Random, Still, and Blend produce no training records. The same scenario-level MATD3 prey is used in the final benchmark across dataset qualities. It comes from the selected high-performing checkpoint and also generated the expert-candidate dataset. The random and medium datasets use their corresponding MATD3 checkpoints. This keeps opponent identity fixed when comparing collection quality. [SCT paper, sections 3–5](https://arxiv.org/html/2310.04579v2)

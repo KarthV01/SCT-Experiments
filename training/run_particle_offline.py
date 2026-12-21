@@ -34,8 +34,11 @@ def _fit(run, scenario, quality, methods, wait_hours):
                 f"{scenario} {quality} dataset ({shard_count} shards)", wait_hours)
     dataset = ParticleDataset(dataset_path, scenario, run.profile.transitions)
     for method in methods:
-        record = fit_particle_dataset(run, scenario, quality, dataset, methods=(method,))
         path = root / "offline" / quality / f"{method}-training-summary.csv"
+        if path.is_file() and path.with_name(f"{method}.pt").is_file():
+            print(f"Reusing completed {scenario} {quality} {method}", flush=True)
+            continue
+        record = fit_particle_dataset(run, scenario, quality, dataset, methods=(method,))
         atomic_write(path, lambda temporary: record.to_csv(temporary, index=False))
 
 
@@ -71,7 +74,6 @@ def main():
     run = make_run(Path(__file__).resolve().parents[1], "research", opts.seed, opts.device)
     print(f"Research {opts.stage}: PyTorch {torch.__version__}, {run.device}, "
           f"{torch.get_num_threads()} CPU threads, seed {run.seed}", flush=True)
-    completed = []
     for quality in opts.qualities:
         for scenario in opts.scenarios:
             if opts.stage == "fit":
@@ -79,7 +81,10 @@ def main():
             else:
                 _evaluate(run, scenario, quality, opts.wait_hours)
         if opts.stage == "evaluate":
-            completed.append(quality)
+            completed = [name for name in QUALITY_ORDER if all(
+                (run.path / scenario / "evaluation" / name / "summary.csv").is_file()
+                for scenario in opts.scenarios
+            )]
             read_ablation(run, qualities=completed, scenarios=opts.scenarios)
 
 
