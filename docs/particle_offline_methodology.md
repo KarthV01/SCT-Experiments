@@ -1,5 +1,24 @@
 # Particle offline methodology
 
+## Research fit and evaluation commands
+
+The offline worker accepts a scenario, quality and method subset. Set `SCT_ARTIFACT_ROOT` to the directory containing `research/seed-2025` when running in a separate worktree. The expert run used CUDA for all six methods. For a fresh expert run with the same setup, run these commands in order.
+
+```powershell
+python -m training.run_particle_offline fit --device cuda --qualities expert
+python -m training.run_particle_offline evaluate --device cuda --qualities expert
+```
+
+On the RTX 4070 laptop, the timed baseline updates favored single-thread CPU execution for OMAR. MA-BCQ had similar timings on both devices. The medium and random fits use the same PyTorch build and update counts, with both baselines on the CPU so their fits can overlap transformer work. Start each command in a separate shell against the same artifact directory. One evaluation worker writes the shared reports after each dataset's fits finish.
+
+```powershell
+python -m training.run_particle_offline fit --device cuda --qualities medium random --methods SCT MADT RMADT BC
+python -m training.run_particle_offline fit --device cpu --threads 1 --qualities medium random --methods MA-BCQ OMAR
+python -m training.run_particle_offline evaluate --device cuda --qualities medium random --wait-hours 6
+```
+
+Fit workers write each model's optimizer checkpoint, learning curve, and training summary in `research/seed-2025/<scenario>/offline/<quality>`. The evaluator records raw and normalized returns by seed, and its `--wait-hours` option lets it start before the fit workers finish. Restart the same fit command on the same device to use the periodic optimizer checkpoint.
+
 The research profile trains a fresh model and optimizer for each environment, dataset quality, and algorithm. Models only sample the respective frozen MATD3 trajectories. Predator observations are inputs. Logged prey actions supervise the two belief heads. MADDPG, Random, Still, and Blend produce no training records. The same scenario-level MATD3 prey is used in the final benchmark across dataset qualities. It comes from the selected high-performing checkpoint and also generated the expert-candidate dataset. The random and medium datasets use their corresponding MATD3 checkpoints. This keeps opponent identity fixed when comparing collection quality. [SCT paper, sections 3–5](https://arxiv.org/html/2310.04579v2)
 
 ## Transformer implementation
