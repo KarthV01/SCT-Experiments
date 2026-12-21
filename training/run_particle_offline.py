@@ -34,8 +34,11 @@ def _fit(run, scenario, quality, methods, wait_hours):
                 f"{scenario} {quality} dataset ({shard_count} shards)", wait_hours)
     dataset = ParticleDataset(dataset_path, scenario, run.profile.transitions)
     for method in methods:
-        record = fit_particle_dataset(run, scenario, quality, dataset, methods=(method,))
         path = root / "offline" / quality / f"{method}-training-summary.csv"
+        if path.is_file() and path.with_name(f"{method}.pt").is_file():
+            print(f"Reusing completed {scenario} {quality} {method}", flush=True)
+            continue
+        record = fit_particle_dataset(run, scenario, quality, dataset, methods=(method,))
         atomic_write(path, lambda temporary: record.to_csv(temporary, index=False))
 
 
