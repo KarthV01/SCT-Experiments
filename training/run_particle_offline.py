@@ -74,7 +74,6 @@ def main():
     run = make_run(Path(__file__).resolve().parents[1], "research", opts.seed, opts.device)
     print(f"Research {opts.stage}: PyTorch {torch.__version__}, {run.device}, "
           f"{torch.get_num_threads()} CPU threads, seed {run.seed}", flush=True)
-    completed = []
     for quality in opts.qualities:
         for scenario in opts.scenarios:
             if opts.stage == "fit":
@@ -82,7 +81,10 @@ def main():
             else:
                 _evaluate(run, scenario, quality, opts.wait_hours)
         if opts.stage == "evaluate":
-            completed.append(quality)
+            completed = [name for name in QUALITY_ORDER if all(
+                (run.path / scenario / "evaluation" / name / "summary.csv").is_file()
+                for scenario in opts.scenarios
+            )]
             read_ablation(run, qualities=completed, scenarios=opts.scenarios)
 
 
