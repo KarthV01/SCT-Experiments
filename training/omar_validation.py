@@ -59,10 +59,11 @@ def reproduce(base, scenario):
         pd.read_csv(original / "evaluation" / "expert" / "OMAR" / f"{opponent}.csv").assign(opponent=opponent)
         for opponent in OPPONENTS
     ], ignore_index=True)
-    paired = early[["opponent", "seed", "raw_return", "normalized_return"]].merge(
-        reference[["opponent", "seed", "raw_return"]], on=["opponent", "seed"], how="outer", validate="one_to_one",
-        suffixes=("_selected", "_fixed"), indicator=True,
-    )
+    selected = early[["opponent", "seed", "raw_return", "normalized_return"]].rename(columns={
+        "raw_return": "raw_return_selected", "normalized_return": "normalized_return_selected",
+    })
+    fixed = reference[["opponent", "seed", "raw_return"]].rename(columns={"raw_return": "raw_return_fixed"})
+    paired = selected.merge(fixed, on=["opponent", "seed"], how="outer", validate="one_to_one", indicator=True)
     if len(paired) != len(OPPONENTS) * base.profile.evaluation_runs or not paired["_merge"].eq("both").all():
         raise ValueError(f"The frozen evaluations do not share the expected seeds for {scenario}.")
     paired = paired.drop(columns="_merge")
