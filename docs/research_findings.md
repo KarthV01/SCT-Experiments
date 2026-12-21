@@ -24,9 +24,13 @@ In the added switches, sustained forecast recovery took 6–14 rounds for cooper
 
 SCT had the highest mean raw return in five of the ten expert comparisons across the two environments and five core opponents. The paper reports first place in all ten. In our runs, MA-BCQ led against Random and Still in both environments, and MADT led against MATD3 in Simple Tag. SCT led against MADDPG and Blend in both environments, and against MATD3 in Simple World. Each mean uses 100 matched episodes from one independently fitted policy per method, environment and quality. [Li et al., Table 2](https://arxiv.org/html/2310.04579v2#S5).
 
+Against the 50% Blend prey, the paired SCT gain over RMADT was 6.84 raw points in Tag and 3.76 in World. The gains over MADT were smaller at 2.37 and 2.03 points. Against Still, SCT trailed MADT by 8.08 and 9.19 points. These are comparisons of individual fitted models under paired initial states and prey draws.
+
 Expert SCT predicted the selected MATD3 prey’s move accurately in roughly nine out of ten steps. Both SCT and RMADT achieved zero accuracy on Still and below 0.8% on Random. SCT’s mean squared error against Still was 0.446 in Tag and 0.490 in World, confirming nonzero forecasts beyond the choice of zero-action threshold. About 79% of Tag collection episodes and 84% of World episodes held the same saturated prey action corner in at least 23 of 25 steps. Prey direction varied across initial states. This persistence helps explain why high MATD3 prediction accuracy did not translate to the other opponents. [Li et al., Table 3](https://arxiv.org/html/2310.04579v2#S5).
 
 Expert SCT's validation return improved from −117.74 to −110.93 in Tag and −123.72 to −100.41 in World as imitation loss decreased. OMAR's validation return deteriorated from an early peak in both environments, reaching −207.95 in Tag and −221.71 in World at the final checkpoint. The fixed budgets provide an equal protocol across the runs, while the validation curves show that several policies had yet to stabilize. The paired normalization gap was positive in both environments, about 83 points, and both anchor returns were negative. Read the raw rewards alongside the normalized results.
+
+In a separate OMAR follow-up, selection used the original validation curves and chose 1,250 updates in Tag and 1,750 in World. Those checkpoints reproduced the original training and validation metrics up to the selected update. On the same frozen 100-seed test, mean raw returns improved by 36–40 points across the five Tag opponents and 41–53 points in World. They still trailed the leading expert policy in every condition. The main benchmark keeps the 10,000-update comparisons. [Supplementary OMAR results](omar_validation.md).
 
 ## Completion status
 

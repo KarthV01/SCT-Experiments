@@ -32,6 +32,10 @@
   "online_torch": "2.16.0+cpu",
   "cuda_torch": "2.11.0+cu128",
   "cuda_device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "offline_training_devices": {
+    "expert": "CUDA for all six methods",
+    "medium_and_random": "CPU for MA-BCQ and OMAR, CUDA for SCT, MADT, RMADT, and BC"
+  },
   "binary_artifacts": [
     {
       "path": "ipd-datasets/paper-list.npz",
@@ -194,9 +198,24 @@
       "sha256": "b98ae5ba183530319491ff7eecb0c043a6276b68aca939c90cb7fd994d4bd48b"
     },
     {
+      "path": "seed-2025/simple_tag/offline/medium/BC.pt",
+      "bytes": 1901565,
+      "sha256": "d1d8ceb0bb30b4a9b6105e07b60b01ccfad6861ddafee3de9e4d86e2a75e1f43"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/medium/MA-BCQ.pt",
+      "bytes": 6092965,
+      "sha256": "b2ca02a43edd3659ae27e2c5f05af9845173ed6d26cc0dc8683517da0f50d284"
+    },
+    {
       "path": "seed-2025/simple_tag/offline/medium/MADT.pt",
       "bytes": 7397451,
       "sha256": "85f5c891520335030d4aa7a93e3e7215a4818b56054c28dfcca1f0c4527efe84"
+    },
+    {
+      "path": "seed-2025/simple_tag/offline/medium/RMADT.pt",
+      "bytes": 7409603,
+      "sha256": "e8761726a62759e35600700dca9fb18ee373bf62b260fa39ddcd3904140d8d1a"
     },
     {
       "path": "seed-2025/simple_tag/offline/medium/SCT.pt",
@@ -232,6 +251,26 @@
       "path": "seed-2025/simple_world/offline/expert/SCT.pt",
       "bytes": 7456267,
       "sha256": "145e4d7063a6b7960b9b3bc0169094280cf23ee7d33fd73d575a09eca64e5447"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/medium/BC.pt",
+      "bytes": 2085885,
+      "sha256": "2c06c60f494ea2a8d0dade9d1c726b2c6d6bc201de1bd42334f436f8e24b4ef6"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/medium/MADT.pt",
+      "bytes": 7406667,
+      "sha256": "6c4808b20bc838c857720bbe7629dd2e2f3b7ba0198bc73bd461eea04716b5e4"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/medium/RMADT.pt",
+      "bytes": 7418819,
+      "sha256": "0e3b2abee95c5d8a43de9b9b6c77ac638ee7b43ff315db2bb4c8293f6f8caa71"
+    },
+    {
+      "path": "seed-2025/simple_world/offline/medium/SCT.pt",
+      "bytes": 7456267,
+      "sha256": "457e3e9043833948f26d3da019e8a675fd5820b2ea27e9c09d50764c64756ece"
     },
     {
       "path": "seed-2025/simple_tag/datasets/expert/episodes-000000.npz",
@@ -472,6 +511,16 @@
       "path": "seed-2025/simple_world/datasets/random/episodes-003500.npz",
       "bytes": 3436810,
       "sha256": "32140719263cde6b89751302aae87655f8d9dad40e33badc736915be5332aae7"
+    },
+    {
+      "path": "seed-2025/supplemental/omar-validation/simple_tag/offline/expert/OMAR.pt",
+      "bytes": 2840011,
+      "sha256": "f19fbe523a260cb5886bbcd0a8f7863aece98656441bd0eea7f56413fdceb8d5"
+    },
+    {
+      "path": "seed-2025/supplemental/omar-validation/simple_world/offline/expert/OMAR.pt",
+      "bytes": 2876939,
+      "sha256": "c02c3ca18cc3976e1e6ea32e474b3657169ea87a5184ce3c874dbae3b6002174"
     }
   ]
 }

@@ -1,0 +1,2 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_world,medium,MADT,1000,0.020765976905822756,1003126,cuda
