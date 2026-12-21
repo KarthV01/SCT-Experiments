@@ -175,7 +175,7 @@ def _play_matches(model, groups):
 def evaluate_ipd(model, held_out, path):
     trace = _play_matches(model, (("Familiar", FAMILIAR), ("Held out", held_out)))
     summary = summarize_ipd(trace)
-    summary["normalized_payoff"] = 100 * summary.cumulative_payoff / (ROUNDS * PAYOFF.max())
+    summary["normalized_payoff"] = 100.0 * summary.cumulative_payoff / (ROUNDS * PAYOFF.max())
     atomic_write(path / "action_trace.csv", lambda file: trace.to_csv(file, index=False))
     atomic_write(path / "scores.csv", lambda file: summary.to_csv(file, index=False))
     return summary, trace

@@ -138,7 +138,7 @@ def _evaluate(model, strategies, held_out, path):
     )
     trace = play_matches_batched(model, groups)
     scores = summarize_ipd(trace)
-    scores["payoff_pct_theoretical_max"] = 100 * scores.cumulative_payoff / (ROUNDS * PAYOFF.max())
+    scores["payoff_pct_theoretical_max"] = 100.0 * scores.cumulative_payoff / (ROUNDS * PAYOFF.max())
     moves = trace.assign(
         cooperation=trace.sct.eq(C),
         mutual_cooperation=trace.sct.eq(C) & trace.actual.eq(C),
@@ -191,6 +191,10 @@ def _completed(path, updates):
     if not all((path / name).is_file() for name in required):
         return False
     if pd.read_csv(path / "training.csv")["update"].iat[-1] != updates:
+        return False
+    scores = pd.read_csv(path / "scores.csv")
+    expected = 100.0 * scores.cumulative_payoff / (ROUNDS * PAYOFF.max())
+    if not np.allclose(scores.payoff_pct_theoretical_max, expected):
         return False
     state = torch.load(path / "sct.pt", map_location="cpu", weights_only=True)
     return state["step"] == updates
