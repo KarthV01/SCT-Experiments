@@ -1,0 +1,2 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_world,medium,OMAR,10000,69.7564296875,1003130,cpu

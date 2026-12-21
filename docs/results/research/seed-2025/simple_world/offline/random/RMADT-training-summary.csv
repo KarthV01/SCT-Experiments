@@ -1,0 +1,2 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_world,random,RMADT,10000,0.00022874535620212555,1003027,cuda

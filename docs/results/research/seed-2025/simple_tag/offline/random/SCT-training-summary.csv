@@ -1,0 +1,2 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_tag,random,SCT,10000,0.00038174715638160703,1002025,cuda

@@ -32,6 +32,22 @@ Expert SCT's validation return improved from −117.74 to −110.93 in Tag and �
 
 In a separate OMAR follow-up, selection used the original validation curves and chose 1,250 updates in Tag and 1,750 in World. Those checkpoints reproduced the original training and validation metrics up to the selected update. On the same frozen 100-seed test, mean raw returns improved by 36–40 points across the five Tag opponents and 41–53 points in World. They still trailed the leading expert policy in every condition. The main benchmark keeps the 10,000-update comparisons. [Supplementary OMAR results](omar_validation.md).
 
+## Full particle benchmark
+
+| Environment | Dataset | Best mean by opponent, in order | SCT first | Paper SCT first | SCT MATD3 accuracy | SCT Blend raw mean |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Simple Tag | Expert | MADT, SCT, MA-BCQ, MA-BCQ, SCT | 2/5 | 5/5 | 89.1% | -76.13 |
+| Simple Tag | Medium | MADT, MADT, MA-BCQ, MA-BCQ, MADT | 0/5 | 5/5 | 28.9% | -88.72 |
+| Simple Tag | Random | RMADT, SCT, MA-BCQ, MADT, RMADT | 1/5 | 0/5 | 0.0% | -150.76 |
+| Simple World | Expert | SCT, SCT, MA-BCQ, MA-BCQ, SCT | 3/5 | 5/5 | 95.1% | -69.39 |
+| Simple World | Medium | MADT, MADT, MA-BCQ, MA-BCQ, MA-BCQ | 0/5 | 4/5 | 88.3% | -80.17 |
+| Simple World | Random | OMAR, OMAR, OMAR, SCT, OMAR | 1/5 | 2/5 | 0.0% | -146.32 |
+
+The opponent order is MATD3, MADDPG, Random, Still, and Blend. Ranks use mean raw return locally and the reported normalized mean in the paper. The MATD3 opponent is the same late-stage prey for every dataset. A medium or random dataset therefore sees a different policy instance from that test opponent. [Li et al., Table 2](https://arxiv.org/html/2310.04579v2#S5).
+
+SCT led 7 of 30 core comparisons in this run. The table gives 21 first-place cells for SCT in the published figures. The comparison covers a single fitted particle model per method, environment, and quality. Initial-state and prey-draw variability is measured across 100 matched seeds. Across-training variance is measured for IPD only.
+
+
 ## Completion status
 
-All four particle online fits reached 100,000 live steps and all six 100,000-transition datasets are saved. MATD3 stages were selected at 0, 15,000 and 95,000 steps in Tag, and at 0, 15,000 and 100,000 in World. On 64 additional matched starts against the same frozen expert prey, the expert-versus-medium raw return gap was 14.27 in Tag (95% paired bootstrap interval 10.72–18.36) and 12.67 in World (7.38–18.99). Both expert datasets had fewer than one catch per episode on average and over 77% of joint action coordinates at magnitude above 0.99. Both expert offline grids and their blend and belief ablations have finished. The medium and random offline grids are in progress.
+All four particle online fits reached 100,000 live steps and all six 100,000-transition datasets are saved. MATD3 stages were selected at 0, 15,000 and 95,000 steps in Tag, and at 0, 15,000 and 100,000 in World. On 64 additional matched starts against the same frozen expert prey, the expert-versus-medium raw return gap was 14.27 in Tag (95% paired bootstrap interval 10.72–18.36) and 12.67 in World (7.38–18.99). Both expert datasets had fewer than one catch per episode on average and over 77% of joint action coordinates at magnitude above 0.99. All 36 fixed-budget offline fits and 21,600 frozen particle evaluation episodes are complete, including the blend sweep and belief ablation. The six IPD fits, data audits, and the 1,000-episode OMAR follow-up are complete. Every research notebook has saved executed outputs.

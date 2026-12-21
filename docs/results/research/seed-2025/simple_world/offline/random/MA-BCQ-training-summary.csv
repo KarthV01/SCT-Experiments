@@ -1,0 +1,2 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_world,random,MA-BCQ,10000,126.1085546875,1003029,cpu

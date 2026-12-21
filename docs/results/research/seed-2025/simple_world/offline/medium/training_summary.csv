@@ -1,0 +1,7 @@
+environment,dataset,algorithm,updates,final_loss,training_seed,training_device
+simple_world,medium,SCT,1000,0.0669911861419677,1003125,cuda
+simple_world,medium,MADT,1000,0.0207659769058227,1003126,cuda
+simple_world,medium,RMADT,1000,0.0448956584930419,1003127,cuda
+simple_world,medium,BC,15000,0.0169272422790527,1003128,cuda
+simple_world,medium,MA-BCQ,10000,63.9965859375,1003129,cpu
+simple_world,medium,OMAR,10000,69.7564296875,1003130,cpu
