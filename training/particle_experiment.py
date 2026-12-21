@@ -102,10 +102,12 @@ def _objective(run, dataset, model, method, rng):
 
 
 def fit_particle_dataset(run, scenario, quality, dataset, *, methods=METHODS, report=print):
+    methods = tuple(methods)
     research = run.name == "research"
     target_path = run.path / scenario / "offline" / quality / "return_target.csv"
     target = float(np.quantile(dataset.returns_to_go[:, 0], 0.9))
-    atomic_write(target_path, lambda file: pd.DataFrame({"return_target": [target]}).to_csv(file, index=False))
+    if not research or any(method in TRANSFORMERS for method in methods):
+        atomic_write(target_path, lambda file: pd.DataFrame({"return_target": [target]}).to_csv(file, index=False))
     if research:
         validation_prey = load_online(run, scenario, "MATD3", quality)
         validation_seeds = list(range(run.seed + 300_000, run.seed + 300_016))
@@ -138,8 +140,9 @@ def fit_particle_dataset(run, scenario, quality, dataset, *, methods=METHODS, re
         curve = pd.DataFrame([{"step": row[0], "training_loss": row[1], **(row[2] if len(row) > 2 else {})}
                               for row in history])
         atomic_write(training_path, lambda file: curve.to_csv(file, index=False))
-        records.append((scenario, quality, method, steps, history[-1][1], seed))
-    return pd.DataFrame(records, columns=["environment", "dataset", "algorithm", "updates", "final_loss", "training_seed"])
+        records.append((scenario, quality, method, steps, history[-1][1], seed, str(run.device)))
+    return pd.DataFrame(records, columns=["environment", "dataset", "algorithm", "updates", "final_loss", "training_seed",
+                                         "training_device"])
 
 
 class PredatorPolicy:
@@ -307,7 +310,7 @@ def evaluate_particles(run, scenario, *, qualities=QUALITIES, methods=METHODS, r
     records = []
     for quality, method in product(qualities, methods):
         target_path = path.parent / "offline" / quality / "return_target.csv"
-        target = float(pd.read_csv(target_path).return_target.iloc[0])
+        target = float(pd.read_csv(target_path).return_target.iloc[0]) if method in TRANSFORMERS else 0.0
         model = _load_fitted(run, scenario, quality, method)
         newest_model = _checkpoint(run, scenario, quality, method).stat().st_mtime_ns
         opponents = {**OPPONENTS, **SWEEP} if method in TRANSFORMERS else OPPONENTS

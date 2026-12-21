@@ -37,7 +37,7 @@ def _benchmark_dataset(path, scenario, seed):
     return ParticleDataset(path, scenario, 8 * HORIZON)
 
 
-def benchmark_offline(run, scenario, *, samples=10, warmup=3, report=print):
+def benchmark_offline(run, scenario, *, methods=METHODS, samples=10, warmup=3, report=print):
     """Time full update calls using eight random rollouts with research tensor shapes."""
     if samples < 1 or warmup < 1:
         raise ValueError("samples and warmup must be positive")
@@ -47,7 +47,7 @@ def benchmark_offline(run, scenario, *, samples=10, warmup=3, report=print):
     cuda = run.device.type == "cuda"
     with TemporaryDirectory(dir=run.path) as work:
         dataset = _benchmark_dataset(Path(work), scenario, run.seed)
-        for method in METHODS:
+        for method in methods:
             seed_everything(run.seed)
             rng = np.random.default_rng(run.seed)
             model = _model(run, scenario, "expert", method).train()
@@ -87,10 +87,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scenario", choices=SCENARIOS, default="simple_world")
     parser.add_argument("--device", default="auto")
+    parser.add_argument("--methods", choices=METHODS, nargs="+", default=METHODS)
     parser.add_argument("--samples", type=int, default=10)
+    parser.add_argument("--warmup", type=int, default=3)
     options = parser.parse_args()
     run = make_run(Path(__file__).resolve().parents[1], "research", device=options.device)
-    results = benchmark_offline(run, options.scenario, samples=options.samples)
+    results = benchmark_offline(run, options.scenario, methods=options.methods, samples=options.samples,
+                                warmup=options.warmup)
     path = run.path / "benchmark" / f"offline-{options.scenario}-{run.device.type}.csv"
     atomic_write(path, lambda file: results.to_csv(file, index=False))
     print(results.groupby("dataset").estimated_optimization_hours.sum().to_string(), flush=True)
