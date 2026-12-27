@@ -1,6 +1,18 @@
 # SCT-Experiments
 
-These notebooks reproduce experiments from [Self-Confirming Transformer for Belief-Conditioned Adaptation in Offline Multi-Agent Reinforcement Learning](https://arxiv.org/html/2310.04579v2#S5) by Tao Li, Juan Guevara, Xinhong Xie, and Quanyan Zhu. SCT learns offline to predict an opponent’s next action and uses that prediction to choose its own action during frozen evaluation.
+This repository contains a reduced-scale reproduction of the [Self-Confirming Transformer (SCT) experiments](https://arxiv.org/html/2310.04579v2#S5) by Tao Li, Juan Guevara, Xinhong Xie, and Quanyan Zhu. SCT learns to predict an opponent’s next action from offline data and uses that prediction to choose its own action.
+
+The reproduction covers the Iterated Prisoner’s Dilemma, Simple Tag, and Simple World. Additional experiments test how SCT responds when an opponent switches strategies mid-game.
+
+## Key findings
+
+- SCT achieved the highest mean return in **7 of 30** benchmark conditions across Simple Tag and Simple World, compared with **21 of 30** in the original paper.
+- When trained on expert data, SCT achieved the highest mean return against the 50% Blend opponent in both environments.
+- In the Iterated Prisoner’s Dilemma, all six SCT models adjusted their forecasts within 6–14 rounds after the opponent switched from cooperation to defection. Each model maintained its previous cooperation rate.
+
+[Research Findings](docs/research_findings.md) · [Experimental Results](notebooks/04_results.ipynb) · [Implementation and Limitations](docs/reproduction_audit.md)
+
+## Notebooks
 
 Run the notebooks in order. Notebook 03 uses the per-seed results from notebook 02, with the same profile and seed.
 
