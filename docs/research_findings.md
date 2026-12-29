@@ -34,21 +34,23 @@ In a separate OMAR follow-up, selection used the original validation curves and 
 
 ## Full particle benchmark
 
-| Environment | Dataset | Best mean by opponent, in order | SCT first | Paper SCT first | SCT MATD3 accuracy | SCT Blend raw mean |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| Simple Tag | Expert | MADT, SCT, MA-BCQ, MA-BCQ, SCT | 2/5 | 5/5 | 89.1% | -76.13 |
-| Simple Tag | Medium | MADT, MADT, MA-BCQ, MA-BCQ, MADT | 0/5 | 5/5 | 28.9% | -88.72 |
-| Simple Tag | Random | RMADT, SCT, MA-BCQ, MADT, RMADT | 1/5 | 0/5 | 0.0% | -150.76 |
-| Simple World | Expert | SCT, SCT, MA-BCQ, MA-BCQ, SCT | 3/5 | 5/5 | 95.1% | -69.39 |
-| Simple World | Medium | MADT, MADT, MA-BCQ, MA-BCQ, MA-BCQ | 0/5 | 4/5 | 88.3% | -80.17 |
-| Simple World | Random | OMAR, OMAR, OMAR, SCT, OMAR | 1/5 | 2/5 | 0.0% | -146.32 |
+| Game | Training data | MATD3 | MADDPG | Random | Still | Blend | SCT wins | Paper wins | SCT forecast vs MATD3 | SCT score vs Blend |
+| --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
+| Simple Tag | Expert | MADT | SCT | MA-BCQ | MA-BCQ | SCT | 2/5 | 5/5 | 89.1% | -76.13 |
+| Simple Tag | Medium | MADT | MADT | MA-BCQ | MA-BCQ | MADT | 0/5 | 5/5 | 28.9% | -88.72 |
+| Simple Tag | Random | RMADT | SCT | MA-BCQ | MADT | RMADT | 1/5 | 0/5 | 0.0% | -150.76 |
+| Simple World | Expert | SCT | SCT | MA-BCQ | MA-BCQ | SCT | 3/5 | 5/5 | 95.1% | -69.39 |
+| Simple World | Medium | MADT | MADT | MA-BCQ | MA-BCQ | MA-BCQ | 0/5 | 4/5 | 88.3% | -80.17 |
+| Simple World | Random | OMAR | OMAR | OMAR | SCT | OMAR | 1/5 | 2/5 | 0.0% | -146.32 |
 
-The opponent order is MATD3, MADDPG, Random, Still, and Blend. Ranks use mean raw return locally and the reported normalized mean in the paper. The MATD3 opponent is the same late-stage prey for every dataset. A medium or random dataset therefore sees a different policy instance from that test opponent. [Li et al., Table 2](https://arxiv.org/html/2310.04579v2#S5).
+Each opponent column names the method with the highest mean return. For example, in Simple Tag with expert data, SCT led against MADDPG and Blend, giving it two wins out of five. The last two columns show how often SCT predicted the trained prey’s action correctly and how many points its team earned on average against Blend. Higher scores are better, even when both scores are negative.
+
+Ranks use mean raw return locally and the reported normalized mean in the paper. The MATD3 opponent is the same late-stage prey for every dataset. A medium or random dataset therefore sees a different policy instance from that test opponent. [Li et al., Table 2](https://arxiv.org/html/2310.04579v2#S5).
 
 SCT led 7 of 30 core comparisons in this run. The table gives 21 first-place cells for SCT in the published figures. The comparison covers a single fitted particle model per method, environment, and quality. Initial-state and prey-draw variability is measured across 100 matched seeds. Across-training variance is measured for IPD only.
 
 
-Effects differed by dataset. SCT led five expert cells, zero medium cells, and two random cells. Simple World medium SCT forecast MATD3 correctly on 88.3% of steps and led none of its five return comparisons. Both random-trained SCTs recorded zero accurate predictions against every core prey under the specified tolerance. The untrained collection actors had no action coordinates exceeding 0.99 in magnitude, while the selected expert prey acted near the bounds. That action-distribution shift is one plausible cause of the weaker beliefs. The locally reproduced prey dynamics, return-target choice and reduced training budgets also affect comparison with the paper.
+Effects differed by dataset. SCT led five expert cells, zero medium cells, and two random cells. Simple World medium SCT forecast MATD3 correctly on 88.3% of steps and led none of its five return comparisons. With random training data, each SCT predicted one of 2,500 Blend actions correctly (0.04%) and scored 0% against the other four opponents. The untrained collection actors had no action coordinates exceeding 0.99 in magnitude, while the selected expert prey acted near the bounds. That action-distribution shift is one plausible cause of the weaker beliefs. The locally reproduced prey dynamics, return-target choice and reduced training budgets also affect comparison with the paper.
 
 The first research fit started at 18:08 local time and the last frozen evaluation finished at 00:00, about 5 hours 52 minutes elapsed. This includes the gap between the expert and remaining particle runs. The parallel CPU and CUDA workers retained all configured update counts.
 
