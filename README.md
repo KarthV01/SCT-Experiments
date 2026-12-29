@@ -12,13 +12,17 @@ The reproduction covers the Iterated Prisoner’s Dilemma, Simple Tag, and Simpl
 
 [Research Findings](docs/research_findings.md) · [Experimental Results](notebooks/04_results.ipynb) · [Implementation and Limitations](docs/reproduction_audit.md)
 
-## Notebooks
+## Reading the notebooks
 
-Run the notebooks in order. Notebook 03 uses the per-seed results from notebook 02, with the same profile and seed.
+Start with the [results notebook](notebooks/04_results.ipynb). It explains the switch experiment, shows who led each benchmark and works through a score difference using the same test episodes. GitHub displays the saved tables directly. To rebuild them from the committed CSVs, run notebook 04 with the default environment settings.
 
-- [Iterated Prisoner’s Dilemma](notebooks/01_iterated_prisoners_dilemma.ipynb) reports payoff, forecast accuracy, and action traces against familiar and held-out opponents.
-- [Particle environment benchmarks](notebooks/02_particle_environment_benchmarks.ipynb) trains online MATD3 and MADDPG, builds the three offline datasets per environment, and compares SCT, MADT, RMADT, BC, MA-BCQ, and OMAR across five prey policies and a blend sweep.
-- [Belief conditioning ablation](notebooks/03_belief_conditioning_ablation.ipynb) compares prediction accuracy, return, and seed-matched return differences for SCT, RMADT, and MADT.
+| Question | Research notebook | Short debug run |
+| --- | --- | --- |
+| How could SCT forecast 98% of moves correctly and earn zero points? | [Dilemma games and action traces](notebooks/research/01_iterated_prisoners_dilemma.ipynb) | [01](notebooks/01_iterated_prisoners_dilemma.ipynb) |
+| Which team did best against each prey? | [Training curves and team scores](notebooks/research/02_particle_environment_benchmarks.ipynb) | [02](notebooks/02_particle_environment_benchmarks.ipynb) |
+| How much did using a forecast change the score? | [Matched comparisons](notebooks/research/03_belief_conditioning_ablation.ipynb) | [03](notebooks/03_belief_conditioning_ablation.ipynb) |
+
+For a fresh run, execute the experiment notebooks in order. Notebook 03 reads the episode scores saved by notebook 02 under the same profile, seed and artifact directory. The [debug archive](notebooks/04_results_debug.ipynb) explains the short runs.
 
 ## Run on Windows with CUDA
 
